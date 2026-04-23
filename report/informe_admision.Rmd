@@ -669,3 +669,11 @@ A partir de los hallazgos obtenidos, se recomienda:
 3. **Monitorear periódicamente la presión demanda/vacante**, especialmente en territorios o niveles con mayor concentración de postulaciones.
 4. **Automatizar alertas operativas**, de modo que errores recurrentes sean detectados antes del cierre del proceso.
 5. **Usar reportes estandarizados y reproducibles**, de manera que los equipos de gestión cuenten con información homogénea para seguimiento territorial y coordinación con actores relevantes.
+
+---
+
+## Repositorio del proyecto
+
+El código fuente, la estructura completa del proyecto y los archivos asociados a este trabajo se encuentran disponibles en el siguiente repositorio:
+
+[Ver repositorio en GitHub](https://github.com/Koke-Oliva/admision-escolar-r)
