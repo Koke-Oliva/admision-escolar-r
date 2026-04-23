@@ -1,0 +1,121 @@
+rbd,nombre_establecimiento,dependencia,region,comuna,zona,nivel_ofrece,capacidad_total
+61662,Establecimiento 1,Municipal,Valparaíso,Viña del Mar,Rural,Kinder,380
+67869,Establecimiento 2,Particular subvencionado,Biobío,Coronel,Urbana,1B,530
+12985,Establecimiento 3,Municipal,Valparaíso,Valparaíso,Urbana,2B,610
+39924,Establecimiento 4,Particular subvencionado,Biobío,Coronel,Urbana,Kinder,740
+78292,Establecimiento 5,Municipal,Valparaíso,Valparaíso,Urbana,3B,770
+72554,Establecimiento 6,Particular subvencionado,Valparaíso,Valparaíso,Urbana,1B,510
+55403,Establecimiento 7,Particular pagado,Metropolitana,La Florida,Urbana,1B,600
+75160,Establecimiento 8,Particular subvencionado,Metropolitana,Santiago,Urbana,Kinder,680
+56434,Establecimiento 9,Particular subvencionado,Metropolitana,Puente Alto,Urbana,Kinder,610
+19641,Establecimiento 10,Municipal,Biobío,Coronel,Rural,2B,300
+69133,Establecimiento 11,Particular subvencionado,Metropolitana,Maipú,Urbana,Kinder,330
+62131,Establecimiento 12,Particular pagado,Metropolitana,Santiago,Rural,Prekinder,860
+24182,Establecimiento 13,Municipal,Valparaíso,Valparaíso,Urbana,2B,450
+25179,Establecimiento 14,Particular subvencionado,Biobío,San Pedro de la Paz,Urbana,Prekinder,510
+37167,Establecimiento 15,Municipal,Biobío,San Pedro de la Paz,Urbana,3B,620
+99708,Establecimiento 16,Particular pagado,Metropolitana,La Florida,Urbana,Kinder,740
+19096,Establecimiento 17,Municipal,Valparaíso,Villa Alemana,Urbana,3B,760
+40537,Establecimiento 18,Municipal,Biobío,San Pedro de la Paz,Urbana,Kinder,230
+66218,Establecimiento 19,Particular subvencionado,Metropolitana,La Florida,Urbana,Kinder,250
+17988,Establecimiento 20,SLEP,Valparaíso,Villa Alemana,Urbana,1B,570
+23535,Establecimiento 21,Particular subvencionado,Valparaíso,Valparaíso,Urbana,Kinder,440
+16215,Establecimiento 22,Particular subvencionado,Valparaíso,Quilpué,Rural,1B,750
+93518,Establecimiento 23,SLEP,Metropolitana,La Florida,Urbana,1B,880
+39393,Establecimiento 24,Particular subvencionado,Valparaíso,Viña del Mar,Urbana,Prekinder,690
+63240,Establecimiento 25,Particular subvencionado,Valparaíso,Valparaíso,Rural,Prekinder,750
+38824,Establecimiento 26,SLEP,Valparaíso,Villa Alemana,Urbana,3B,480
+10040,Establecimiento 27,Particular subvencionado,Biobío,Coronel,Urbana,Prekinder,710
+24425,Establecimiento 28,Particular subvencionado,Biobío,San Pedro de la Paz,Urbana,3B,520
+82819,Establecimiento 29,Municipal,Valparaíso,Valparaíso,Urbana,Prekinder,770
+61655,Establecimiento 30,Municipal,Metropolitana,Puente Alto,Rural,Kinder,600
+68526,Establecimiento 31,Municipal,Metropolitana,Santiago,Rural,Prekinder,840
+87008,Establecimiento 32,Particular subvencionado,Valparaíso,Quilpué,Urbana,1B,320
+53041,Establecimiento 33,SLEP,Biobío,San Pedro de la Paz,Urbana,1B,160
+87836,Establecimiento 34,Municipal,Metropolitana,Puente Alto,Urbana,2B,860
+16133,Establecimiento 35,Municipal,Biobío,San Pedro de la Paz,Urbana,Kinder,890
+43522,Establecimiento 36,Particular pagado,Valparaíso,Viña del Mar,Rural,2B,350
+31811,Establecimiento 37,SLEP,Metropolitana,Puente Alto,Urbana,1B,710
+49894,Establecimiento 38,Particular subvencionado,Biobío,Talcahuano,Urbana,Prekinder,850
+19639,Establecimiento 39,Particular subvencionado,Biobío,San Pedro de la Paz,Urbana,1B,860
+95277,Establecimiento 40,Particular pagado,Metropolitana,La Florida,Urbana,2B,730
+19325,Establecimiento 41,Municipal,Valparaíso,Viña del Mar,Urbana,Kinder,880
+36509,Establecimiento 42,SLEP,Metropolitana,Santiago,Urbana,3B,510
+30959,Establecimiento 43,Particular subvencionado,Biobío,Coronel,Urbana,Kinder,690
+24402,Establecimiento 44,SLEP,Biobío,Concepción,Urbana,Prekinder,200
+74501,Establecimiento 45,Municipal,Metropolitana,Puente Alto,Urbana,Kinder,540
+81502,Establecimiento 46,Particular pagado,Valparaíso,Villa Alemana,Urbana,1B,200
+55220,Establecimiento 47,Particular subvencionado,Biobío,Concepción,Urbana,1B,420
+87584,Establecimiento 48,Particular subvencionado,Biobío,Concepción,Urbana,Kinder,460
+90685,Establecimiento 49,Particular subvencionado,Valparaíso,Villa Alemana,Rural,Kinder,630
+80562,Establecimiento 50,Particular subvencionado,Biobío,Talcahuano,Urbana,2B,790
+42605,Establecimiento 51,Particular pagado,Valparaíso,Valparaíso,Urbana,3B,830
+26151,Establecimiento 52,Particular subvencionado,Metropolitana,Santiago,Urbana,Kinder,890
+35558,Establecimiento 53,SLEP,Metropolitana,La Florida,Rural,1B,610
+24214,Establecimiento 54,SLEP,Metropolitana,Puente Alto,Urbana,Prekinder,340
+24286,Establecimiento 55,Particular subvencionado,Biobío,Concepción,Urbana,3B,160
+33193,Establecimiento 56,Particular subvencionado,Metropolitana,Maipú,Urbana,1B,760
+44975,Establecimiento 57,Particular subvencionado,Metropolitana,Santiago,Urbana,Kinder,770
+24490,Establecimiento 58,Particular subvencionado,Valparaíso,Villa Alemana,Urbana,Prekinder,760
+92948,Establecimiento 59,Particular subvencionado,Metropolitana,La Florida,Urbana,2B,240
+87583,Establecimiento 60,Particular pagado,Metropolitana,La Florida,Rural,2B,730
+50502,Establecimiento 61,Particular pagado,Valparaíso,Quilpué,Urbana,1B,630
+44723,Establecimiento 62,Particular subvencionado,Valparaíso,Viña del Mar,Urbana,Prekinder,210
+96012,Establecimiento 63,Particular pagado,Valparaíso,Viña del Mar,Urbana,Kinder,750
+27368,Establecimiento 64,Municipal,Valparaíso,Quilpué,Urbana,1B,520
+41541,Establecimiento 65,Particular subvencionado,Biobío,Concepción,Urbana,Prekinder,500
+69105,Establecimiento 66,Municipal,Biobío,Talcahuano,Urbana,Prekinder,370
+96604,Establecimiento 67,SLEP,Metropolitana,La Florida,Rural,Kinder,480
+50631,Establecimiento 68,Particular subvencionado,Metropolitana,Puente Alto,Urbana,Kinder,180
+53203,Establecimiento 69,Particular subvencionado,Metropolitana,Puente Alto,Rural,2B,680
+47543,Establecimiento 70,Municipal,Metropolitana,Santiago,Urbana,1B,430
+94426,Establecimiento 71,Particular subvencionado,Biobío,San Pedro de la Paz,Rural,Kinder,720
+86819,Establecimiento 72,SLEP,Biobío,Concepción,Urbana,Kinder,890
+92114,Establecimiento 73,Particular subvencionado,Biobío,San Pedro de la Paz,Urbana,3B,700
+54195,Establecimiento 74,Municipal,Valparaíso,Valparaíso,Rural,Prekinder,650
+54982,Establecimiento 75,Particular subvencionado,Valparaíso,Valparaíso,Urbana,1B,640
+46716,Establecimiento 76,Particular subvencionado,Biobío,Coronel,Urbana,Kinder,620
+38077,Establecimiento 77,Particular pagado,Metropolitana,Santiago,Urbana,Kinder,170
+79368,Establecimiento 78,Particular subvencionado,Biobío,Concepción,Rural,2B,470
+53405,Establecimiento 79,Municipal,Biobío,Concepción,Urbana,2B,480
+51487,Establecimiento 80,Particular subvencionado,Biobío,Coronel,Urbana,2B,800
+57484,Establecimiento 81,Municipal,Valparaíso,Villa Alemana,Rural,3B,780
+73527,Establecimiento 82,Municipal,Metropolitana,Maipú,Urbana,3B,540
+24535,Establecimiento 83,Municipal,Biobío,Talcahuano,Rural,2B,720
+93068,Establecimiento 84,Particular subvencionado,Metropolitana,Maipú,Urbana,2B,340
+61464,Establecimiento 85,SLEP,Metropolitana,La Florida,Urbana,Kinder,390
+36502,Establecimiento 86,Municipal,Valparaíso,Viña del Mar,Rural,3B,850
+98298,Establecimiento 87,Particular subvencionado,Biobío,San Pedro de la Paz,Urbana,Kinder,540
+42952,Establecimiento 88,Particular subvencionado,Biobío,Talcahuano,Rural,Kinder,750
+10412,Establecimiento 89,Particular subvencionado,Biobío,Coronel,Rural,2B,360
+20761,Establecimiento 90,SLEP,Metropolitana,Santiago,Urbana,3B,700
+58181,Establecimiento 91,Particular pagado,Biobío,Coronel,Urbana,1B,470
+40570,Establecimiento 92,Municipal,Valparaíso,Quilpué,Urbana,1B,780
+52520,Establecimiento 93,Particular subvencionado,Biobío,Concepción,Urbana,Kinder,670
+84521,Establecimiento 94,Particular pagado,Valparaíso,Quilpué,Rural,Kinder,450
+24744,Establecimiento 95,Particular subvencionado,Valparaíso,Valparaíso,Urbana,Prekinder,600
+35945,Establecimiento 96,Municipal,Biobío,Coronel,Urbana,1B,860
+90339,Establecimiento 97,Particular subvencionado,Valparaíso,Viña del Mar,Urbana,3B,380
+53927,Establecimiento 98,Municipal,Metropolitana,La Florida,Urbana,1B,740
+16600,Establecimiento 99,Particular subvencionado,Valparaíso,Villa Alemana,Urbana,3B,440
+67700,Establecimiento 100,Particular subvencionado,Valparaíso,Valparaíso,Urbana,Prekinder,370
+63517,Establecimiento 101,Particular subvencionado,Valparaíso,Valparaíso,Urbana,Kinder,310
+82325,Establecimiento 102,Municipal,Metropolitana,La Florida,Rural,2B,730
+62352,Establecimiento 103,SLEP,Metropolitana,Puente Alto,Urbana,1B,710
+76153,Establecimiento 104,Particular subvencionado,Biobío,San Pedro de la Paz,Urbana,3B,570
+57801,Establecimiento 105,SLEP,Metropolitana,La Florida,Urbana,3B,370
+41516,Establecimiento 106,SLEP,Biobío,Coronel,Urbana,3B,590
+76074,Establecimiento 107,SLEP,Biobío,Coronel,Urbana,2B,220
+42262,Establecimiento 108,Particular subvencionado,Biobío,Concepción,Rural,1B,500
+79160,Establecimiento 109,Particular subvencionado,Biobío,Concepción,Urbana,1B,810
+91117,Establecimiento 110,Municipal,Biobío,Coronel,Rural,Kinder,530
+66156,Establecimiento 111,Municipal,Biobío,Talcahuano,Urbana,Kinder,470
+29391,Establecimiento 112,Particular subvencionado,Metropolitana,La Florida,Rural,Kinder,520
+56136,Establecimiento 113,Particular subvencionado,Metropolitana,Puente Alto,Urbana,Kinder,420
+77746,Establecimiento 114,Particular subvencionado,Valparaíso,Quilpué,Urbana,Kinder,670
+12285,Establecimiento 115,Particular subvencionado,Valparaíso,Viña del Mar,Rural,1B,240
+69969,Establecimiento 116,SLEP,Biobío,San Pedro de la Paz,Urbana,Prekinder,550
+94297,Establecimiento 117,SLEP,Biobío,Concepción,Urbana,Prekinder,220
+64660,Establecimiento 118,SLEP,Biobío,Coronel,Urbana,Prekinder,150
+42280,Establecimiento 119,Particular subvencionado,Valparaíso,Valparaíso,Urbana,Prekinder,800
+74084,Establecimiento 120,Particular subvencionado,Valparaíso,Quilpué,Urbana,1B,260

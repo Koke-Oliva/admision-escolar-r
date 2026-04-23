@@ -1,0 +1,14 @@
+severidad,tipo_error,cantidad
+Crítica,Edad incompatible con nivel,1327
+Crítica,Postulación duplicada mismo establecimiento-nivel,20
+Crítica,RBD postulado inexistente,12
+Crítica,Estudiante con múltiples asignaciones,10
+Moderada,Comuna faltante,8
+Crítica,Id estudiante duplicado,6
+Crítica,RUN duplicado,6
+Crítica,Asignación sin postulación válida asociada,5
+Crítica,Estudiante asignado y en lista de espera,5
+Crítica,Vacantes negativas,4
+Crítica,Sobreasignación respecto a vacantes disponibles,3
+Crítica,RBD asignado inexistente,2
+Crítica,RBD de lista de espera inexistente,1

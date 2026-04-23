@@ -1,0 +1,2004 @@
+id_estudiante,run,sexo,fecha_nacimiento,edad,region,comuna,nivel_postula,prioridad_social,hermano_en_establecimiento,necesidades_educativas
+1,19900986-8,F,2019-04-20,7,Biobío,Concepción,2b,Media,No,Sí
+2,23908657-8,F,2017-12-31,8,Valparaíso,Quilpué,3b,Media,No,No
+3,7435708-4,M,2016-04-26,9,Valparaíso,Quilpué,3b,Media,No,No
+4,7958215-9,F,2020-10-25,5,Biobío,Concepción,Prekinder,Alta,No,No
+5,20838085-0,F,2017-05-03,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+6,19929550-0,F,2020-05-03,5,Biobío,Talcahuano,Kinder,Media,No,No
+7,7480837-1,F,2021-11-06,4,Valparaíso,Viña Del Mar,Prekinder,Alta,No,No
+8,24756427-7,M,2020-12-27,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+9,12960013-1,M,2021-10-25,4,Metropolitana,Santiago,Prekinder,Media,No,No
+10,15118645-6,F,2018-06-03,7,Biobío,Talcahuano,2b,Baja,No,No
+11,7993572-9,F,2019-06-16,6,Biobío,San Pedro De La Paz,1b,Media,Sí,Sí
+12,23245484-9,M,2016-11-25,9,Metropolitana,Maipú,3b,Baja,No,Sí
+13,8382914-5,F,2019-11-09,6,Metropolitana,Maipú,Kinder,Media,No,No
+14,10555062-9,M,2021-01-11,5,Metropolitana,Maipú,Prekinder,Baja,No,No
+15,12149398-0,F,2020-02-11,6,Metropolitana,Puente Alto,1b,Media,No,No
+16,16810762-5,M,2017-05-20,8,Metropolitana,Maipú,3b,Media,No,Sí
+17,16515669-0,F,2017-05-05,8,Valparaíso,Quilpué,3b,Alta,No,No
+18,24119490-8,M,2018-05-19,7,Valparaíso,Villa Alemana,1b,Baja,Sí,Sí
+19,23216864-3,M,2018-04-16,8,Biobío,Coronel,2b,Baja,No,No
+20,10632446-3,F,2019-02-20,7,Valparaíso,Valparaíso,2b,Media,No,Sí
+21,12526226-7,F,2018-07-13,7,Metropolitana,Maipú,1b,Media,No,No
+22,12681791-4,F,2020-09-07,5,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+23,10927455-2,F,2017-06-07,8,Metropolitana,La Florida,2b,Media,No,No
+24,7349804-7,M,2019-07-16,6,Metropolitana,Maipú,Kinder,Baja,No,No
+25,16362105-K,F,2018-04-25,7,Metropolitana,La Florida,2b,Alta,No,No
+26,8941797-1,F,2020-05-20,5,Valparaíso,Viña Del Mar,Kinder,Baja,No,No
+27,7015430-2,M,2018-04-21,8,Biobío,San Pedro De La Paz,2b,Alta,No,No
+28,25184426-5,M,2019-03-20,7,Biobío,Talcahuano,2b,Media,Sí,No
+29,14254713-9,F,2021-11-03,4,Biobío,Concepción,Prekinder,Media,No,No
+30,19984803-5,F,2018-05-18,7,Valparaíso,Quilpué,1b,Media,Sí,Sí
+31,9426665-5,F,2020-07-12,5,Metropolitana,La Florida,Prekinder,Baja,Sí,No
+32,10812773-8,F,2018-04-27,7,Valparaíso,Viña Del Mar,1b,Baja,No,No
+33,14741862-2,F,2020-09-20,5,Metropolitana,Maipú,Prekinder,Media,Sí,No
+34,7053544-2,F,2019-12-09,6,Biobío,San Pedro De La Paz,1b,Alta,No,No
+35,8358404-7,M,2018-11-11,7,Valparaíso,Viña Del Mar,2b,Media,No,No
+36,18255819-4,F,2019-05-18,6,Biobío,San Pedro De La Paz,1b,Baja,No,No
+37,25427097-9,M,2020-12-19,5,Biobío,San Pedro De La Paz,Kinder,Media,No,Sí
+38,8398425-0,F,2019-07-14,6,Biobío,Talcahuano,Kinder,Media,No,No
+39,8119751-1,F,2018-09-23,7,Biobío,San Pedro De La Paz,2b,Alta,No,No
+40,9937473-0,M,2018-01-24,8,Metropolitana,Maipú,2b,Alta,Sí,No
+41,22041512-5,F,2017-09-27,8,Metropolitana,La Florida,2b,Media,No,Sí
+42,17949953-K,M,2021-08-27,4,Metropolitana,Puente Alto,Prekinder,Alta,No,No
+43,7580850-5,F,2018-08-29,7,Valparaíso,Valparaíso,2b,Media,No,No
+44,16701572-9,M,2018-12-10,7,Biobío,Coronel,2b,Baja,No,No
+45,18718227-3,F,2019-10-03,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+46,15226113-0,F,2017-12-31,8,Valparaíso,Viña Del Mar,2b,Alta,No,No
+47,16124409-8,F,2020-02-03,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+48,11591114-8,M,2016-06-19,9,Valparaíso,Villa Alemana,3b,Media,Sí,No
+49,11020329-0,F,2019-05-24,6,Valparaíso,Quilpué,1b,Media,No,No
+50,14106315-3,M,2018-09-24,7,Valparaíso,Valparaíso,2b,Media,No,No
+51,8265269-K,F,2019-04-14,7,Metropolitana,La Florida,2b,Media,No,No
+52,7119382-0,F,2019-07-26,6,Valparaíso,Villa Alemana,1b,Media,No,No
+53,20554136-8,F,2020-04-23,5,Metropolitana,Santiago,Kinder,Baja,No,No
+54,7572704-7,M,2019-07-01,6,Valparaíso,Viña Del Mar,1b,Baja,No,No
+55,23714793-5,F,2016-06-17,9,Valparaíso,Valparaíso,3b,Alta,No,No
+56,13748931-9,M,2017-12-13,8,Biobío,Coronel,3b,Media,No,No
+57,15297286-3,M,2019-03-03,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+58,12970753-K,M,2018-11-21,7,Biobío,Coronel,1b,Baja,Sí,No
+59,18752249-4,F,2017-08-25,8,Biobío,Talcahuano,2b,Alta,Sí,No
+60,25955054-1,F,2017-06-26,8,Valparaíso,Valparaíso,3b,Baja,No,No
+61,22502271-6,M,2018-10-27,7,Valparaíso,Quilpué,1b,Media,No,No
+62,9818255-0,F,2017-06-05,8,Metropolitana,Maipú,3b,Media,No,No
+63,25934229-0,M,2017-05-12,8,Valparaíso,Valparaíso,3b,Media,No,Sí
+64,16395528-6,M,2018-08-20,7,Biobío,Concepción,2b,Media,Sí,No
+65,18785463-2,M,2018-08-20,7,Valparaíso,Quilpué,1b,Media,No,No
+66,8774613-4,M,2017-12-19,8,Metropolitana,Puente Alto,3b,Alta,No,No
+67,25998035-3,M,2021-03-23,5,Metropolitana,Maipú,Prekinder,Alta,No,No
+68,18481514-1,M,2020-02-15,6,Biobío,Coronel,Kinder,Baja,No,Sí
+69,17659398-3,M,2021-08-31,4,Biobío,Concepción,Prekinder,Baja,Sí,No
+70,19980781-1,M,2017-02-04,9,Biobío,Coronel,3b,Media,Sí,No
+71,12532556-6,F,2018-02-07,8,Biobío,Concepción,2b,Alta,No,No
+72,10186247-4,M,2019-12-15,6,Biobío,Coronel,1b,Alta,No,No
+73,16611221-0,M,2021-08-31,4,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+74,9279172-8,M,2018-01-12,8,Metropolitana,Santiago,2b,Media,No,No
+75,7060297-3,M,2019-09-18,6,Valparaíso,Quilpué,1b,Alta,No,Sí
+76,8896758-K,M,2019-01-10,7,Biobío,Talcahuano,2b,Baja,No,No
+77,19431381-4,F,2020-02-17,6,Valparaíso,Quilpué,1b,Alta,No,No
+78,12657081-0,F,2020-11-28,5,Valparaíso,Valparaíso,Prekinder,Media,No,No
+79,14004982-3,F,2019-12-08,6,Biobío,Concepción,Kinder,Media,No,Sí
+80,20094965-6,F,2016-12-11,9,Valparaíso,Villa Alemana,3b,Media,No,No
+81,10062007-3,F,2021-07-15,4,Valparaíso,Valparaíso,Prekinder,Alta,No,No
+82,22571381-9,M,2016-05-03,9,Metropolitana,Maipú,3b,Media,No,Sí
+83,25819761-6,F,2018-05-03,7,Biobío,Concepción,1b,Baja,No,No
+84,14139019-4,F,2018-02-13,8,Metropolitana,Puente Alto,2b,Media,No,No
+85,12800859-K,F,2018-10-25,7,Metropolitana,La Florida,1b,Alta,No,No
+86,19733875-2,M,2017-04-02,9,Biobío,Coronel,3b,Alta,No,No
+87,8244240-2,F,2019-08-21,6,Biobío,Concepción,1b,Baja,No,No
+88,22246596-6,F,2019-07-05,6,Metropolitana,Maipú,1b,Alta,No,No
+89,16624142-5,F,2017-05-20,8,Biobío,San Pedro De La Paz,2b,Alta,Sí,No
+90,10066712-3,F,2017-08-02,8,Metropolitana,Maipú,2b,Media,No,No
+91,12933740-5,M,2018-05-03,7,Metropolitana,Puente Alto,2b,Media,No,No
+92,19418003-8,F,2017-11-28,8,Valparaíso,Quilpué,3b,Media,No,No
+93,25975358-2,F,2018-01-08,8,Valparaíso,Valparaíso,3b,Media,No,No
+94,10594668-3,F,2019-06-21,6,Valparaíso,Valparaíso,Kinder,Media,No,No
+95,25355112-5,M,2019-12-09,6,Metropolitana,Maipú,Kinder,Media,No,No
+96,16476661-6,M,2017-09-24,8,Biobío,Talcahuano,2b,Alta,No,No
+97,10574570-1,F,2017-09-09,8,Biobío,San Pedro De La Paz,2b,Alta,No,No
+98,13959696-4,F,2017-11-21,8,Biobío,Coronel,2b,Media,No,No
+99,7994645-0,F,2018-10-01,7,Valparaíso,Quilpué,1b,Alta,No,No
+100,18078067-1,M,2020-01-22,6,Metropolitana,Puente Alto,1b,Baja,No,No
+101,11052733-0,F,2020-10-11,5,Biobío,Coronel,Kinder,Media,No,No
+102,21869678-5,F,2018-03-29,8,Valparaíso,Valparaíso,3b,Media,Sí,No
+103,20615411-0,M,2020-08-19,5,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+104,13174308-9,M,2018-12-08,7,Valparaíso,Valparaíso,2b,Media,No,Sí
+105,22129658-1,F,2018-11-20,7,Metropolitana,Santiago,1b,Baja,No,Sí
+106,23109242-4,M,2017-08-21,8,Valparaíso,Viña Del Mar,2b,Media,No,No
+107,16558163-0,F,2020-02-28,6,Valparaíso,Villa Alemana,1b,Baja,No,No
+108,9083284-6,F,2016-11-09,9,Biobío,Coronel,3b,Media,No,No
+109,13035574-9,F,2021-01-22,5,Valparaíso,Viña Del Mar,Prekinder,Media,Sí,No
+110,16178734-1,F,2019-11-29,6,Valparaíso,Villa Alemana,1b,Alta,No,No
+111,9385686-7,M,2019-02-15,7,Metropolitana,La Florida,1b,Alta,No,No
+112,9488378-7,M,2019-06-19,6,Metropolitana,Puente Alto,1b,Alta,No,No
+113,19697042-K,M,2020-02-11,6,Biobío,Talcahuano,1b,Baja,No,Sí
+114,15279999-4,F,2016-10-29,9,Metropolitana,Puente Alto,3b,Alta,No,No
+115,23260666-1,F,2021-10-25,4,Biobío,Concepción,Prekinder,Media,No,No
+116,17813644-5,F,2017-06-14,8,Valparaíso,Valparaíso,3b,Media,No,No
+117,8461215-3,F,2017-11-01,8,Metropolitana,Puente Alto,3b,Media,No,No
+118,8626572-1,M,2021-01-05,5,Metropolitana,La Florida,Prekinder,Baja,No,No
+119,15774718-9,M,2021-08-18,4,Valparaíso,Quilpué,Prekinder,Alta,No,No
+120,12531864-4,F,2019-02-10,7,Biobío,Coronel,1b,Alta,No,No
+121,20433143-8,M,2021-02-09,5,Biobío,NA,Kinder,Alta,No,Sí
+122,23068150-3,M,2018-08-05,7,Biobío,Coronel,1b,Alta,No,No
+123,21592618-6,F,2021-11-01,4,Biobío,Coronel,Prekinder,Media,No,No
+124,17492873-1,M,2020-12-03,5,Biobío,Talcahuano,Prekinder,Media,No,No
+125,25202059-9,F,2016-11-25,9,Biobío,Coronel,3b,Media,No,No
+126,18836649-7,M,2017-05-09,8,Metropolitana,Maipú,2b,Baja,Sí,No
+127,23798745-6,M,2018-06-21,7,Valparaíso,Valparaíso,2b,Media,No,No
+128,8446693-7,F,2018-12-05,7,Valparaíso,Valparaíso,2b,Media,No,Sí
+129,8348744-1,M,2017-07-05,8,Metropolitana,Puente Alto,2b,Alta,Sí,No
+130,10222988-7,F,2019-06-19,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+131,11952689-7,M,2019-12-11,6,Valparaíso,Villa Alemana,1b,Baja,No,No
+132,21642555-3,M,2019-12-22,6,Metropolitana,Maipú,Kinder,Baja,No,No
+133,17657561-K,F,2021-04-30,4,Metropolitana,Santiago,Prekinder,Baja,No,No
+134,23086493-5,F,2019-12-22,6,Biobío,Talcahuano,Kinder,Media,No,No
+135,12513953-5,F,2017-09-10,8,Valparaíso,Villa Alemana,3b,Media,No,Sí
+136,18541067-K,F,2018-09-18,7,Metropolitana,Puente Alto,2b,Media,No,No
+137,11602853-3,F,2018-02-12,8,Biobío,Coronel,2b,Media,No,No
+138,17799140-9,F,2019-10-23,6,Valparaíso,Quilpué,1b,Baja,Sí,No
+139,7149154-4,F,2017-10-21,8,Biobío,Talcahuano,3b,Baja,No,No
+140,8373447-1,M,2018-09-29,7,Metropolitana,Santiago,1b,Baja,No,No
+141,13924096-1,F,2020-03-25,6,Biobío,Coronel,1b,Alta,No,No
+142,23692959-5,M,2021-04-12,5,Metropolitana,Puente Alto,Kinder,Baja,No,No
+143,20475119-6,M,2018-01-05,8,Metropolitana,Maipú,3b,Baja,No,No
+144,23143147-2,M,2017-08-31,8,Biobío,Concepción,2b,Media,No,No
+145,11364058-9,F,2020-12-25,5,Biobío,Talcahuano,Prekinder,Baja,Sí,Sí
+146,19592635-2,F,2016-08-13,9,Metropolitana,La Florida,3b,Media,No,No
+147,12272177-1,M,2021-12-17,4,Metropolitana,Puente Alto,Prekinder,Media,No,No
+148,23130172-K,M,2021-05-19,4,Metropolitana,Puente Alto,Prekinder,Alta,No,No
+149,25607836-1,F,2017-06-21,8,Valparaíso,Villa Alemana,2b,Media,No,No
+150,22474939-3,M,2021-10-23,4,Biobío,Talcahuano,Prekinder,Baja,No,No
+151,16058678-1,M,2021-11-18,4,Metropolitana,Puente Alto,Prekinder,Media,Sí,No
+152,11386219-1,M,2020-02-08,6,Biobío,Talcahuano,Kinder,Baja,No,Sí
+153,19524863-1,F,2018-12-31,7,Metropolitana,La Florida,2b,Baja,No,No
+154,9953829-1,F,2020-08-14,5,Valparaíso,Viña Del Mar,Kinder,Baja,Sí,No
+155,18180997-8,M,2016-08-13,9,Valparaíso,Quilpué,3b,Alta,Sí,No
+156,24361923-K,M,2016-06-20,9,Biobío,Talcahuano,3b,Alta,No,No
+157,9214803-K,M,2021-02-24,5,Metropolitana,Santiago,Kinder,Baja,No,No
+158,14254541-K,M,2021-08-18,4,Valparaíso,Valparaíso,Prekinder,Media,No,No
+159,18507099-4,M,2022-02-11,4,Valparaíso,Villa Alemana,Prekinder,Baja,Sí,No
+160,12181101-9,F,2019-11-22,6,Biobío,Talcahuano,Kinder,Media,No,No
+161,14723371-2,M,2018-03-27,8,Metropolitana,Puente Alto,2b,Media,Sí,No
+162,11522881-6,M,2017-05-03,8,Biobío,Concepción,2b,Media,No,No
+163,24292165-K,F,2018-08-11,7,Biobío,Coronel,1b,Baja,No,Sí
+164,7235113-4,M,2019-06-05,6,Metropolitana,La Florida,1b,Media,Sí,No
+165,11852895-7,M,2018-11-16,7,Biobío,Concepción,1b,Media,No,No
+166,20384376-0,F,2018-11-16,7,Biobío,Talcahuano,1b,Media,No,No
+167,24079438-7,M,2018-03-07,8,Metropolitana,Maipú,3b,Media,Sí,No
+168,11155693-8,F,2020-10-19,5,Valparaíso,Valparaíso,Kinder,Media,No,No
+169,18295722-2,M,2022-02-26,4,Metropolitana,Maipú,Prekinder,Media,No,No
+170,10704957-0,M,2020-03-10,6,Valparaíso,Villa Alemana,Kinder,Media,Sí,No
+171,15084005-7,M,2020-11-19,5,Valparaíso,Villa Alemana,Prekinder,Alta,No,No
+172,18711186-6,F,2021-10-24,4,Metropolitana,La Florida,Prekinder,Alta,No,No
+173,9916210-5,F,2021-04-05,5,Biobío,Talcahuano,Kinder,Media,No,No
+174,13899051-4,F,2018-01-22,8,Valparaíso,Villa Alemana,2b,Media,No,No
+175,25800863-6,F,2020-02-28,6,Biobío,Coronel,1b,Alta,No,No
+176,22823905-5,M,2019-10-03,6,Biobío,Concepción,1b,Baja,Sí,No
+177,15817143-7,F,2018-09-10,7,Biobío,San Pedro De La Paz,1b,Baja,No,No
+178,21345721-K,M,2019-05-06,6,Valparaíso,Viña Del Mar,Kinder,Baja,No,No
+179,9885422-7,M,2017-12-13,8,Metropolitana,Puente Alto,3b,Alta,No,Sí
+180,25558057-7,F,2020-11-04,5,Metropolitana,Maipú,Kinder,Media,No,No
+181,23319668-9,F,2016-06-27,9,Biobío,Coronel,3b,Baja,No,No
+182,21028404-7,M,2017-03-19,9,Biobío,Concepción,3b,Alta,No,No
+183,9964623-8,F,2018-08-11,7,Metropolitana,Santiago,1b,Media,No,No
+184,10033062-8,M,2021-04-20,5,Metropolitana,Puente Alto,Kinder,Media,Sí,No
+185,24323966-1,F,2019-01-16,7,Metropolitana,La Florida,2b,Media,No,No
+186,9470611-0,M,2018-01-06,8,Biobío,Talcahuano,2b,Media,No,Sí
+187,17101492-6,F,2017-09-04,8,Valparaíso,Villa Alemana,3b,Baja,No,No
+188,18429904-2,F,2021-04-06,5,Metropolitana,Santiago,Kinder,Alta,Sí,No
+189,24079851-9,M,2017-04-23,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+190,13582184-1,F,2022-03-02,4,Metropolitana,La Florida,Prekinder,Media,No,No
+191,14442693-6,M,2018-06-28,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+192,21305339-5,M,2019-07-23,6,Valparaíso,Valparaíso,1b,Alta,Sí,No
+193,20306128-2,F,2017-06-13,8,Biobío,Concepción,3b,Baja,Sí,No
+194,13151462-1,M,2021-11-24,4,Valparaíso,Quilpué,Prekinder,Media,No,No
+195,23369591-9,F,2019-05-16,6,Biobío,Talcahuano,1b,Baja,No,No
+196,13197712-0,M,2018-01-19,8,Metropolitana,Puente Alto,2b,Baja,No,No
+197,21366991-K,F,2022-01-04,4,Biobío,San Pedro De La Paz,Prekinder,Alta,No,No
+198,7247950-5,F,2019-03-05,7,Valparaíso,Quilpué,1b,Media,No,No
+199,15162737-1,M,2022-04-04,4,Metropolitana,Maipú,Prekinder,Alta,No,No
+200,13276137-1,F,2020-07-15,5,Metropolitana,Maipú,Prekinder,Alta,Sí,No
+201,9775925-4,M,2019-02-16,7,Metropolitana,La Florida,2b,Baja,No,No
+202,11682026-4,F,2017-06-05,8,Valparaíso,Quilpué,2b,Media,Sí,Sí
+203,24562517-9,F,2017-05-09,8,Valparaíso,Valparaíso,3b,Media,No,No
+204,14182743-9,F,2017-05-16,8,Valparaíso,Valparaíso,2b,Baja,No,No
+205,16274445-4,F,2021-03-30,5,Metropolitana,Santiago,Kinder,Baja,No,No
+206,9793750-7,F,2018-06-09,7,Metropolitana,Santiago,1b,Baja,No,No
+207,22693526-3,F,2018-06-13,7,Valparaíso,Quilpué,2b,Baja,No,No
+208,9265861-8,M,2018-04-11,8,Metropolitana,La Florida,3b,Baja,No,No
+209,25903405-4,M,2017-05-08,8,Metropolitana,La Florida,2b,Alta,Sí,No
+210,24615493-9,F,2017-09-23,8,Biobío,Talcahuano,3b,Media,No,No
+211,9689045-8,M,2021-10-26,4,Biobío,Coronel,Prekinder,Alta,No,No
+212,16812699-7,F,2018-08-02,7,Metropolitana,Santiago,2b,Media,No,No
+213,25033953-2,F,2021-09-25,4,Biobío,Coronel,Prekinder,Baja,No,No
+214,9332528-0,M,2017-06-29,8,Biobío,Talcahuano,2b,Baja,No,No
+215,16110003-2,F,2020-10-24,5,Metropolitana,La Florida,Prekinder,Baja,No,No
+216,16185182-9,M,2017-08-08,8,Biobío,San Pedro De La Paz,3b,Baja,No,No
+217,17675396-K,F,2018-11-18,7,Metropolitana,La Florida,2b,Baja,No,No
+218,8631583-9,F,2016-04-27,9,Biobío,Coronel,3b,Alta,No,No
+219,8964180-6,M,2022-03-09,4,Metropolitana,Santiago,Prekinder,Alta,No,No
+220,8400669-0,M,2020-01-28,6,Metropolitana,Maipú,1b,Media,No,No
+221,7586674-4,M,2021-09-04,4,Valparaíso,Quilpué,Prekinder,Media,No,No
+222,10807923-1,M,2018-01-19,8,Valparaíso,Villa Alemana,2b,Baja,No,Sí
+223,10972004-2,M,2020-01-20,6,Metropolitana,La Florida,Kinder,Media,Sí,No
+224,17471760-5,M,2019-12-21,6,Biobío,Concepción,Kinder,Alta,No,No
+225,25671945-0,M,2017-01-14,9,Biobío,San Pedro De La Paz,3b,Media,No,No
+226,13106490-7,M,2017-12-20,8,Biobío,Talcahuano,2b,Media,No,No
+227,15034337-5,M,2016-06-08,9,Metropolitana,La Florida,3b,Baja,No,No
+228,11181786-0,M,2018-06-03,7,Biobío,Talcahuano,2b,Media,No,Sí
+229,13632523-7,F,2019-03-21,7,Biobío,Talcahuano,2b,Alta,No,Sí
+230,15696974-2,M,2017-01-30,9,Valparaíso,Villa Alemana,3b,Media,No,No
+231,24677223-7,M,2016-11-07,9,Biobío,Concepción,3b,Media,Sí,No
+232,18894068-6,F,2019-06-22,6,Valparaíso,Villa Alemana,1b,Media,No,Sí
+233,22069848-2,F,2021-04-19,5,Biobío,Coronel,Kinder,Media,No,No
+234,11993677-6,F,2021-10-24,4,Biobío,Concepción,Prekinder,Media,No,No
+235,16167754-1,M,2017-12-03,8,Metropolitana,Santiago,2b,Baja,No,No
+236,20218960-3,M,2017-07-10,8,Valparaíso,Quilpué,3b,Media,No,No
+237,18182762-4,M,2019-10-19,6,Valparaíso,Quilpué,1b,Media,Sí,No
+238,17362038-5,F,2020-08-02,5,Valparaíso,Villa Alemana,Prekinder,Media,Sí,No
+239,24609234-7,M,2020-12-23,5,Metropolitana,Santiago,Kinder,Media,No,Sí
+240,20508826-0,M,2016-09-27,9,Biobío,Concepción,3b,Baja,No,No
+241,12729685-7,F,2019-05-30,6,Valparaíso,Valparaíso,Kinder,Alta,No,Sí
+242,11928384-1,M,2017-03-06,9,Metropolitana,Santiago,3b,Media,Sí,No
+243,20890925-0,F,2019-07-29,6,Biobío,Coronel,1b,Baja,No,No
+244,16268253-4,M,2021-11-06,4,Metropolitana,Puente Alto,Prekinder,Media,Sí,Sí
+245,24378613-4,F,2016-07-06,9,Valparaíso,Quilpué,3b,Baja,Sí,No
+246,14645239-7,M,2018-04-05,8,Valparaíso,Valparaíso,3b,Baja,No,No
+247,13274977-7,M,2019-04-21,7,Biobío,San Pedro De La Paz,1b,Baja,No,No
+248,10339428-0,M,2017-06-04,8,Metropolitana,Santiago,3b,Media,Sí,No
+249,11335155-7,M,2020-04-08,6,Metropolitana,Santiago,1b,Baja,Sí,No
+250,17386671-7,F,2020-03-01,6,Metropolitana,Santiago,1b,Media,No,No
+251,13240182-2,M,2020-11-26,5,Biobío,Coronel,Prekinder,Media,No,No
+252,22778731-1,F,2019-12-16,6,Metropolitana,Santiago,Kinder,Baja,No,No
+253,16995957-1,F,2018-09-18,7,Valparaíso,Valparaíso,2b,Baja,Sí,No
+254,15768290-8,F,2020-08-28,5,Biobío,Coronel,Prekinder,Baja,No,Sí
+255,14242925-3,M,2018-09-20,7,Valparaíso,Valparaíso,2b,Media,No,No
+256,25899369-K,F,2021-10-31,4,Valparaíso,Villa Alemana,Prekinder,Alta,No,No
+257,16492085-2,M,2019-01-30,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+258,10138741-2,M,2020-04-09,6,Metropolitana,Maipú,1b,Alta,Sí,No
+259,24408352-2,M,2017-05-19,8,Valparaíso,Villa Alemana,2b,Media,Sí,No
+260,14662699-0,F,2019-04-15,7,Valparaíso,Quilpué,1b,Alta,No,No
+261,18107047-7,F,2019-08-27,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+262,15290382-2,F,2018-06-15,7,Biobío,San Pedro De La Paz,1b,Media,Sí,No
+263,8098836-1,M,2018-04-02,8,Valparaíso,Quilpué,2b,Alta,No,No
+264,17052736-6,M,2019-08-11,6,Metropolitana,La Florida,1b,Alta,Sí,No
+265,21420957-7,F,2018-11-05,7,Metropolitana,Maipú,1b,Alta,No,Sí
+266,21627772-4,F,2022-02-28,4,Metropolitana,Santiago,Prekinder,Baja,Sí,Sí
+267,22488627-8,F,2017-02-01,9,Valparaíso,Viña Del Mar,3b,Alta,No,No
+268,16182757-7,F,2018-02-12,8,Valparaíso,Valparaíso,2b,Media,No,Sí
+269,18329909-0,M,2020-10-07,5,Biobío,Concepción,Prekinder,Media,No,No
+270,13535573-4,F,2019-05-11,6,Metropolitana,Santiago,1b,Media,No,No
+271,16016561-3,M,2020-03-08,6,Valparaíso,Quilpué,Kinder,Alta,No,No
+272,18183702-3,M,2021-01-11,5,Metropolitana,Santiago,Prekinder,Media,No,No
+273,15079861-5,M,2018-12-21,7,Metropolitana,La Florida,1b,Baja,No,No
+274,9303821-5,M,2021-04-20,5,Biobío,Talcahuano,Kinder,Alta,No,No
+275,22859941-2,M,2017-07-10,8,Metropolitana,La Florida,3b,Media,No,No
+276,12868271-3,F,2017-04-02,9,Metropolitana,La Florida,3b,Media,No,No
+277,20046616-4,F,2018-04-12,8,Metropolitana,La Florida,2b,Baja,No,No
+278,14131639-8,F,2018-08-24,7,Metropolitana,Puente Alto,2b,Baja,No,No
+279,9086904-3,M,2018-07-19,7,Metropolitana,Puente Alto,1b,Media,No,No
+280,7508506-2,F,2020-07-22,5,Biobío,Talcahuano,Kinder,Alta,No,No
+281,12273205-1,M,2018-04-16,8,Biobío,San Pedro De La Paz,3b,Alta,No,No
+282,24443454-4,M,2021-12-08,4,Metropolitana,Maipú,Prekinder,Baja,No,No
+283,15101035-8,F,2018-07-18,7,Biobío,Concepción,1b,Media,No,No
+284,9888360-4,F,2018-11-11,7,Biobío,Concepción,2b,Alta,No,No
+285,17845917-0,M,2018-12-09,7,Biobío,San Pedro De La Paz,1b,Alta,Sí,No
+286,11232306-7,M,2019-03-22,7,Metropolitana,La Florida,1b,Alta,Sí,No
+287,18030455-4,F,2021-02-11,5,Metropolitana,Maipú,Kinder,Media,No,No
+288,10361659-K,F,2018-10-13,7,Metropolitana,Maipú,1b,Media,No,No
+289,18386243-4,F,2019-04-10,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+290,17381348-7,F,2019-03-08,7,Valparaíso,Quilpué,2b,Media,No,No
+291,20850984-4,F,2016-07-05,9,Valparaíso,Valparaíso,3b,Baja,No,No
+292,20169361-5,M,2019-05-19,6,Biobío,San Pedro De La Paz,1b,Media,No,Sí
+293,19376493-4,F,2020-09-20,5,Valparaíso,Quilpué,Prekinder,Media,No,No
+294,15796164-0,M,2019-10-07,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+295,9286894-6,F,2019-05-21,6,Biobío,Talcahuano,Kinder,Baja,No,No
+296,23942153-3,F,2017-09-16,8,Valparaíso,Villa Alemana,2b,Media,No,No
+297,11639695-4,M,2020-11-10,5,Metropolitana,Maipú,Kinder,Media,No,No
+298,9797064-8,F,2018-07-15,7,Valparaíso,Valparaíso,1b,Baja,Sí,No
+299,22937301-K,F,2020-03-31,6,Valparaíso,Quilpué,Kinder,Baja,No,No
+300,12061439-7,F,2019-02-01,7,Biobío,Concepción,2b,Baja,No,No
+301,11364537-K,F,2017-06-30,8,Valparaíso,Villa Alemana,2b,Alta,No,No
+302,11528801-3,M,2018-02-26,8,Valparaíso,Viña Del Mar,2b,Media,No,No
+303,14799613-8,F,2018-06-10,7,Biobío,San Pedro De La Paz,2b,Media,Sí,No
+304,13235790-8,F,2019-03-18,7,Valparaíso,Quilpué,2b,Media,No,Sí
+305,11411804-8,M,2020-12-25,5,Metropolitana,Maipú,Prekinder,Media,No,No
+306,8419850-0,F,2018-03-10,8,Valparaíso,Quilpué,3b,Alta,No,Sí
+307,23640950-6,F,2020-01-07,6,Metropolitana,Maipú,1b,Alta,No,No
+308,9819263-4,M,2018-11-23,7,Biobío,Concepción,2b,Media,No,No
+309,20208639-8,F,2019-11-16,6,Metropolitana,Puente Alto,Kinder,Media,Sí,No
+310,16720991-8,F,2018-07-09,7,Biobío,Talcahuano,1b,Baja,No,No
+311,17789832-5,F,2020-03-15,6,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+312,24349509-6,F,2019-12-11,6,Valparaíso,Villa Alemana,Kinder,Baja,Sí,No
+313,14885156-0,F,2017-02-14,9,Metropolitana,La Florida,3b,Alta,No,No
+314,21558904-0,F,2019-03-04,7,Biobío,Coronel,1b,Media,No,No
+315,23218796-8,F,2016-09-03,9,Biobío,San Pedro De La Paz,3b,Alta,No,No
+316,9745172-6,M,2018-01-25,8,Metropolitana,Maipú,2b,Alta,No,No
+317,19648782-8,F,2017-07-06,8,Valparaíso,Viña Del Mar,3b,Baja,No,No
+318,12918054-3,F,2020-06-30,5,Metropolitana,Santiago,Kinder,Media,No,Sí
+319,17978699-6,M,2020-03-25,6,Metropolitana,Santiago,Kinder,Media,No,No
+320,16169656-7,F,2021-03-31,5,Biobío,Talcahuano,Kinder,Media,No,No
+321,13328573-4,F,2021-02-17,5,Biobío,Concepción,Kinder,Baja,No,No
+322,23600723-K,F,2017-05-28,8,Metropolitana,Puente Alto,3b,Alta,Sí,Sí
+323,23433833-1,M,2022-03-01,4,Valparaíso,Quilpué,Prekinder,Baja,No,Sí
+324,7005034-3,M,2018-03-09,8,Biobío,San Pedro De La Paz,3b,Media,No,No
+325,17376777-3,F,2020-11-15,5,Valparaíso,Villa Alemana,Kinder,Media,No,No
+326,16102493-6,F,2018-02-19,8,Metropolitana,Santiago,2b,Baja,No,No
+327,19171428-9,M,2016-12-24,9,Biobío,Concepción,3b,Alta,No,No
+328,24369039-9,F,2019-09-29,6,Metropolitana,Maipú,1b,Baja,Sí,No
+329,21217001-K,M,2021-01-13,5,Valparaíso,Quilpué,Kinder,Baja,No,No
+330,17677438-0,F,2020-10-01,5,Valparaíso,Valparaíso,Prekinder,Alta,No,No
+331,12589335-4,F,2021-01-04,5,Valparaíso,Valparaíso,Kinder,Media,Sí,No
+332,16120973-8,M,2019-12-30,6,Metropolitana,Santiago,1b,Baja,Sí,No
+333,19120386-2,M,2021-12-19,4,Biobío,Coronel,Prekinder,Media,No,No
+334,23528892-6,F,2021-04-07,5,Valparaíso,Valparaíso,Kinder,Media,No,No
+335,20210626-1,M,2019-12-15,6,Metropolitana,La Florida,1b,Alta,No,No
+336,20755839-7,M,2020-02-23,6,Valparaíso,Viña Del Mar,1b,Media,No,No
+337,9503013-5,F,2019-11-21,6,Biobío,Coronel,1b,Alta,No,No
+338,19894558-7,F,2020-06-26,5,Valparaíso,Quilpué,Kinder,Alta,No,No
+339,8690535-0,M,2017-12-26,8,Valparaíso,Quilpué,2b,Alta,Sí,No
+340,25329960-2,M,2016-07-30,9,Valparaíso,Villa Alemana,3b,Media,No,No
+341,14945290-8,F,2018-05-17,7,Valparaíso,Villa Alemana,2b,Baja,No,No
+342,23910469-0,M,2020-04-06,6,Valparaíso,Quilpué,Kinder,Baja,No,No
+343,12128940-4,M,2017-03-01,9,Metropolitana,Santiago,3b,Alta,No,No
+344,23699018-9,M,2019-10-13,6,Valparaíso,Valparaíso,Kinder,Alta,No,No
+345,17823185-1,M,2020-01-11,6,Metropolitana,Santiago,Kinder,Media,Sí,No
+346,18733764-0,F,2017-07-04,8,Metropolitana,La Florida,2b,Baja,No,No
+347,17512415-K,F,2021-01-26,5,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+348,25797087-8,F,2020-04-20,6,Valparaíso,Quilpué,Kinder,Media,Sí,No
+349,24871656-4,F,2019-01-19,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+350,9073636-1,F,2018-12-31,7,Valparaíso,Quilpué,1b,Media,Sí,No
+351,11814812-3,F,2018-08-29,7,Valparaíso,Valparaíso,2b,Media,No,No
+352,12993010-0,M,2020-06-28,5,Metropolitana,Puente Alto,Kinder,Baja,Sí,No
+353,16768447-2,F,2021-12-25,4,Biobío,San Pedro De La Paz,Prekinder,Alta,No,No
+354,16759457-1,F,2017-07-31,8,Valparaíso,Valparaíso,3b,Baja,No,No
+355,7656809-6,M,2020-04-10,6,Metropolitana,Santiago,Kinder,Baja,No,No
+356,21552411-5,F,2021-05-01,4,Metropolitana,La Florida,Prekinder,Baja,No,No
+357,9021558-3,M,2016-08-02,9,Metropolitana,Maipú,3b,Baja,No,Sí
+358,22681743-3,M,2016-11-05,9,Biobío,Concepción,3b,Baja,No,No
+359,7301630-7,F,2019-10-01,6,Biobío,San Pedro De La Paz,1b,Alta,Sí,No
+360,9861301-0,F,2017-12-19,8,Valparaíso,Valparaíso,2b,Media,Sí,No
+361,10907377-6,M,2016-06-18,9,Biobío,Concepción,3b,Baja,Sí,No
+362,18847919-5,M,2018-05-13,7,Metropolitana,Santiago,2b,Baja,No,No
+363,24392132-5,M,2019-12-25,6,Metropolitana,La Florida,Kinder,Baja,No,No
+364,11044946-8,F,2021-03-25,5,Metropolitana,Puente Alto,Prekinder,Media,No,No
+365,20514798-9,M,2021-11-26,4,Valparaíso,Valparaíso,Prekinder,Media,No,No
+366,24330388-6,M,2017-08-31,8,Valparaíso,Villa Alemana,2b,Alta,No,No
+367,10324480-0,M,2018-04-07,8,Biobío,Talcahuano,2b,Media,Sí,No
+368,8966482-K,M,2018-04-25,7,Biobío,Coronel,1b,Media,No,No
+369,18883206-9,F,2017-11-27,8,Valparaíso,Valparaíso,3b,Alta,No,No
+370,20437175-3,M,2019-03-03,7,Valparaíso,Villa Alemana,1b,Alta,No,No
+371,24678864-3,F,2017-03-24,9,Biobío,Coronel,3b,Media,No,No
+372,12443602-0,M,2020-12-06,5,Biobío,Coronel,Prekinder,Media,No,No
+373,11296533-K,F,2020-08-29,5,Biobío,Talcahuano,Prekinder,Media,No,No
+374,20805738-8,F,2018-12-08,7,Metropolitana,Maipú,1b,Baja,Sí,No
+375,20825356-6,M,2018-05-25,7,Biobío,Concepción,2b,Alta,Sí,Sí
+376,24119941-1,M,2016-08-29,9,Metropolitana,La Florida,3b,Baja,No,No
+377,22936928-8,F,2019-09-22,6,Valparaíso,Villa Alemana,1b,Media,No,Sí
+378,20891752-4,M,2018-01-23,8,Valparaíso,Villa Alemana,2b,Baja,Sí,No
+379,10499593-6,M,2021-04-17,5,Metropolitana,Puente Alto,Prekinder,Baja,No,No
+380,21466924-6,M,2018-12-29,7,Metropolitana,La Florida,2b,Media,No,No
+381,8661580-K,F,2018-05-23,7,Valparaíso,Viña Del Mar,2b,Baja,No,No
+382,9829340-4,M,2019-11-06,6,Metropolitana,La Florida,1b,Media,Sí,Sí
+383,19295309-6,M,2019-04-01,7,Metropolitana,La Florida,1b,Baja,No,Sí
+384,12683148-9,M,2016-11-08,9,Biobío,Coronel,3b,Baja,No,Sí
+385,15602270-0,F,2020-04-19,6,Biobío,Coronel,Kinder,Alta,No,No
+386,22414223-1,M,2018-02-07,8,Metropolitana,Maipú,2b,Alta,No,No
+387,19169965-2,M,2018-04-10,8,Metropolitana,Maipú,2b,Media,No,No
+388,22383534-6,M,2017-12-01,8,Metropolitana,La Florida,3b,Alta,No,No
+389,22168284-K,F,2020-01-08,6,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+390,21085029-K,M,2020-05-16,5,Biobío,Coronel,Prekinder,Media,No,No
+391,17470790-6,M,2020-02-06,6,Valparaíso,Villa Alemana,1b,Media,No,No
+392,18777341-4,M,2018-05-23,7,Biobío,Talcahuano,1b,Media,No,No
+393,23221502-8,F,2020-10-31,5,Metropolitana,La Florida,Prekinder,Media,No,No
+394,23314734-4,M,2021-06-18,4,Metropolitana,Puente Alto,Prekinder,Media,No,No
+395,8938676-2,F,2021-05-29,4,Valparaíso,Quilpué,Prekinder,Alta,Sí,No
+396,20531626-8,M,2021-08-13,4,Biobío,Talcahuano,Prekinder,Baja,No,No
+397,22647578-9,M,2018-08-13,7,Metropolitana,Maipú,2b,Baja,Sí,No
+398,18456876-8,F,2018-05-06,7,Valparaíso,Viña Del Mar,2b,Alta,Sí,No
+399,21439661-9,M,2019-06-16,6,Valparaíso,Quilpué,Kinder,Media,No,No
+400,18664329-1,M,2017-07-06,8,Valparaíso,Valparaíso,2b,Media,No,Sí
+401,18294071-6,M,2019-04-04,7,Metropolitana,La Florida,1b,Media,Sí,No
+402,19302949-2,F,2018-02-09,8,Valparaíso,Valparaíso,3b,Baja,Sí,No
+403,13899652-0,M,2020-05-02,5,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+404,17265162-4,M,2019-06-07,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+405,11215180-K,F,2019-04-27,6,Valparaíso,Valparaíso,1b,Alta,No,No
+406,16598093-5,F,2021-09-18,4,Metropolitana,La Florida,Prekinder,Media,No,No
+407,10146244-3,M,2020-04-21,6,Valparaíso,Viña Del Mar,Kinder,Baja,No,No
+408,10349375-6,M,2019-07-15,6,Valparaíso,Villa Alemana,1b,Alta,No,No
+409,15344697-1,M,2017-07-30,8,Biobío,Talcahuano,2b,Media,Sí,No
+410,7935473-1,F,2019-11-16,6,Metropolitana,Santiago,Kinder,Baja,No,No
+411,20480592-1,F,2017-07-18,8,Metropolitana,Maipú,2b,Media,Sí,No
+412,24447183-0,F,2020-02-07,6,Biobío,Coronel,1b,Media,No,No
+413,16653316-4,F,2019-10-01,6,Metropolitana,Maipú,Kinder,Media,No,No
+414,20699403-9,M,2017-05-27,8,Biobío,Talcahuano,2b,Alta,No,No
+415,20666083-9,F,2016-10-12,9,Biobío,Coronel,3b,Alta,No,No
+416,7458650-2,F,2017-08-28,8,Metropolitana,Maipú,3b,Media,Sí,No
+417,13749524-0,M,2019-11-22,6,Biobío,San Pedro De La Paz,1b,Baja,No,No
+418,20438465-K,F,2016-10-26,9,Metropolitana,Santiago,3b,Baja,No,No
+419,11263481-K,F,2021-09-18,4,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+420,8158447-4,M,2019-03-17,7,Metropolitana,Maipú,2b,Baja,No,No
+421,9904884-3,F,2021-06-14,4,Valparaíso,Valparaíso,Prekinder,Alta,No,No
+422,25561669-0,F,2019-10-18,6,Metropolitana,Puente Alto,1b,Media,No,Sí
+423,19387093-0,M,2021-09-01,4,Metropolitana,Santiago,Prekinder,Alta,No,No
+424,7117467-1,F,2018-11-16,7,Metropolitana,La Florida,1b,Alta,No,No
+425,19188823-1,F,2018-07-22,7,Biobío,Concepción,1b,Alta,No,No
+426,12332289-7,F,2019-06-11,6,Valparaíso,Villa Alemana,1b,Baja,No,Sí
+427,23849734-3,F,2019-07-19,6,Biobío,Talcahuano,1b,Baja,No,Sí
+428,7769062-9,M,2018-02-10,8,Biobío,Concepción,2b,Alta,No,No
+429,16770483-1,M,2017-01-27,9,Valparaíso,Valparaíso,3b,Media,No,Sí
+430,11868833-5,F,2018-09-25,7,Valparaíso,Valparaíso,2b,Alta,Sí,Sí
+431,25737713-1,M,2021-05-11,4,Metropolitana,Puente Alto,Prekinder,Baja,Sí,Sí
+432,21514655-3,M,2017-05-13,8,Metropolitana,Puente Alto,3b,Alta,No,No
+433,14392802-5,M,2018-03-14,8,Valparaíso,Villa Alemana,3b,Baja,No,No
+434,7717265-6,M,2018-03-26,8,Biobío,Talcahuano,3b,Media,No,Sí
+435,11742547-9,F,2018-11-16,7,Metropolitana,Puente Alto,1b,Media,No,No
+436,25334190-8,F,2019-12-30,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+437,8911419-7,M,2018-12-04,7,Biobío,San Pedro De La Paz,1b,Media,Sí,No
+438,18795158-9,M,2020-11-18,5,Valparaíso,Valparaíso,Prekinder,Media,No,No
+439,20733362-K,M,2018-08-07,7,Metropolitana,Puente Alto,2b,Media,No,No
+440,20606619-6,M,2019-05-10,6,Valparaíso,Viña Del Mar,1b,Alta,No,No
+441,10169771-7,F,2020-07-12,5,Metropolitana,Santiago,Kinder,Media,No,Sí
+442,13364139-4,F,2019-02-06,7,Valparaíso,Villa Alemana,2b,Media,No,No
+443,18391193-8,F,2019-11-26,6,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+444,20355482-K,F,2019-02-07,7,Valparaíso,Viña Del Mar,2b,Media,No,No
+445,20158993-0,F,2018-04-21,8,Valparaíso,Viña Del Mar,3b,Alta,No,No
+446,11763757-3,F,2018-04-14,8,Metropolitana,Santiago,2b,Media,No,No
+447,16594577-0,F,2017-01-18,9,Metropolitana,La Florida,3b,Media,No,Sí
+448,10160305-3,M,2016-09-10,9,Biobío,Coronel,3b,Media,No,No
+449,19064657-7,F,2020-12-20,5,Biobío,Coronel,Prekinder,Alta,No,No
+450,20652681-0,M,2022-01-26,4,Metropolitana,Maipú,Prekinder,Baja,No,No
+451,22830010-2,M,2019-09-10,6,Metropolitana,Maipú,1b,Alta,No,No
+452,7569157-5,F,2018-06-21,7,Metropolitana,Santiago,2b,Alta,No,No
+453,22295345-4,F,2019-12-16,6,Valparaíso,Villa Alemana,1b,Baja,No,No
+454,18591839-1,M,2021-05-01,4,Metropolitana,Puente Alto,Prekinder,Media,No,No
+455,19584328-3,F,2018-10-21,7,Biobío,Talcahuano,2b,Baja,No,No
+456,10528601-6,M,2018-01-02,8,Metropolitana,Maipú,2b,Media,Sí,Sí
+457,21890303-1,M,2021-01-23,5,Metropolitana,La Florida,Prekinder,Baja,No,No
+458,10995963-7,F,2020-06-08,5,Metropolitana,Santiago,Kinder,Alta,No,No
+459,11168951-5,F,2019-11-19,6,Valparaíso,Valparaíso,Kinder,Media,No,No
+460,20128713-2,M,2021-11-09,4,Biobío,Talcahuano,Prekinder,Media,Sí,No
+461,8307433-2,M,2018-04-29,7,Valparaíso,Quilpué,1b,Media,No,No
+462,10468619-3,M,2016-07-31,9,Metropolitana,Maipú,3b,Baja,No,Sí
+463,16464956-K,F,2019-06-04,6,Valparaíso,Villa Alemana,Kinder,Media,Sí,No
+464,20597129-K,M,2020-12-18,5,Valparaíso,Valparaíso,Prekinder,Media,No,No
+465,11967398-8,F,2017-12-25,8,Metropolitana,Puente Alto,3b,Baja,No,No
+466,22813438-2,F,2018-06-17,7,Metropolitana,Maipú,1b,Baja,No,No
+467,12726549-3,F,2021-08-11,4,Valparaíso,Viña Del Mar,Prekinder,Baja,No,Sí
+468,23876745-5,M,2016-05-04,9,Metropolitana,Santiago,3b,Alta,No,No
+469,20157150-0,M,2018-12-05,7,Valparaíso,Valparaíso,2b,Media,No,No
+470,7188880-3,F,2019-09-24,6,Valparaíso,Viña Del Mar,1b,Baja,Sí,No
+471,14791124-K,F,2018-07-29,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+472,7800370-1,F,2019-01-20,7,Valparaíso,Villa Alemana,2b,Media,Sí,No
+473,19575412-7,M,2018-12-03,7,Metropolitana,La Florida,1b,Media,No,No
+474,23924157-2,M,2018-12-14,7,Biobío,San Pedro De La Paz,2b,Baja,No,Sí
+475,23694798-2,M,2022-04-20,4,Valparaíso,Villa Alemana,Prekinder,Baja,No,No
+476,22431937-9,M,2019-01-22,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+477,17251200-9,M,2020-11-07,5,Biobío,Coronel,Kinder,Alta,No,No
+478,7067096-2,F,2018-07-13,7,Metropolitana,Santiago,2b,Media,No,No
+479,7493240-3,F,2018-11-28,7,Metropolitana,La Florida,1b,Alta,No,No
+480,13169247-3,F,2016-08-11,9,Valparaíso,Villa Alemana,3b,Media,No,No
+481,13651831-9,M,2018-12-13,7,Biobío,Talcahuano,2b,Media,Sí,No
+482,23274077-6,M,2020-12-01,5,Valparaíso,Valparaíso,Kinder,Media,No,Sí
+483,12389574-8,M,2018-09-15,7,Valparaíso,Quilpué,1b,Baja,No,No
+484,20214990-3,M,2020-05-12,5,Metropolitana,Santiago,Prekinder,Baja,No,No
+485,23822526-K,M,2019-02-15,7,Metropolitana,Puente Alto,2b,Baja,No,No
+486,9924442-6,F,2020-02-09,6,Metropolitana,La Florida,Kinder,Baja,No,No
+487,10806152-4,F,2018-04-13,8,Valparaíso,Quilpué,2b,Alta,No,No
+488,13707528-6,M,2017-07-20,8,Biobío,San Pedro De La Paz,3b,Alta,Sí,No
+489,22069392-K,M,2018-09-26,7,Metropolitana,Santiago,1b,Media,No,No
+490,8485179-5,M,2019-05-25,6,Valparaíso,Valparaíso,Kinder,Baja,No,No
+491,19485775-9,M,2017-02-14,9,Metropolitana,Puente Alto,3b,Media,No,Sí
+492,8308062-2,F,2020-06-14,5,Metropolitana,Maipú,Prekinder,Alta,No,No
+493,12095424-0,F,2021-02-20,5,Biobío,Talcahuano,Kinder,Alta,No,Sí
+494,11169736-2,M,2019-06-23,6,Metropolitana,Santiago,1b,Baja,Sí,Sí
+495,8292137-K,F,2017-04-10,9,Valparaíso,Viña Del Mar,3b,Baja,Sí,No
+496,19280394-0,F,2020-03-18,6,Metropolitana,Santiago,Kinder,Media,Sí,No
+497,22853455-1,F,2019-02-08,7,Biobío,Concepción,1b,Media,No,No
+498,18862550-0,M,2019-03-30,7,Biobío,Talcahuano,1b,Media,No,No
+499,17810908-5,M,2020-12-25,5,Valparaíso,NA,Kinder,Media,No,No
+500,9505513-4,F,2020-05-17,5,Valparaíso,Viña Del Mar,Kinder,Alta,No,No
+501,10827690-0,M,2022-01-04,4,Metropolitana,Maipú,Prekinder,Media,No,No
+502,12374984-1,M,2016-06-13,9,Metropolitana,Puente Alto,3b,Baja,No,No
+503,16499938-5,M,2018-04-29,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+504,18264659-3,M,2017-09-14,8,Valparaíso,Viña Del Mar,2b,Media,No,No
+505,7133255-1,M,2019-09-23,6,Biobío,Concepción,1b,Media,No,No
+506,17188650-5,F,2020-01-05,6,Biobío,Talcahuano,1b,Media,No,No
+507,24162275-K,M,2017-07-29,8,Valparaíso,Villa Alemana,2b,Media,No,No
+508,18659764-9,M,2020-10-14,5,Valparaíso,Quilpué,Kinder,Media,Sí,No
+509,8726486-0,F,2017-10-28,8,Valparaíso,Villa Alemana,3b,Alta,No,No
+510,7040221-7,F,2017-07-30,8,Valparaíso,Quilpué,3b,Alta,No,No
+511,9522689-8,F,2019-08-21,6,Metropolitana,Santiago,Kinder,Baja,No,No
+512,23282085-2,M,2019-10-12,6,Biobío,San Pedro De La Paz,Kinder,Baja,No,No
+513,16806751-8,M,2018-05-25,7,Valparaíso,Villa Alemana,1b,Media,No,No
+514,12701318-8,M,2017-12-29,8,Metropolitana,La Florida,3b,Baja,No,Sí
+515,17910205-K,F,2018-06-28,7,Valparaíso,Quilpué,2b,Media,No,No
+516,10171681-9,M,2016-09-10,9,Valparaíso,Valparaíso,3b,Media,No,No
+517,23023016-3,M,2017-10-24,8,Metropolitana,Santiago,3b,Media,No,No
+518,9313111-2,M,2018-04-15,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+519,14191617-5,M,2018-10-27,7,Biobío,Coronel,1b,Media,No,No
+520,8454837-4,F,2018-12-29,7,Valparaíso,Quilpué,2b,Media,No,No
+521,10715738-2,F,2019-07-16,6,Valparaíso,Viña Del Mar,1b,Media,No,Sí
+522,7233629-K,M,2018-07-17,7,Metropolitana,Maipú,1b,Alta,No,No
+523,17138207-2,F,2019-01-06,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+524,7100545-6,M,2017-06-28,8,Biobío,Coronel,3b,Alta,No,No
+525,8439552-K,F,2022-04-05,4,Metropolitana,La Florida,Prekinder,Alta,No,No
+526,21229147-1,M,2017-11-09,8,Biobío,San Pedro De La Paz,3b,Alta,No,No
+527,8794347-0,M,2016-07-06,9,Metropolitana,Santiago,3b,Alta,No,No
+528,22986182-9,M,2019-03-07,7,Valparaíso,Quilpué,2b,Alta,No,No
+529,17579799-1,F,2019-05-22,6,Metropolitana,Puente Alto,1b,Media,No,Sí
+530,14526722-3,M,2016-05-06,9,Valparaíso,Valparaíso,3b,Media,No,No
+531,19283459-K,M,2019-07-07,6,Biobío,San Pedro De La Paz,1b,Alta,No,No
+532,7236618-2,M,2018-03-23,8,Valparaíso,Valparaíso,2b,Media,No,No
+533,24974711-0,F,2019-12-21,6,Valparaíso,Quilpué,1b,Baja,No,No
+534,10083130-2,M,2021-08-08,4,Metropolitana,Santiago,Prekinder,Media,No,No
+535,8392722-5,F,2019-06-11,6,Metropolitana,Santiago,Kinder,Media,No,No
+536,24108000-8,M,2020-01-01,6,Valparaíso,Viña Del Mar,1b,Baja,No,No
+537,22512677-5,M,2017-11-13,8,Biobío,Talcahuano,3b,Baja,No,No
+538,19075261-7,M,2019-11-21,6,Biobío,Coronel,Kinder,Media,No,No
+539,25340230-9,F,2019-09-21,6,Biobío,Coronel,Kinder,Alta,No,No
+540,16134631-9,M,2019-06-29,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+541,7527645-5,M,2021-04-10,5,Valparaíso,Quilpué,Prekinder,Media,No,No
+542,7966560-7,M,2018-12-02,7,Metropolitana,Maipú,1b,Media,No,No
+543,18946944-8,M,2018-12-10,7,Metropolitana,Maipú,2b,Media,No,No
+544,23953459-0,F,2017-04-13,9,Biobío,Talcahuano,3b,Media,No,No
+545,18313019-3,F,2020-10-01,5,Valparaíso,Quilpué,Prekinder,Media,No,No
+546,24551533-2,F,2017-04-07,9,Metropolitana,Santiago,3b,Media,No,No
+547,21981434-6,F,2022-04-11,4,Biobío,Coronel,Prekinder,Media,Sí,No
+548,18010546-8,F,2017-08-20,8,Valparaíso,Viña Del Mar,3b,Media,No,No
+549,7286259-4,F,2019-06-23,6,Valparaíso,Valparaíso,1b,Baja,No,No
+550,20482747-K,M,2018-12-11,7,Biobío,Concepción,2b,Media,Sí,No
+551,25976358-3,M,2019-11-18,6,Biobío,Concepción,1b,Baja,No,No
+552,24282780-5,M,2020-03-01,6,Biobío,Talcahuano,1b,Alta,No,No
+553,7744165-6,F,2020-02-14,6,Biobío,Coronel,Kinder,Baja,No,No
+554,15629346-K,F,2019-12-07,6,Valparaíso,Viña Del Mar,1b,Alta,No,No
+555,19293004-4,M,2017-05-24,8,Valparaíso,Viña Del Mar,3b,Media,No,Sí
+556,14092824-9,F,2020-04-05,6,Metropolitana,La Florida,1b,Alta,Sí,No
+557,8618546-0,F,2021-09-10,4,Metropolitana,Santiago,Prekinder,Alta,No,No
+558,12923768-1,F,2020-02-28,6,Valparaíso,Villa Alemana,1b,Media,No,No
+559,24860795-4,M,2018-08-07,7,Valparaíso,Quilpué,2b,Baja,No,No
+560,12411218-8,F,2020-04-29,5,Metropolitana,Maipú,Prekinder,Alta,No,No
+561,7958549-9,M,2019-06-26,6,Valparaíso,Quilpué,Kinder,Baja,Sí,No
+562,13564632-3,F,2021-12-14,4,Biobío,San Pedro De La Paz,Prekinder,Baja,No,No
+563,24087227-4,M,2019-09-08,6,Valparaíso,Villa Alemana,1b,Baja,No,No
+564,20473147-0,F,2018-08-14,7,Valparaíso,Viña Del Mar,1b,Media,No,No
+565,20753063-8,M,2020-01-15,6,Metropolitana,La Florida,1b,Alta,No,No
+566,24192739-0,M,2020-11-06,5,Biobío,Talcahuano,Prekinder,Media,No,No
+567,20158893-8,F,2019-02-07,7,Metropolitana,Puente Alto,1b,Alta,No,No
+568,15089609-3,M,2018-09-11,7,Metropolitana,Maipú,2b,Media,No,Sí
+569,24833215-3,M,2017-12-22,8,Metropolitana,Santiago,2b,Alta,No,No
+570,17923628-9,M,2017-09-25,8,Metropolitana,Puente Alto,3b,Media,No,No
+571,18372303-9,F,2020-11-14,5,Metropolitana,Maipú,Prekinder,Media,No,No
+572,21603362-0,F,2017-09-25,8,Valparaíso,Valparaíso,3b,Alta,Sí,No
+573,17853528-6,M,2017-01-19,9,Metropolitana,Puente Alto,3b,Alta,No,No
+574,8258578-4,M,2016-07-25,9,Biobío,Concepción,3b,Media,Sí,No
+575,14644237-5,M,2018-02-14,8,Valparaíso,Villa Alemana,3b,Alta,No,No
+576,8481205-3,F,2017-11-21,8,Valparaíso,Valparaíso,2b,Alta,No,No
+577,9663631-0,M,2019-11-15,6,Metropolitana,Puente Alto,1b,Media,No,No
+578,22400155-0,F,2021-01-24,5,Biobío,Concepción,Kinder,Alta,No,Sí
+579,25244174-0,M,2017-06-07,8,Valparaíso,Valparaíso,2b,Media,No,No
+580,22509829-2,M,2018-09-03,7,Metropolitana,Puente Alto,2b,Media,No,No
+581,18974031-2,M,2019-02-13,7,Biobío,San Pedro De La Paz,1b,Media,No,Sí
+582,7590757-3,F,2020-03-23,6,Metropolitana,Maipú,1b,Alta,Sí,No
+583,24160517-2,M,2020-01-22,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+584,23389521-7,M,2020-08-03,5,Valparaíso,Viña Del Mar,Prekinder,Baja,No,No
+585,10014211-K,M,2019-02-08,7,Metropolitana,La Florida,2b,Alta,No,No
+586,14505668-K,F,2018-06-01,7,Biobío,Coronel,1b,Baja,No,Sí
+587,24941651-8,F,2018-08-05,7,Metropolitana,Puente Alto,2b,Baja,No,No
+588,13867277-6,M,2017-05-27,8,Biobío,San Pedro De La Paz,3b,Media,No,No
+589,9021485-6,M,2017-10-25,8,Valparaíso,Valparaíso,3b,Media,No,No
+590,8915407-7,M,2018-04-04,8,Metropolitana,Maipú,3b,Media,No,Sí
+591,7548498-8,M,2018-12-13,7,Biobío,Concepción,2b,Media,No,Sí
+592,24618746-4,F,2016-12-12,9,Metropolitana,Maipú,3b,Media,Sí,Sí
+593,13494370-9,M,2020-01-11,6,Metropolitana,La Florida,1b,Alta,No,No
+594,10736417-1,F,2017-10-31,8,Valparaíso,Valparaíso,2b,Media,No,No
+595,15147004-3,M,2018-09-11,7,Valparaíso,Quilpué,2b,Alta,No,No
+596,9501001-2,M,2017-11-05,8,Metropolitana,La Florida,3b,Baja,No,No
+597,20349735-6,F,2018-10-14,7,Valparaíso,Viña Del Mar,2b,Media,No,No
+598,17316564-8,M,2019-09-02,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+599,7366415-0,M,2020-04-02,6,Metropolitana,Puente Alto,Kinder,Baja,No,No
+600,18703428-7,F,2020-05-21,5,Metropolitana,Puente Alto,Prekinder,Media,No,No
+601,9562234-6,M,2020-04-14,6,Valparaíso,Valparaíso,1b,Baja,No,No
+602,25832411-2,F,2016-11-05,9,Metropolitana,La Florida,3b,Alta,No,No
+603,23877363-0,M,2019-09-06,6,Valparaíso,Valparaíso,Kinder,Baja,No,No
+604,17162345-2,M,2020-03-16,6,Metropolitana,La Florida,1b,Media,No,No
+605,15443391-8,F,2019-06-24,6,Biobío,Concepción,1b,Media,No,No
+606,8150945-4,F,2018-07-06,7,Metropolitana,Santiago,1b,Media,No,No
+607,8731634-K,M,2020-12-06,5,Metropolitana,Maipú,Kinder,Alta,No,No
+608,10744120-4,F,2017-11-06,8,Biobío,Talcahuano,3b,Baja,No,No
+609,10293767-7,F,2021-05-21,4,Biobío,Concepción,Prekinder,Media,No,No
+610,14346843-8,M,2019-04-18,7,Biobío,San Pedro De La Paz,2b,Alta,No,No
+611,20378746-9,M,2017-06-14,8,Valparaíso,Viña Del Mar,3b,Baja,No,No
+612,16515260-6,M,2018-08-12,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+613,25397350-4,M,2016-08-29,9,Valparaíso,Villa Alemana,3b,Baja,No,No
+614,9920671-8,M,2020-02-16,6,Metropolitana,Maipú,1b,Media,No,No
+615,13370587-K,F,2019-06-23,6,Metropolitana,La Florida,Kinder,Alta,No,Sí
+616,22340971-0,M,2021-10-28,4,Valparaíso,Villa Alemana,Prekinder,Baja,No,No
+617,8356612-0,M,2020-03-02,6,Valparaíso,Quilpué,Kinder,Baja,No,Sí
+618,21363944-8,M,2017-09-27,8,Valparaíso,Villa Alemana,3b,Baja,No,No
+619,21843793-K,F,2020-09-30,5,Metropolitana,La Florida,Prekinder,Alta,No,No
+620,15000884-4,M,2017-08-31,8,Valparaíso,Valparaíso,2b,Media,No,No
+621,15817368-3,F,2021-08-05,4,Valparaíso,Viña Del Mar,Prekinder,Baja,Sí,No
+622,12791222-2,F,2019-11-16,6,Biobío,Coronel,1b,Media,No,No
+623,24503922-6,M,2019-10-13,6,Metropolitana,Santiago,Kinder,Media,No,No
+624,22737372-6,M,2021-04-22,5,Metropolitana,La Florida,Prekinder,Alta,No,No
+625,8509057-5,M,2021-12-07,4,Metropolitana,Santiago,Prekinder,Media,No,No
+626,13146676-2,F,2021-03-12,5,Valparaíso,Villa Alemana,Prekinder,Media,Sí,No
+627,21358890-2,M,2021-04-29,4,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+628,13920434-9,F,2018-07-28,7,Metropolitana,Maipú,1b,Alta,No,No
+629,19452047-K,M,2019-07-31,6,Valparaíso,Quilpué,1b,Media,No,No
+630,7545008-8,M,2019-10-06,6,Metropolitana,La Florida,Kinder,Media,No,No
+631,12241362-3,F,2016-10-11,9,Biobío,Concepción,3b,Media,No,Sí
+632,21084420-4,M,2018-04-03,8,Metropolitana,Santiago,2b,Baja,No,No
+633,21621223-K,F,2020-02-09,6,Biobío,Coronel,Kinder,Media,Sí,Sí
+634,7337242-0,F,2018-08-21,7,Metropolitana,La Florida,1b,Media,No,No
+635,25669000-2,M,2019-07-20,6,Valparaíso,Viña Del Mar,Kinder,Baja,Sí,No
+636,21706476-9,M,2020-10-31,5,Valparaíso,Viña Del Mar,Kinder,Baja,No,No
+637,12154409-4,M,2018-10-01,7,Biobío,Talcahuano,2b,Media,No,No
+638,10725454-0,F,2020-07-20,5,Biobío,San Pedro De La Paz,Prekinder,Baja,No,No
+639,16600704-4,M,2017-11-22,8,Metropolitana,Puente Alto,3b,Baja,Sí,No
+640,17269170-3,M,2019-08-08,6,Metropolitana,Santiago,Kinder,Baja,No,Sí
+641,10312379-1,F,2018-12-27,7,Metropolitana,La Florida,2b,Baja,No,No
+642,8623677-1,F,2016-12-07,9,Biobío,Concepción,3b,Media,No,No
+643,15563003-3,M,2019-11-27,6,Valparaíso,Quilpué,1b,Media,No,No
+644,22030829-5,F,2018-09-16,7,Valparaíso,Quilpué,2b,Baja,No,No
+645,10319196-0,F,2018-11-16,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+646,23365489-0,M,2019-02-24,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+647,7040210-1,F,2022-02-20,4,Biobío,Concepción,Prekinder,Alta,No,No
+648,16266356-9,F,2021-12-21,4,Metropolitana,La Florida,Prekinder,Media,No,No
+649,10715926-7,F,2019-12-29,6,Valparaíso,Quilpué,Kinder,Baja,Sí,No
+650,8910223-0,F,2018-05-11,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+651,12073349-1,M,2017-04-16,9,Biobío,Coronel,3b,Media,No,No
+652,13270762-K,M,2016-10-27,9,Metropolitana,Puente Alto,3b,Media,No,No
+653,15780008-0,F,2017-12-06,8,Metropolitana,Puente Alto,2b,Media,No,No
+654,7150707-0,F,2020-02-23,6,Biobío,Talcahuano,Kinder,Alta,Sí,No
+655,8911344-4,M,2020-03-31,6,Biobío,Talcahuano,Kinder,Media,No,No
+656,11929585-3,M,2019-08-10,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+657,23680061-5,M,2020-05-13,5,Metropolitana,Santiago,Prekinder,Alta,No,No
+658,23561426-3,M,2018-07-17,7,Biobío,San Pedro De La Paz,2b,Baja,No,No
+659,15891064-1,M,2019-08-07,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+660,11814238-3,F,2020-12-01,5,Valparaíso,Quilpué,Prekinder,Media,No,No
+661,23705008-5,F,2019-11-08,6,Valparaíso,Quilpué,1b,Alta,No,No
+662,12143843-0,F,2019-05-23,6,Biobío,Talcahuano,1b,Media,No,Sí
+663,8959587-3,M,2020-06-25,5,Metropolitana,La Florida,Kinder,Alta,No,No
+664,13815579-0,M,2019-11-07,6,Biobío,San Pedro De La Paz,1b,Alta,Sí,No
+665,20912129-0,M,2021-02-23,5,Valparaíso,Viña Del Mar,Kinder,Media,No,Sí
+666,22775197-7,F,2020-12-17,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+667,23771964-7,F,2018-03-14,8,Valparaíso,Viña Del Mar,3b,Alta,No,No
+668,9067094-8,M,2020-01-06,6,Metropolitana,Santiago,1b,Media,No,Sí
+669,20140020-1,F,2018-06-30,7,Valparaíso,Valparaíso,2b,Media,No,No
+670,16033059-4,F,2020-01-13,6,Valparaíso,Quilpué,1b,Baja,Sí,No
+671,10330183-7,F,2017-10-30,8,Metropolitana,La Florida,3b,Media,No,No
+672,9485794-6,F,2018-01-10,8,Metropolitana,Maipú,3b,Media,No,Sí
+673,21843701-6,F,2017-12-31,8,Valparaíso,Valparaíso,2b,Baja,No,No
+674,20146742-0,M,2018-06-18,7,Metropolitana,Puente Alto,2b,Alta,Sí,No
+675,18707912-2,M,2018-09-16,7,Valparaíso,Quilpué,2b,Media,Sí,No
+676,15134384-8,F,2019-06-05,6,Biobío,Coronel,1b,Media,Sí,No
+677,8365730-8,F,2019-04-04,7,Metropolitana,La Florida,2b,Baja,No,No
+678,18286854-1,M,2017-08-31,8,Metropolitana,Santiago,3b,Baja,No,No
+679,21301500-2,M,2020-03-17,6,Biobío,Concepción,1b,Media,No,No
+680,13302974-K,F,2020-02-03,6,Metropolitana,La Florida,1b,Alta,No,Sí
+681,11563342-0,F,2016-09-09,9,Biobío,Concepción,3b,Alta,No,No
+682,24241661-5,M,2019-12-03,6,Biobío,Coronel,Kinder,Media,Sí,Sí
+683,24466117-K,F,2017-09-10,8,Biobío,Coronel,3b,Alta,No,No
+684,11758443-0,F,2021-10-26,4,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+685,10896878-3,F,2019-02-05,7,Biobío,Concepción,1b,Baja,No,No
+686,21720064-0,F,2020-04-17,6,Metropolitana,Puente Alto,1b,Baja,No,No
+687,19490363-3,M,2019-11-27,6,Metropolitana,La Florida,1b,Media,Sí,No
+688,25407193-9,M,2020-08-18,5,Biobío,Coronel,Kinder,Alta,No,No
+689,8428052-0,F,2017-05-20,8,Biobío,Concepción,3b,Alta,No,No
+690,14461066-4,M,2020-11-02,5,Biobío,Concepción,Kinder,Media,Sí,No
+691,16541695-2,M,2018-09-17,7,Metropolitana,Puente Alto,2b,Media,No,No
+692,16174916-K,F,2021-03-12,5,Valparaíso,Valparaíso,Kinder,Baja,No,No
+693,9764568-3,M,2021-04-01,5,Biobío,San Pedro De La Paz,Kinder,Media,Sí,No
+694,24135741-3,M,2020-05-10,5,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+695,23153463-8,F,2016-05-21,9,Metropolitana,La Florida,3b,Alta,No,No
+696,24754929-1,M,2017-08-26,8,Valparaíso,Villa Alemana,2b,Baja,No,No
+697,11038472-3,M,2018-01-25,8,Metropolitana,Puente Alto,2b,Baja,No,Sí
+698,9626042-8,F,2020-01-02,6,Metropolitana,Maipú,1b,Media,No,No
+699,15359695-K,F,2017-05-18,8,Valparaíso,Villa Alemana,3b,Media,No,No
+700,20254053-K,F,2020-07-17,5,Metropolitana,Santiago,Kinder,Baja,No,No
+701,21561304-5,F,2017-07-24,8,Biobío,Coronel,2b,Media,No,No
+702,18887824-4,M,2020-10-09,5,Valparaíso,Quilpué,Kinder,Media,Sí,No
+703,16139338-2,M,2018-10-30,7,Metropolitana,Santiago,2b,Baja,Sí,Sí
+704,14763628-8,F,2019-04-08,7,Metropolitana,Puente Alto,2b,Media,No,No
+705,11347564-K,F,2021-04-13,5,Biobío,Coronel,Kinder,Media,No,No
+706,23970343-6,M,2019-12-02,6,Biobío,Talcahuano,Kinder,Media,No,Sí
+707,17602476-9,F,2019-10-17,6,Biobío,Concepción,1b,Media,No,No
+708,10502493-9,F,2021-02-07,5,Biobío,Concepción,Kinder,Media,No,No
+709,13790225-4,F,2017-05-09,8,Biobío,Coronel,2b,Media,Sí,No
+710,10947399-K,M,2018-06-16,7,Metropolitana,Santiago,2b,Alta,No,No
+711,16657525-7,F,2018-11-08,7,Biobío,San Pedro De La Paz,2b,Baja,No,No
+712,15100583-6,M,2021-08-21,4,Valparaíso,Viña Del Mar,Prekinder,Alta,Sí,No
+713,24203548-5,M,2016-10-01,9,Metropolitana,Santiago,3b,Baja,No,No
+714,23284123-7,F,2019-10-18,6,Biobío,Talcahuano,Kinder,Media,No,Sí
+715,18919525-1,F,2019-12-29,6,Valparaíso,Villa Alemana,1b,Media,No,No
+716,8134840-9,F,2016-09-06,9,Biobío,Concepción,3b,Media,No,No
+717,22600580-1,F,2020-03-26,6,Biobío,Coronel,Kinder,Media,Sí,No
+718,8564592-4,M,2018-04-22,8,Biobío,San Pedro De La Paz,3b,Baja,No,No
+719,24933095-0,F,2020-03-27,6,Metropolitana,Puente Alto,1b,Baja,No,No
+720,13146699-0,M,2017-01-22,9,Valparaíso,Quilpué,3b,Media,No,No
+721,23628951-1,M,2019-06-15,6,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+722,18027131-K,M,2019-08-23,6,Metropolitana,Santiago,1b,Media,Sí,No
+723,19389877-7,F,2017-01-29,9,Valparaíso,Valparaíso,3b,Alta,No,No
+724,17165347-4,M,2020-05-21,5,Biobío,Concepción,Kinder,Media,No,No
+725,19903188-3,F,2017-08-11,8,Metropolitana,La Florida,2b,Baja,No,No
+726,19861684-K,F,2020-03-09,6,Biobío,Coronel,1b,Media,No,No
+727,7943273-8,M,2018-06-14,7,Metropolitana,Santiago,1b,Media,No,No
+728,25537201-7,F,2016-08-21,9,Metropolitana,Puente Alto,3b,Alta,Sí,No
+729,20948807-4,M,2019-12-14,6,Biobío,Talcahuano,1b,Media,No,No
+730,25503174-6,F,2016-06-29,9,Metropolitana,Santiago,3b,Baja,Sí,No
+731,15770580-3,M,2019-12-12,6,Biobío,Coronel,1b,Alta,Sí,No
+732,14076899-K,F,2018-03-23,8,Biobío,Coronel,3b,Baja,No,No
+733,24562449-9,F,2019-01-26,7,Metropolitana,Santiago,2b,Alta,Sí,No
+734,9492629-4,M,2020-09-30,5,Metropolitana,Maipú,Kinder,Media,No,Sí
+735,17377235-1,M,2020-08-10,5,Biobío,Coronel,Prekinder,Media,Sí,No
+736,13003346-3,F,2019-09-12,6,Metropolitana,Santiago,1b,Baja,No,No
+737,23421014-0,F,2018-03-24,8,Valparaíso,Valparaíso,2b,Baja,No,No
+738,14654751-1,M,2019-07-05,6,Valparaíso,Viña Del Mar,1b,Media,No,No
+739,17328994-7,F,2019-09-06,6,Metropolitana,Puente Alto,1b,Media,No,No
+740,25012286-5,F,2018-07-07,7,Valparaíso,Villa Alemana,1b,Media,No,No
+741,17144412-1,F,2017-09-09,8,Metropolitana,Santiago,2b,Media,No,No
+742,17572504-0,M,2021-02-02,5,Metropolitana,Maipú,Kinder,Baja,No,No
+743,12909665-3,M,2020-05-02,5,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+744,16796418-3,M,2021-03-06,5,Biobío,Concepción,Kinder,Baja,No,No
+745,19369917-4,M,2018-04-29,7,Metropolitana,Maipú,1b,Baja,No,No
+746,17247213-5,F,2017-11-15,8,Valparaíso,Quilpué,3b,Media,No,Sí
+747,23711845-3,M,2018-02-19,8,Valparaíso,Villa Alemana,3b,Alta,No,No
+748,15877084-1,M,2022-03-13,4,Biobío,Coronel,Prekinder,Media,No,Sí
+749,17205715-0,M,2021-02-16,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+750,14211129-6,F,2018-07-30,7,Metropolitana,Santiago,2b,Media,No,No
+751,22755915-2,M,2018-06-07,7,Metropolitana,Puente Alto,2b,Baja,No,No
+752,11405580-K,F,2019-09-28,6,Biobío,Concepción,Kinder,Media,No,No
+753,22891933-0,F,2020-11-08,5,Valparaíso,Viña Del Mar,Prekinder,Baja,No,No
+754,10837373-5,M,2016-12-18,9,Biobío,Coronel,3b,Alta,No,No
+755,20134736-9,F,2017-08-03,8,Biobío,Concepción,3b,Media,No,No
+756,11473185-6,M,2018-09-26,7,Biobío,Concepción,1b,Alta,No,No
+757,21263554-2,F,2018-09-16,7,Metropolitana,Santiago,1b,Media,No,No
+758,15171904-K,M,2017-10-03,8,Biobío,San Pedro De La Paz,2b,Alta,Sí,No
+759,10165227-8,M,2020-08-27,5,Metropolitana,Puente Alto,Kinder,Media,No,No
+760,17515898-4,F,2020-07-12,5,Valparaíso,Viña Del Mar,Kinder,Baja,No,Sí
+761,16945594-8,M,2017-11-03,8,Valparaíso,Viña Del Mar,3b,Media,No,No
+762,16941305-5,F,2017-12-31,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+763,7043677-1,F,2018-11-27,7,Metropolitana,Santiago,1b,Media,No,No
+764,10605544-6,F,2020-09-02,5,Biobío,Coronel,Kinder,Alta,No,No
+765,17157213-1,F,2019-09-12,6,Valparaíso,Quilpué,1b,Alta,No,Sí
+766,24343843-8,F,2017-08-20,8,Valparaíso,Viña Del Mar,3b,Media,No,No
+767,21614207-2,M,2016-11-07,9,Biobío,Coronel,3b,Media,No,No
+768,24002925-2,M,2017-10-26,8,Biobío,Coronel,3b,Alta,No,No
+769,23887453-K,M,2017-05-03,8,Valparaíso,Valparaíso,2b,Media,No,No
+770,20434367-6,F,2018-10-07,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+771,7657220-1,F,2018-10-10,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+772,8156466-9,M,2020-10-11,5,Biobío,Talcahuano,Prekinder,Alta,No,No
+773,21295217-3,M,2021-04-10,5,Valparaíso,Quilpué,Prekinder,Media,No,No
+774,23380833-9,M,2019-01-22,7,Valparaíso,Valparaíso,1b,Media,No,No
+775,24088116-5,M,2019-06-16,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+776,19732000-8,M,2017-12-31,8,Metropolitana,Santiago,2b,Baja,No,No
+777,7476355-K,M,2021-04-07,5,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+778,24443293-9,M,2020-10-12,5,Biobío,Talcahuano,Kinder,Alta,Sí,No
+779,15898968-K,M,2019-05-10,6,Metropolitana,Maipú,Kinder,Alta,No,Sí
+780,18213418-K,M,2017-09-13,8,Metropolitana,Santiago,2b,Baja,No,No
+781,10634327-6,F,2018-08-04,7,Valparaíso,Valparaíso,2b,Alta,No,No
+782,10026681-0,M,2017-03-10,9,Valparaíso,Valparaíso,3b,Baja,No,No
+783,23151776-9,F,2019-08-30,6,Biobío,Coronel,Kinder,Media,No,No
+784,11451349-K,F,2017-05-12,8,Biobío,San Pedro De La Paz,2b,Alta,No,No
+785,11389290-1,F,2017-02-28,9,Valparaíso,Villa Alemana,3b,Media,No,No
+786,9147257-7,F,2019-01-17,7,Metropolitana,Maipú,2b,Baja,No,No
+787,25107886-6,M,2020-01-05,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+788,20068665-4,F,2017-09-30,8,Metropolitana,Puente Alto,2b,Media,No,No
+789,23485244-7,F,2018-10-06,7,Biobío,Coronel,1b,Baja,No,No
+790,16097615-5,F,2017-01-09,9,Valparaíso,Valparaíso,3b,Media,Sí,No
+791,22913373-5,F,2017-12-06,8,Biobío,Coronel,2b,Media,No,No
+792,22602762-3,M,2020-04-03,6,Valparaíso,Viña Del Mar,1b,Alta,No,No
+793,12696307-3,M,2019-11-25,6,Biobío,Concepción,Kinder,Baja,No,No
+794,10128773-7,F,2019-02-08,7,Biobío,Coronel,1b,Baja,Sí,No
+795,19200608-2,M,2020-11-20,5,Metropolitana,Santiago,Prekinder,Baja,No,No
+796,16568459-1,M,2018-11-06,7,Biobío,Talcahuano,2b,Alta,No,No
+797,19194369-9,F,2021-01-14,5,Biobío,Coronel,Prekinder,Alta,No,No
+798,25008126-7,M,2018-02-03,2,Biobío,Talcahuano,3b,Baja,No,No
+799,8882719-9,M,2016-12-06,9,Metropolitana,Santiago,3b,Baja,No,No
+800,19575842-7,M,2017-07-27,8,Valparaíso,Quilpué,3b,Media,No,No
+801,23911466-6,F,2019-09-22,6,Metropolitana,Puente Alto,Kinder,Alta,No,No
+802,24688599-3,F,2019-05-27,6,Biobío,Coronel,1b,Alta,No,No
+803,19405806-0,M,2021-12-20,4,Biobío,San Pedro De La Paz,Prekinder,Media,Sí,No
+804,19207105-1,F,2019-01-04,7,Biobío,Coronel,2b,Media,Sí,No
+805,13045378-6,M,2018-05-23,7,Metropolitana,Maipú,2b,Baja,No,No
+806,15679372-2,F,2020-11-18,5,Biobío,San Pedro De La Paz,Prekinder,Media,Sí,No
+807,20417587-9,F,2016-12-07,9,Metropolitana,Puente Alto,3b,Media,Sí,No
+808,22038536-2,M,2018-02-28,8,Biobío,Talcahuano,3b,Media,Sí,No
+809,19541146-6,F,2018-03-30,8,Biobío,Talcahuano,3b,Baja,No,Sí
+810,22519748-5,F,2017-10-27,8,Valparaíso,Valparaíso,2b,Baja,No,No
+811,12406039-1,M,2019-07-30,6,Metropolitana,Santiago,1b,Media,No,Sí
+812,7899756-1,F,2019-09-24,6,Metropolitana,La Florida,1b,Alta,No,No
+813,17050059-6,M,2019-09-04,6,Biobío,Talcahuano,Kinder,Media,No,No
+814,11201691-9,F,2017-05-31,8,Valparaíso,Villa Alemana,3b,Media,No,No
+815,21118926-6,F,2016-08-27,9,Valparaíso,Quilpué,3b,Media,No,No
+816,14655036-2,M,2019-04-27,6,Metropolitana,Puente Alto,1b,Media,No,No
+817,17022605-K,F,2020-06-15,5,Valparaíso,Valparaíso,Kinder,Alta,No,No
+818,21957051-5,F,2016-05-11,9,Valparaíso,Valparaíso,3b,Media,No,No
+819,25376288-2,M,2019-11-05,6,Biobío,Coronel,1b,Baja,No,No
+820,15688258-2,F,2019-02-13,7,Metropolitana,Santiago,1b,Alta,No,No
+821,7999759-2,M,2019-05-27,6,Metropolitana,Puente Alto,1b,Baja,No,Sí
+822,8662191-0,F,2017-03-14,9,Metropolitana,La Florida,3b,Media,No,No
+823,21369688-1,M,2018-01-02,8,Valparaíso,Quilpué,3b,Baja,Sí,No
+824,15053850-0,F,2018-09-18,7,Metropolitana,La Florida,2b,Media,Sí,No
+825,24387462-0,M,2017-11-12,8,Valparaíso,Villa Alemana,2b,Baja,No,No
+826,15031218-9,M,2021-07-11,4,Biobío,Concepción,Prekinder,Media,No,No
+827,9884992-K,M,2018-08-24,7,Biobío,San Pedro De La Paz,1b,Alta,No,No
+828,24503306-4,F,2020-08-10,5,Valparaíso,Valparaíso,Kinder,Media,No,No
+829,8637707-5,F,2017-11-08,8,Biobío,Concepción,2b,Alta,No,Sí
+830,8212707-6,M,2020-02-19,6,Metropolitana,La Florida,Kinder,Baja,No,Sí
+831,10775851-K,F,2017-02-01,9,Valparaíso,Quilpué,3b,Alta,No,No
+832,13425065-0,M,2021-03-22,5,Biobío,Coronel,Prekinder,Baja,No,No
+833,10721847-0,F,2018-08-16,7,Biobío,Concepción,1b,Alta,No,No
+834,17023558-5,F,2017-10-08,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+835,8729590-6,M,2020-07-01,5,Metropolitana,La Florida,Kinder,Alta,No,Sí
+836,12626042-3,M,2018-12-22,7,Valparaíso,Valparaíso,1b,Media,No,No
+837,19020841-2,M,2018-11-20,7,Valparaíso,Villa Alemana,1b,Media,No,Sí
+838,25019524-5,F,2016-07-21,9,Biobío,Concepción,3b,Baja,No,No
+839,7080474-9,M,2017-10-23,8,Biobío,Concepción,2b,Media,Sí,Sí
+840,15713223-1,F,2020-05-15,13,Metropolitana,La Florida,Kinder,Media,No,No
+841,23605710-K,M,2019-10-27,6,Biobío,Talcahuano,1b,Media,No,No
+842,10047145-6,F,2020-09-06,5,Biobío,Concepción,Prekinder,Baja,Sí,No
+843,11776287-6,F,2017-09-29,8,Valparaíso,Viña Del Mar,3b,Media,Sí,No
+844,14390390-3,F,2017-08-03,8,Biobío,Coronel,2b,Alta,No,No
+845,21084340-8,F,2018-06-15,7,Biobío,Concepción,2b,Media,No,No
+846,7263582-5,M,2019-12-27,6,Biobío,Coronel,1b,Alta,No,No
+847,19551496-2,M,2019-09-14,6,Metropolitana,Maipú,Kinder,Media,No,No
+848,10534826-7,F,2018-09-09,7,Metropolitana,La Florida,1b,Alta,Sí,No
+849,18142408-0,F,2021-03-19,5,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+850,7358684-1,F,2019-09-17,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+851,12365045-5,F,2016-07-24,9,Biobío,San Pedro De La Paz,3b,Media,No,No
+852,19473607-7,F,2017-06-30,8,Biobío,Coronel,2b,Media,No,No
+853,15720613-5,F,2019-05-27,6,Valparaíso,Villa Alemana,1b,Alta,No,No
+854,16775416-6,M,2020-06-30,5,Biobío,Talcahuano,Prekinder,Media,No,No
+855,9577799-3,M,2020-11-13,5,Metropolitana,La Florida,Prekinder,Media,Sí,No
+856,12066184-K,F,2018-01-03,8,Metropolitana,Santiago,2b,Baja,No,No
+857,24979770-8,F,2020-10-15,5,Valparaíso,Valparaíso,Kinder,Baja,No,Sí
+858,8686050-4,F,2017-05-19,8,Metropolitana,Puente Alto,2b,Media,No,No
+859,12145379-8,F,2020-12-28,5,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+860,22720058-6,M,2019-08-23,6,Valparaíso,Villa Alemana,1b,Media,No,No
+861,10607783-8,F,2018-11-25,7,Biobío,Concepción,1b,Alta,No,No
+862,10016635-9,M,2019-01-22,7,Metropolitana,Maipú,2b,Media,No,No
+863,23119823-7,F,2017-07-30,8,Biobío,San Pedro De La Paz,3b,Media,Sí,No
+864,18179180-5,F,2020-09-12,5,Metropolitana,Puente Alto,Prekinder,Media,No,No
+865,21744329-1,F,2020-12-25,5,Valparaíso,Quilpué,Kinder,Alta,No,No
+866,16565026-9,F,2019-03-18,7,Metropolitana,La Florida,2b,Alta,No,No
+867,18565983-5,M,2017-09-14,8,Biobío,San Pedro De La Paz,2b,Alta,Sí,No
+868,15244166-3,M,2017-10-26,8,Biobío,Talcahuano,2b,Media,No,No
+869,19772925-0,M,2018-05-01,7,Biobío,Coronel,2b,Media,No,No
+870,17727282-4,M,2020-11-17,5,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+871,25328575-7,F,2017-05-26,8,Biobío,Talcahuano,2b,Media,No,No
+872,17782238-3,F,2018-08-06,7,Biobío,Concepción,1b,Alta,No,No
+873,21635382-8,F,2021-12-06,4,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+874,10450717-1,F,2020-09-14,5,Valparaíso,Quilpué,Kinder,Media,Sí,No
+875,14509941-2,F,2017-08-24,8,Valparaíso,Quilpué,2b,Alta,Sí,No
+876,10351631-K,F,2017-05-23,8,Biobío,Concepción,3b,Baja,No,No
+877,22680638-9,M,2019-12-02,6,Biobío,San Pedro De La Paz,Kinder,Alta,No,No
+878,10587594-2,M,2020-04-09,6,Metropolitana,La Florida,1b,Baja,No,No
+879,12412604-K,F,2019-06-13,6,Valparaíso,NA,Kinder,Baja,No,Sí
+880,17747513-K,F,2018-06-23,7,Metropolitana,La Florida,1b,Media,Sí,No
+881,18008627-0,M,2016-09-01,9,Biobío,Concepción,3b,Baja,No,Sí
+882,10789429-6,M,2016-11-12,9,Valparaíso,Villa Alemana,3b,Media,No,No
+883,11197695-6,M,2018-03-30,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+884,13040326-0,F,2017-08-10,8,Biobío,Concepción,2b,Alta,No,No
+885,7448326-7,F,2021-07-09,4,Biobío,Concepción,Prekinder,Alta,Sí,No
+886,17406591-4,F,2019-03-10,7,Biobío,Coronel,2b,Alta,Sí,No
+887,14844954-3,M,2018-12-01,7,Valparaíso,Viña Del Mar,2b,Alta,Sí,No
+888,24545445-6,M,2018-08-14,7,Biobío,Talcahuano,2b,Alta,Sí,No
+889,23413583-2,M,2019-09-01,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+890,21149136-0,M,2016-10-13,9,Valparaíso,Quilpué,3b,Media,No,Sí
+891,9232751-0,M,2019-01-30,7,Valparaíso,Villa Alemana,1b,Media,No,No
+892,24054885-6,F,2019-01-24,7,Metropolitana,Puente Alto,2b,Baja,No,Sí
+893,22866924-9,F,2017-07-18,8,Metropolitana,Santiago,3b,Alta,No,No
+894,19861864-9,M,2018-01-20,8,Biobío,Talcahuano,2b,Media,No,No
+895,19619532-6,M,2018-02-12,8,Biobío,Talcahuano,2b,Media,No,No
+896,21428957-K,F,2022-03-20,4,Valparaíso,Valparaíso,Prekinder,Baja,No,Sí
+897,12890732-5,M,2019-12-07,6,Metropolitana,La Florida,Kinder,Alta,No,Sí
+898,21848320-2,M,2018-04-09,8,Metropolitana,La Florida,2b,Media,No,No
+899,18265607-8,M,2018-01-09,8,Valparaíso,Viña Del Mar,3b,Baja,No,No
+900,15554630-4,F,2017-08-02,8,Metropolitana,Santiago,2b,Media,No,No
+901,22772368-8,F,2017-12-06,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+902,17849005-3,M,2019-09-02,6,Valparaíso,Viña Del Mar,1b,Alta,No,No
+903,17768776-2,M,2020-03-20,6,Valparaíso,Valparaíso,Kinder,Media,Sí,No
+904,13797707-8,F,2019-02-20,7,Valparaíso,Quilpué,1b,Alta,No,No
+905,17261588-5,M,2019-09-10,6,Biobío,Coronel,1b,Alta,No,No
+906,10109093-3,F,2019-04-06,7,Metropolitana,Puente Alto,2b,Media,No,No
+907,12915562-0,F,2018-05-22,7,Biobío,Concepción,1b,Baja,No,No
+908,13512946-7,F,2018-03-25,8,Biobío,Concepción,3b,Media,No,Sí
+909,7300705-7,M,2018-11-02,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+910,16979862-7,F,2019-11-06,6,Metropolitana,Puente Alto,1b,Baja,No,No
+911,18455089-2,M,2020-04-20,6,Biobío,Talcahuano,Kinder,Alta,No,No
+912,18056382-3,F,2018-10-26,7,Metropolitana,Maipú,1b,Alta,No,No
+913,20785046-7,F,2022-04-10,4,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+914,10980820-1,M,2019-05-26,6,Valparaíso,Quilpué,1b,Baja,No,No
+915,11030605-9,F,2022-02-06,4,Metropolitana,La Florida,Prekinder,Baja,Sí,No
+916,19477901-9,F,2020-09-07,5,Biobío,Talcahuano,Kinder,Media,No,No
+917,8546332-K,M,2019-05-23,6,Metropolitana,Puente Alto,Kinder,Baja,No,No
+918,18932186-5,M,2020-11-28,5,Metropolitana,La Florida,Kinder,Alta,No,No
+919,8850831-4,M,2020-10-21,5,Biobío,Concepción,Prekinder,Media,Sí,Sí
+920,24179372-5,F,2018-11-08,7,Valparaíso,Viña Del Mar,2b,Baja,No,No
+921,22875161-0,M,2019-05-05,6,Biobío,Coronel,Kinder,Baja,No,No
+922,9174898-5,F,2020-06-23,5,Valparaíso,Valparaíso,Prekinder,Media,No,No
+923,16050382-2,F,2019-06-30,6,Metropolitana,Santiago,Kinder,Media,Sí,No
+924,22467136-1,F,2021-01-05,5,Metropolitana,La Florida,Prekinder,Media,No,No
+925,11381762-4,M,2016-11-21,9,Valparaíso,Valparaíso,3b,Baja,No,Sí
+926,23078862-0,F,2018-09-08,7,Biobío,Concepción,2b,Baja,Sí,No
+927,21472492-4,M,2019-06-17,6,Metropolitana,Santiago,Kinder,Baja,No,No
+928,14647970-3,F,2018-02-16,8,Metropolitana,NA,2b,Alta,No,No
+929,19264607-6,F,2019-02-05,7,Biobío,Talcahuano,1b,Alta,No,No
+930,22498175-5,F,2017-06-15,8,Valparaíso,Villa Alemana,2b,Alta,No,No
+931,22060420-2,F,2020-02-26,6,Metropolitana,Santiago,Kinder,Media,No,No
+932,18195385-7,F,2016-06-10,9,Biobío,San Pedro De La Paz,3b,Alta,No,Sí
+933,7068601-2,M,2018-06-29,7,Metropolitana,Maipú,2b,Baja,No,No
+934,8232315-6,M,2019-07-17,6,Metropolitana,Maipú,Kinder,Baja,No,Sí
+935,13451754-1,F,2019-07-31,6,Valparaíso,Viña Del Mar,1b,Baja,No,Sí
+936,12125506-K,M,2020-09-12,5,Biobío,Coronel,Prekinder,Baja,No,No
+937,7534792-1,F,2018-01-01,8,Metropolitana,Puente Alto,2b,Media,No,No
+938,25345174-1,F,2019-01-28,7,Biobío,Talcahuano,1b,Alta,No,No
+939,14862246-K,F,2020-01-06,6,Biobío,Talcahuano,1b,Media,No,No
+940,23592011-0,M,2021-07-28,4,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+941,17328461-8,M,2018-02-05,8,Biobío,San Pedro De La Paz,2b,Alta,No,No
+942,20997707-8,F,2018-04-09,8,Valparaíso,Valparaíso,2b,Alta,No,No
+943,24940433-K,F,2022-03-17,4,Metropolitana,Puente Alto,Prekinder,Alta,No,No
+944,12172770-9,F,2020-12-05,5,Metropolitana,Santiago,Prekinder,Media,No,No
+945,7199988-2,F,2019-05-16,6,Biobío,Concepción,Kinder,Media,Sí,No
+946,23010752-2,M,2018-08-24,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+947,22377772-3,M,2021-05-31,4,Metropolitana,La Florida,Prekinder,Media,No,No
+948,25438444-8,F,2020-01-31,6,Biobío,Concepción,1b,Baja,No,No
+949,19242622-9,F,2017-05-24,8,Metropolitana,Maipú,2b,Baja,No,No
+950,18741373-4,F,2022-02-01,4,Metropolitana,Santiago,Prekinder,Baja,No,No
+951,19988600-2,F,2020-01-31,6,Biobío,Coronel,Kinder,Media,Sí,No
+952,14539451-1,M,2017-05-24,8,Valparaíso,Villa Alemana,2b,Media,No,No
+953,23900692-7,F,2017-04-15,9,Metropolitana,Santiago,3b,Media,No,No
+954,18954192-9,M,2018-07-21,7,Biobío,Talcahuano,1b,Alta,No,No
+955,24281137-6,F,2019-03-11,7,Metropolitana,La Florida,2b,Media,No,No
+956,19969448-3,M,2016-10-22,9,Biobío,San Pedro De La Paz,3b,Media,No,No
+957,14183322-3,M,2016-06-27,9,Valparaíso,Quilpué,3b,Media,Sí,No
+958,19097674-5,F,2020-05-20,5,Biobío,Concepción,Kinder,Alta,No,No
+959,25881391-2,F,2018-09-18,7,Biobío,Coronel,2b,Media,No,No
+960,8679152-6,F,2019-04-07,7,Biobío,San Pedro De La Paz,1b,Alta,No,No
+961,12146434-2,M,2017-09-24,8,Metropolitana,La Florida,3b,Baja,No,No
+962,25442075-3,M,2017-08-29,8,Valparaíso,Villa Alemana,2b,Media,No,No
+963,14408084-8,M,2021-09-12,4,Valparaíso,Valparaíso,Prekinder,Media,No,No
+964,7996500-0,M,2017-06-29,8,Biobío,San Pedro De La Paz,2b,Media,No,Sí
+965,17317101-4,F,2016-06-21,9,Biobío,San Pedro De La Paz,3b,Alta,No,No
+966,9370124-9,M,2020-05-27,5,Metropolitana,Santiago,Prekinder,Media,No,No
+967,11383814-3,F,2022-01-19,4,Valparaíso,Quilpué,Prekinder,Media,No,No
+968,16217041-1,M,2017-11-21,8,Biobío,Coronel,2b,Alta,Sí,No
+969,8773788-4,F,2017-12-11,8,Valparaíso,Villa Alemana,3b,Media,No,No
+970,12024193-0,M,2019-01-07,7,Valparaíso,Valparaíso,1b,Alta,No,No
+971,25704429-4,F,2020-05-23,5,Biobío,Concepción,Prekinder,Alta,No,No
+972,16905430-2,M,2018-03-16,8,Biobío,Concepción,3b,Baja,No,No
+973,11840306-0,M,2018-11-02,7,Valparaíso,Viña Del Mar,1b,Media,No,No
+974,9972952-9,M,2020-02-02,6,Valparaíso,Viña Del Mar,1b,Media,No,No
+975,24350766-2,M,2021-01-06,5,Metropolitana,Santiago,Prekinder,Alta,No,No
+976,8568072-7,M,2017-07-15,8,Biobío,Coronel,3b,Alta,No,No
+977,11932988-0,F,2020-12-19,5,Metropolitana,Santiago,Kinder,Media,No,No
+978,17304619-6,M,2019-09-11,6,Metropolitana,Maipú,1b,Baja,Sí,No
+979,15981827-6,F,2019-05-13,6,Valparaíso,Viña Del Mar,1b,Baja,No,Sí
+980,9928033-K,M,2017-01-27,9,Biobío,Talcahuano,3b,Baja,No,No
+981,25718895-9,F,2017-07-10,8,Metropolitana,Santiago,2b,Baja,No,No
+982,23475698-4,F,2020-02-09,6,Metropolitana,Maipú,1b,Alta,Sí,Sí
+983,12378230-6,F,2021-01-30,5,Metropolitana,La Florida,Kinder,Baja,Sí,No
+984,16181524-1,F,2018-05-26,7,Metropolitana,Maipú,2b,Media,No,No
+985,16143902-K,F,2018-08-31,7,Biobío,Concepción,2b,Alta,Sí,No
+986,12781025-2,M,2018-08-30,7,Valparaíso,Viña Del Mar,1b,Baja,No,No
+987,11439557-9,M,2019-08-31,6,Valparaíso,Viña Del Mar,Kinder,Alta,No,No
+988,11377699-8,F,2019-05-29,6,Biobío,Coronel,1b,Baja,No,No
+989,24919314-1,F,2021-10-08,4,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+990,22137644-6,M,2020-04-08,6,Biobío,Coronel,1b,Media,No,No
+991,9692659-7,F,2019-10-18,6,Valparaíso,Villa Alemana,1b,Alta,No,Sí
+992,23730620-2,M,2017-06-15,8,Biobío,Concepción,3b,Baja,No,No
+993,7661697-6,F,2018-07-30,7,Biobío,Coronel,2b,Media,Sí,No
+994,13687906-5,F,2018-05-12,7,Biobío,Coronel,2b,Alta,No,No
+995,8183044-5,M,2018-02-27,8,Valparaíso,Valparaíso,2b,Alta,Sí,No
+996,23788187-3,F,2018-07-28,7,Metropolitana,Maipú,2b,Baja,No,No
+997,23872443-6,M,2020-03-05,6,Valparaíso,Valparaíso,1b,Baja,No,No
+998,12967390-4,M,2017-01-22,9,Valparaíso,Quilpué,3b,Media,No,No
+999,21408132-6,F,2018-06-13,7,Biobío,Concepción,1b,Baja,No,No
+1000,20551376-0,M,2022-01-03,4,Valparaíso,Valparaíso,Prekinder,Media,No,No
+1001,19866872-1,M,2017-10-27,8,Valparaíso,Villa Alemana,2b,Media,No,No
+1002,20340069-0,F,2017-11-17,8,Valparaíso,Villa Alemana,3b,Media,No,No
+1003,24527240-7,F,2017-10-10,8,Metropolitana,La Florida,2b,Baja,Sí,No
+1004,15693417-2,F,2020-10-02,5,Metropolitana,Maipú,Kinder,Media,Sí,No
+1005,13713895-1,F,2018-07-12,7,Valparaíso,Quilpué,1b,Media,No,No
+1006,12590709-2,M,2017-10-09,8,Metropolitana,Santiago,2b,Alta,Sí,No
+1007,14869777-0,M,2020-06-27,5,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1008,22248918-9,M,2020-03-26,6,Valparaíso,Valparaíso,1b,Media,No,No
+1009,7525272-6,M,2021-04-15,5,Metropolitana,Santiago,Kinder,Media,Sí,No
+1010,16179023-6,F,2017-08-29,8,Metropolitana,La Florida,2b,Alta,No,No
+1011,12711437-9,F,2016-11-03,9,Biobío,Coronel,3b,Media,No,No
+1012,12439673-6,F,2019-11-09,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1013,16517980-0,F,2021-01-24,5,Metropolitana,Puente Alto,Kinder,Baja,No,No
+1014,21912074-9,F,2019-11-22,6,Valparaíso,Valparaíso,1b,Media,No,No
+1015,15093998-K,M,2017-11-21,8,Valparaíso,Villa Alemana,3b,Baja,No,No
+1016,16167831-2,M,2016-07-20,9,Biobío,Talcahuano,3b,Media,No,No
+1017,23201523-8,M,2020-03-03,6,Biobío,Concepción,Kinder,Alta,No,Sí
+1018,24294116-5,F,2018-04-15,8,Metropolitana,Maipú,2b,Alta,No,No
+1019,20308093-1,F,2017-02-05,9,Valparaíso,Valparaíso,3b,Media,Sí,No
+1020,14583382-9,M,2018-02-26,8,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1021,23266679-8,F,2017-09-24,8,Biobío,Coronel,3b,Baja,No,No
+1022,22190178-6,F,2018-07-01,7,Biobío,NA,2b,Alta,No,No
+1023,22445902-2,F,2018-06-17,7,Metropolitana,Maipú,1b,Media,Sí,No
+1024,23701459-7,F,2018-01-24,8,Valparaíso,Quilpué,2b,Baja,Sí,Sí
+1025,12269101-8,F,2018-01-15,8,Biobío,Coronel,2b,Alta,No,No
+1026,11689707-6,F,2017-12-05,8,Valparaíso,Villa Alemana,3b,Alta,No,No
+1027,25497090-8,M,2018-12-02,7,Valparaíso,Villa Alemana,2b,Media,Sí,No
+1028,9924994-4,F,2019-01-22,7,Metropolitana,Puente Alto,2b,Baja,No,No
+1029,16614933-0,M,2019-10-29,6,Biobío,San Pedro De La Paz,1b,Baja,No,No
+1030,8415746-0,F,2021-01-08,5,Biobío,Concepción,Kinder,Media,No,No
+1031,8559319-K,M,2021-10-23,4,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1032,17518295-2,F,2018-04-13,8,Valparaíso,Valparaíso,3b,Baja,No,No
+1033,10541734-2,M,2018-11-06,7,Biobío,Concepción,1b,Media,No,No
+1034,19633096-3,F,2018-11-09,7,Metropolitana,Maipú,1b,Alta,Sí,No
+1035,15663363-0,F,2021-01-02,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+1036,12092758-1,F,2021-12-07,4,Valparaíso,Valparaíso,Prekinder,Baja,Sí,No
+1037,19783812-9,M,2021-01-22,5,Valparaíso,Valparaíso,Prekinder,Alta,Sí,No
+1038,7826567-2,F,2020-08-03,5,Biobío,San Pedro De La Paz,Prekinder,Alta,No,No
+1039,7094470-9,F,2017-07-17,8,Valparaíso,Quilpué,2b,Media,No,No
+1040,10869592-K,M,2018-10-06,7,Valparaíso,Valparaíso,1b,Alta,No,No
+1041,23713309-K,F,2021-03-02,5,Valparaíso,Viña Del Mar,Kinder,Media,Sí,No
+1042,12320442-8,F,2020-10-06,5,Valparaíso,Viña Del Mar,Kinder,Baja,No,No
+1043,10682831-0,M,2019-07-15,6,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+1044,21323051-K,M,2021-11-25,4,Biobío,San Pedro De La Paz,Prekinder,Baja,Sí,Sí
+1045,11033643-1,F,2021-01-01,5,Valparaíso,Valparaíso,Prekinder,Baja,No,No
+1046,13557956-3,M,2018-10-08,7,Metropolitana,La Florida,1b,Baja,No,No
+1047,24310491-7,M,2018-11-10,7,Metropolitana,Puente Alto,2b,Media,Sí,No
+1048,21501274-5,F,2021-02-20,5,Biobío,San Pedro De La Paz,Kinder,Baja,No,No
+1049,20840342-7,M,2018-03-08,8,Metropolitana,La Florida,2b,Media,No,No
+1050,14717868-3,F,2018-04-04,8,Valparaíso,Viña Del Mar,2b,Alta,No,No
+1051,9054955-2,F,2016-05-02,9,Biobío,Concepción,3b,Media,No,No
+1052,22925577-2,M,2021-01-15,5,Metropolitana,La Florida,Prekinder,Baja,No,No
+1053,23736635-8,M,2018-03-13,8,Biobío,Talcahuano,2b,Baja,No,No
+1054,17047471-4,M,2019-04-03,7,Metropolitana,La Florida,1b,Media,No,No
+1055,19768344-5,F,2018-10-28,7,Valparaíso,Valparaíso,2b,Media,No,No
+1056,23657349-9,M,2017-04-23,8,Metropolitana,Santiago,2b,Alta,Sí,No
+1057,10514635-4,F,2022-03-22,4,Biobío,Talcahuano,Prekinder,Media,Sí,No
+1058,22884352-3,F,2016-12-28,9,Valparaíso,Quilpué,3b,Media,Sí,No
+1059,16782347-7,M,2019-06-23,6,Valparaíso,Villa Alemana,1b,Alta,No,No
+1060,22449114-K,F,2018-11-08,7,Metropolitana,Maipú,2b,Baja,Sí,No
+1061,19914896-3,F,2018-05-15,7,Biobío,Concepción,1b,Media,No,No
+1062,17594618-5,M,2018-07-09,7,Metropolitana,Puente Alto,2b,Media,No,No
+1063,9949155-1,M,2018-08-05,7,Valparaíso,Valparaíso,2b,Baja,No,No
+1064,10686975-2,F,2020-05-30,5,Biobío,Coronel,Kinder,Baja,No,No
+1065,25897743-0,M,2018-01-16,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+1066,9585518-1,F,2019-12-30,6,Metropolitana,Maipú,1b,Alta,No,No
+1067,10943539-7,F,2020-03-16,6,Valparaíso,Quilpué,Kinder,Media,No,No
+1068,16870396-3,M,2018-09-25,7,Biobío,Coronel,2b,Alta,Sí,No
+1069,17139598-1,F,2020-06-30,5,Biobío,Talcahuano,Kinder,Media,Sí,No
+1070,15843428-3,M,2017-08-03,8,Biobío,Talcahuano,2b,Media,Sí,No
+1071,21489265-5,M,2017-11-16,8,Valparaíso,Quilpué,3b,Media,No,No
+1072,12768037-3,F,2017-07-11,8,Valparaíso,Valparaíso,3b,Media,No,Sí
+1073,14083789-5,M,2020-02-04,6,Metropolitana,Santiago,Kinder,Alta,No,No
+1074,13037368-3,M,2017-08-15,8,Valparaíso,Villa Alemana,2b,Media,No,No
+1075,9091948-5,M,2020-06-04,5,Valparaíso,Villa Alemana,Kinder,Baja,Sí,No
+1076,16039935-3,M,2019-10-19,6,Metropolitana,Maipú,Kinder,Media,No,No
+1077,10978217-K,M,2020-02-03,6,Metropolitana,Puente Alto,1b,Alta,No,No
+1078,17637776-4,M,2018-08-20,7,Biobío,Talcahuano,1b,Media,Sí,No
+1079,21003175-8,M,2018-04-23,7,Metropolitana,La Florida,1b,Baja,No,Sí
+1080,25311386-3,F,2018-08-07,7,Valparaíso,Quilpué,2b,Alta,No,No
+1081,16294294-4,M,2018-03-29,8,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1082,23197992-1,M,2021-02-19,5,Valparaíso,Valparaíso,Prekinder,Media,No,No
+1083,20365759-3,M,2018-10-26,7,Biobío,Talcahuano,2b,Media,No,No
+1084,15671017-0,M,2020-04-19,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1085,14946611-5,M,2018-04-24,7,Biobío,Talcahuano,1b,Baja,No,No
+1086,23065476-K,M,2017-02-17,9,Biobío,Coronel,3b,Baja,No,No
+1087,7121088-9,M,2021-03-08,5,Valparaíso,Villa Alemana,Kinder,Media,No,Sí
+1088,14990651-2,F,2019-09-02,6,Valparaíso,Valparaíso,1b,Media,No,Sí
+1089,25166361-K,M,2019-11-20,6,Biobío,Talcahuano,Kinder,Media,No,No
+1090,7620778-3,M,2019-05-04,6,Valparaíso,Valparaíso,Kinder,Baja,No,No
+1091,15399367-6,F,2020-02-12,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1092,19821481-8,M,2018-11-05,7,Biobío,Concepción,1b,Baja,No,No
+1093,7618860-8,M,2018-02-18,8,Biobío,Concepción,3b,Baja,Sí,No
+1094,19472916-0,M,2018-12-13,7,Valparaíso,Quilpué,2b,Baja,Sí,No
+1095,16647520-4,F,2020-04-22,6,Biobío,Talcahuano,1b,Media,Sí,No
+1096,21549589-5,F,2016-08-19,9,Valparaíso,Viña Del Mar,3b,Baja,No,No
+1097,7606333-9,F,2017-09-02,8,Valparaíso,Viña Del Mar,2b,Alta,Sí,No
+1098,19305354-K,F,2017-09-01,8,Biobío,Coronel,2b,Media,No,No
+1099,8355822-5,M,2018-04-14,8,Metropolitana,Maipú,3b,Baja,No,No
+1100,22478845-4,M,2019-02-01,7,Biobío,Coronel,2b,Media,No,No
+1101,9169619-4,M,2017-05-26,8,Valparaíso,Valparaíso,3b,Baja,Sí,No
+1102,16717049-3,F,2020-01-01,6,Biobío,Concepción,1b,Baja,No,No
+1103,13071622-1,F,2017-12-12,8,Valparaíso,Valparaíso,3b,Alta,No,No
+1104,10831148-K,F,2018-11-14,7,Metropolitana,Santiago,1b,Baja,No,No
+1105,16144466-0,F,2018-03-03,8,Valparaíso,Villa Alemana,3b,Alta,No,No
+1106,25607639-1,F,2019-01-12,7,Valparaíso,Quilpué,1b,Baja,No,Sí
+1107,22157838-6,F,2018-12-23,7,Biobío,Talcahuano,1b,Media,No,No
+1108,20907170-6,M,2016-10-22,9,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1109,24023878-2,M,2020-06-29,5,Valparaíso,Valparaíso,Kinder,Alta,No,No
+1110,15406340-1,M,2017-11-26,8,Metropolitana,Santiago,3b,Media,No,No
+1111,17409281-3,M,2020-11-22,5,Biobío,Talcahuano,Prekinder,Media,No,No
+1112,12327309-8,M,2020-02-20,6,Biobío,Coronel,Kinder,Media,No,No
+1113,7292582-7,F,2018-06-16,7,Metropolitana,La Florida,1b,Media,No,No
+1114,21581755-8,M,2019-04-19,7,Biobío,Coronel,2b,Baja,No,No
+1115,13903131-7,M,2019-02-06,7,Valparaíso,Valparaíso,2b,Alta,No,No
+1116,18299093-7,M,2021-04-22,5,Metropolitana,Santiago,Kinder,Media,Sí,No
+1117,12739069-2,F,2019-06-01,6,Metropolitana,La Florida,Kinder,Media,No,No
+1118,11313884-0,M,2020-04-07,6,Metropolitana,Puente Alto,1b,Baja,No,No
+1119,25606686-K,F,2019-04-22,7,Valparaíso,Villa Alemana,2b,Baja,No,No
+1120,11860132-4,M,2017-08-15,8,Valparaíso,Villa Alemana,2b,Baja,No,No
+1121,25017713-6,M,2019-07-02,6,Biobío,Coronel,Kinder,Media,Sí,No
+1122,25541860-3,F,2017-12-19,8,Biobío,Coronel,3b,Alta,No,No
+1123,19221044-4,F,2019-07-09,6,Valparaíso,Viña Del Mar,1b,Media,No,No
+1124,16689675-2,M,2017-01-11,9,Valparaíso,Viña Del Mar,3b,Media,No,Sí
+1125,11965592-8,M,2016-07-31,9,Valparaíso,Villa Alemana,3b,Baja,Sí,No
+1126,18079759-4,F,2018-07-05,7,Valparaíso,Quilpué,2b,Media,No,No
+1127,25630703-5,F,2020-04-24,5,Metropolitana,La Florida,Kinder,Media,No,No
+1128,16429677-7,M,2018-05-09,7,Valparaíso,Quilpué,2b,Media,No,No
+1129,7235628-7,F,2017-10-06,8,Metropolitana,Puente Alto,2b,Media,No,Sí
+1130,19394245-6,F,2020-06-07,5,Metropolitana,Puente Alto,Kinder,Media,No,No
+1131,7212725-3,F,2019-10-22,6,Biobío,Concepción,1b,Baja,No,Sí
+1132,21038412-4,F,2019-01-24,7,Metropolitana,La Florida,2b,Alta,No,No
+1133,17539290-3,F,2019-01-12,7,Biobío,San Pedro De La Paz,1b,Alta,No,Sí
+1134,10223306-1,F,2019-05-05,6,Valparaíso,Villa Alemana,1b,Media,No,Sí
+1135,12228092-3,M,2017-08-14,8,Biobío,Concepción,3b,Media,No,No
+1136,16113874-2,M,2018-08-18,7,Metropolitana,Maipú,2b,Alta,No,Sí
+1137,7488997-K,F,2019-10-16,6,Metropolitana,La Florida,1b,Media,No,No
+1138,21470468-1,M,2018-01-27,8,Biobío,San Pedro De La Paz,2b,Baja,No,No
+1139,24311291-2,F,2018-06-26,7,Biobío,Concepción,2b,Alta,No,Sí
+1140,17470997-1,M,2017-05-17,8,Valparaíso,Valparaíso,3b,Baja,No,No
+1141,10421150-6,M,2017-12-07,8,Biobío,Concepción,3b,Media,No,No
+1142,7052021-K,M,2019-10-16,6,Biobío,San Pedro De La Paz,1b,Media,No,Sí
+1143,12717777-K,M,2019-07-22,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+1144,16440587-6,M,2018-08-16,7,Valparaíso,Valparaíso,1b,Baja,No,No
+1145,20219055-K,M,2017-06-07,8,Metropolitana,Puente Alto,3b,Baja,No,No
+1146,23427962-7,F,2022-01-12,4,Valparaíso,Quilpué,Prekinder,Media,Sí,No
+1147,24477762-8,F,2018-03-01,8,Biobío,Talcahuano,3b,Media,No,No
+1148,16452616-1,F,2021-11-15,4,Metropolitana,Puente Alto,Prekinder,Alta,No,No
+1149,19815537-6,M,2020-06-10,5,Biobío,Concepción,Prekinder,Baja,Sí,No
+1150,7899508-4,M,2018-07-23,7,Biobío,San Pedro De La Paz,1b,Alta,No,No
+1151,13616005-5,M,2017-09-03,8,Biobío,San Pedro De La Paz,2b,Media,Sí,No
+1152,7058825-9,F,2021-03-27,5,Biobío,Concepción,Prekinder,Media,No,No
+1153,8406197-2,M,2018-01-20,8,Metropolitana,Puente Alto,3b,Media,No,No
+1154,22359286-6,M,2019-10-06,6,Biobío,Talcahuano,Kinder,Media,No,No
+1155,25141483-3,F,2021-12-03,4,Biobío,Talcahuano,Prekinder,Media,No,No
+1156,17677815-3,F,2021-04-27,4,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1157,16859838-6,M,2018-01-27,8,Biobío,San Pedro De La Paz,2b,Baja,No,No
+1158,25204181-1,M,2020-06-28,5,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+1159,23521669-5,F,2022-04-13,4,Metropolitana,Maipú,Prekinder,Alta,No,No
+1160,17099948-1,F,2017-05-27,8,Biobío,Talcahuano,3b,Media,No,No
+1161,19986831-7,M,2019-04-27,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1162,18923251-9,M,2017-07-18,8,Valparaíso,Valparaíso,3b,Baja,No,No
+1163,13798182-7,M,2019-06-12,6,Valparaíso,Viña Del Mar,1b,Media,No,No
+1164,21946924-0,F,2017-07-02,8,Metropolitana,La Florida,2b,Alta,No,No
+1165,15411262-6,F,2019-11-11,6,Metropolitana,Maipú,1b,Media,No,No
+1166,12514204-3,F,2017-12-27,8,Biobío,Coronel,3b,Alta,No,No
+1167,25125999-8,M,2019-08-02,6,Biobío,Talcahuano,Kinder,Baja,No,No
+1168,10656758-7,F,2020-06-15,5,Biobío,Concepción,Kinder,Media,Sí,Sí
+1169,14311225-8,M,2019-06-27,6,Biobío,Talcahuano,Kinder,Media,No,No
+1170,16873972-6,F,2017-10-27,8,Biobío,Concepción,2b,Baja,No,No
+1171,9069058-9,F,2019-08-27,6,Metropolitana,Puente Alto,1b,Alta,No,Sí
+1172,10481957-3,F,2020-09-14,5,Metropolitana,Puente Alto,Prekinder,Media,No,Sí
+1173,18634763-2,F,2020-12-08,5,Metropolitana,Santiago,Prekinder,Alta,Sí,No
+1174,25733213-2,M,2019-06-06,6,Valparaíso,Villa Alemana,Kinder,Alta,No,No
+1175,22897083-3,M,2020-02-26,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1176,18312180-0,F,2018-12-06,7,Valparaíso,Villa Alemana,2b,Baja,No,No
+1177,10902812-1,M,2021-06-22,4,Metropolitana,Puente Alto,Prekinder,Alta,No,Sí
+1178,13490384-7,M,2020-09-29,5,Valparaíso,Villa Alemana,Kinder,Media,Sí,No
+1179,7113318-5,F,2018-02-02,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+1180,24815243-K,F,2018-12-01,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+1181,20845805-4,F,2021-02-02,5,Metropolitana,La Florida,Prekinder,Media,No,No
+1182,25074717-K,M,2017-08-25,8,Valparaíso,Quilpué,3b,Alta,Sí,No
+1183,10189955-6,F,2020-01-20,6,Biobío,Coronel,1b,Media,No,No
+1184,20373567-3,M,2020-03-31,6,Biobío,Coronel,1b,Media,No,No
+1185,10841790-K,M,2020-03-20,6,Biobío,Concepción,1b,Alta,No,No
+1186,19425479-6,M,2018-12-03,7,Valparaíso,Valparaíso,2b,Baja,Sí,Sí
+1187,22158947-9,F,2020-12-16,5,Valparaíso,Viña Del Mar,Prekinder,Baja,Sí,No
+1188,9895436-1,M,2020-10-03,5,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1189,15441740-9,M,2019-03-27,7,Biobío,San Pedro De La Paz,2b,Alta,No,No
+1190,16502975-5,F,2021-07-19,4,Metropolitana,Puente Alto,Prekinder,Baja,No,No
+1191,17888260-9,F,2021-01-11,5,Biobío,Talcahuano,Kinder,Media,No,No
+1192,15379009-8,F,2021-01-25,5,Biobío,Talcahuano,Prekinder,Media,No,No
+1193,21319871-8,F,2020-05-30,5,Biobío,Talcahuano,Prekinder,Media,No,No
+1194,18394638-2,F,2018-10-26,7,Metropolitana,Maipú,1b,Media,No,No
+1195,7810623-4,M,2019-03-16,7,Biobío,Talcahuano,1b,Alta,No,Sí
+1196,22489570-6,F,2017-10-06,8,Biobío,Coronel,3b,Baja,No,No
+1197,8660834-3,F,2020-03-12,6,Valparaíso,Viña Del Mar,Kinder,Baja,No,Sí
+1198,7072536-0,M,2020-12-31,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+1199,13475891-0,M,2017-06-04,8,Biobío,Talcahuano,3b,Media,No,No
+1200,25074092-3,F,2020-03-05,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+1201,21662875-K,M,2021-08-25,4,Valparaíso,Valparaíso,Prekinder,Alta,No,No
+1202,22474179-4,F,2020-12-11,5,Valparaíso,Valparaíso,Kinder,Alta,Sí,No
+1203,8249099-K,M,2019-04-21,7,Biobío,Concepción,1b,Alta,No,No
+1204,23759650-4,F,2020-04-21,6,Valparaíso,Viña Del Mar,1b,Alta,No,No
+1205,24978001-5,F,2017-03-11,9,Biobío,San Pedro De La Paz,3b,Media,No,No
+1206,22906098-K,M,2016-09-24,9,Valparaíso,Viña Del Mar,3b,Baja,No,Sí
+1207,10986483-1,M,2018-12-01,7,Biobío,Talcahuano,1b,Alta,Sí,No
+1208,25303657-6,F,2021-12-16,4,Metropolitana,Maipú,Prekinder,Media,No,No
+1209,24169640-K,F,2019-03-18,7,Biobío,Concepción,1b,Baja,No,No
+1210,16469394-6,F,2017-11-12,8,Valparaíso,Villa Alemana,2b,Media,No,Sí
+1211,9840193-K,F,2018-09-24,7,Metropolitana,Puente Alto,1b,Alta,No,No
+1212,11731815-2,M,2019-07-03,6,Biobío,Concepción,Kinder,Alta,Sí,No
+1213,13495695-8,F,2022-03-13,4,Biobío,Coronel,Prekinder,Media,No,No
+1214,12693868-0,M,2018-09-07,7,Metropolitana,Santiago,2b,Alta,No,Sí
+1215,23427192-4,M,2020-08-26,12,Metropolitana,Santiago,Kinder,Baja,No,No
+1216,21233756-2,F,2021-01-18,5,Metropolitana,Puente Alto,Prekinder,Baja,No,No
+1217,21068133-3,F,2021-08-09,4,Valparaíso,Quilpué,Prekinder,Media,No,No
+1218,10294635-0,F,2017-11-17,8,Metropolitana,Puente Alto,3b,Media,No,No
+1219,11815399-K,M,2016-06-25,9,Metropolitana,Santiago,3b,Media,No,No
+1220,15289324-6,M,2016-12-20,9,Valparaíso,Quilpué,3b,Baja,No,No
+1221,24521229-K,M,2019-04-27,6,Valparaíso,Quilpué,1b,Baja,No,No
+1222,19579250-2,M,2018-07-02,7,Valparaíso,Villa Alemana,2b,Alta,No,Sí
+1223,13524613-9,F,2018-07-05,7,Metropolitana,Maipú,1b,Media,No,No
+1224,8167256-5,F,2019-12-07,6,Valparaíso,Viña Del Mar,Kinder,Alta,No,Sí
+1225,14682864-4,M,2022-03-03,4,Valparaíso,Viña Del Mar,Prekinder,Baja,No,No
+1226,12950870-3,M,2021-09-02,4,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1227,22544649-4,F,2020-03-29,6,Valparaíso,Valparaíso,1b,Alta,No,No
+1228,20047638-2,M,2017-12-02,8,Biobío,Talcahuano,2b,Media,No,No
+1229,8609683-0,F,2021-11-23,4,Valparaíso,Quilpué,Prekinder,Baja,No,No
+1230,13499256-3,F,2018-09-26,7,Biobío,Coronel,2b,Media,No,No
+1231,20714330-9,F,2019-03-03,7,Biobío,Concepción,1b,Media,No,No
+1232,24589078-9,M,2019-03-05,7,Biobío,Concepción,2b,Alta,No,No
+1233,8344210-K,F,2018-08-23,7,Biobío,Concepción,2b,Media,Sí,No
+1234,23166351-6,F,2018-08-23,7,Valparaíso,Quilpué,1b,Media,No,No
+1235,7554370-7,M,2019-09-12,6,Biobío,Talcahuano,1b,Baja,Sí,No
+1236,11178617-8,M,2021-01-01,5,Metropolitana,Maipú,Kinder,Media,No,No
+1237,25979159-5,M,2017-09-09,8,Metropolitana,Puente Alto,2b,Alta,No,No
+1238,20298942-0,M,2019-04-17,7,Metropolitana,Puente Alto,2b,Baja,No,No
+1239,18150998-9,F,2018-03-11,8,Biobío,Concepción,3b,Alta,No,No
+1240,18216528-4,F,2022-03-02,4,Valparaíso,Viña Del Mar,Prekinder,Alta,No,No
+1241,8533415-4,F,2021-02-03,5,Metropolitana,Maipú,Prekinder,Baja,No,Sí
+1242,13382748-1,F,2019-11-03,6,Metropolitana,La Florida,1b,Media,No,No
+1243,18450956-2,M,2019-03-14,7,Valparaíso,Villa Alemana,2b,Baja,No,No
+1244,25578105-2,M,2021-11-22,4,Metropolitana,Maipú,Prekinder,Media,No,No
+1245,17383168-9,F,2018-04-11,8,Metropolitana,Santiago,2b,Baja,No,No
+1246,19646385-1,M,2017-11-17,8,Valparaíso,Quilpué,3b,Alta,No,No
+1247,24190363-9,M,2019-02-13,7,Biobío,Talcahuano,2b,Alta,No,No
+1248,16440897-6,M,2021-02-03,5,Biobío,San Pedro De La Paz,Prekinder,Baja,Sí,No
+1249,25559238-3,M,2018-12-01,7,Biobío,Talcahuano,2b,Baja,No,No
+1250,15994324-6,M,2019-02-17,7,Metropolitana,La Florida,2b,Alta,Sí,No
+1251,16704984-2,M,2021-01-19,5,Valparaíso,Valparaíso,Kinder,Media,No,No
+1252,23524791-K,F,2017-04-24,8,Biobío,Coronel,3b,Media,No,No
+1253,12924604-6,F,2017-09-05,8,Valparaíso,Viña Del Mar,3b,Media,No,No
+1254,20536904-4,F,2020-10-27,5,Metropolitana,Puente Alto,Prekinder,Baja,No,No
+1255,11154761-6,M,2019-08-08,6,Metropolitana,Santiago,Kinder,Media,Sí,No
+1256,16025478-1,F,2019-10-20,6,Valparaíso,Valparaíso,Kinder,Baja,No,No
+1257,19140284-4,M,2022-01-16,4,Metropolitana,La Florida,Prekinder,Alta,No,No
+1258,20461860-7,M,2020-01-23,6,Metropolitana,Maipú,1b,Media,No,No
+1259,16983418-5,F,2020-12-13,5,Valparaíso,Viña Del Mar,Prekinder,Baja,No,No
+1260,7186740-8,F,2018-08-24,7,Metropolitana,Maipú,1b,Baja,No,No
+1261,22141618-7,M,2022-04-05,4,Biobío,Coronel,Prekinder,Alta,No,No
+1262,11305006-0,F,2017-05-02,8,Biobío,Concepción,2b,Media,No,No
+1263,8313859-K,F,2020-08-09,5,Metropolitana,Santiago,Prekinder,Baja,No,No
+1264,14175199-7,M,2017-07-16,8,Metropolitana,Puente Alto,3b,Baja,Sí,No
+1265,15641162-K,M,2016-06-26,9,Metropolitana,Maipú,3b,Alta,Sí,No
+1266,18478984-6,F,2017-03-29,9,Valparaíso,Valparaíso,3b,Baja,Sí,No
+1267,18152186-7,F,2016-10-09,9,Biobío,Coronel,3b,Baja,Sí,No
+1268,8344598-5,F,2016-07-12,9,Metropolitana,Puente Alto,3b,Media,No,No
+1269,17109470-2,M,2018-06-17,7,Biobío,Talcahuano,1b,Media,No,No
+1270,21373791-1,M,2020-09-05,5,Biobío,Talcahuano,Prekinder,Baja,Sí,No
+1271,25563709-2,F,2020-12-16,5,Valparaíso,Quilpué,Kinder,Media,Sí,No
+1272,14579855-3,M,2019-02-12,7,Metropolitana,Santiago,1b,Alta,No,No
+1273,18323462-2,M,2017-10-05,8,Valparaíso,Villa Alemana,3b,Baja,No,No
+1274,16934959-1,F,2018-10-09,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+1275,23358676-7,M,2020-12-26,5,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1276,16355385-9,F,2019-08-29,6,Metropolitana,La Florida,1b,Baja,No,No
+1277,24196036-9,F,2019-02-28,7,Metropolitana,Puente Alto,1b,Baja,Sí,Sí
+1278,11349435-K,M,2018-07-18,7,Valparaíso,Villa Alemana,2b,Media,No,Sí
+1279,20648615-8,M,2018-10-18,7,Valparaíso,Viña Del Mar,1b,Media,No,No
+1280,17032851-3,F,2018-12-12,7,Biobío,Talcahuano,1b,Alta,No,No
+1281,17615101-2,F,2017-10-30,8,Biobío,San Pedro De La Paz,3b,Baja,No,Sí
+1282,15693283-8,F,2019-08-16,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+1283,15555067-7,M,2018-02-05,8,Valparaíso,Villa Alemana,3b,Alta,No,No
+1284,7263437-1,M,2022-03-01,4,Valparaíso,Quilpué,Prekinder,Baja,No,No
+1285,15144630-K,F,2016-05-22,9,Metropolitana,La Florida,3b,Media,No,No
+1286,24893630-3,M,2020-11-02,5,Biobío,Talcahuano,Kinder,Baja,No,Sí
+1287,10141288-6,F,2021-07-12,4,Valparaíso,Quilpué,Prekinder,Alta,No,No
+1288,22922849-5,F,2019-07-03,6,Biobío,Coronel,1b,Media,Sí,No
+1289,11142179-K,M,2020-05-22,5,Valparaíso,Valparaíso,Prekinder,Alta,No,No
+1290,9067928-8,M,2019-07-17,6,Biobío,Coronel,1b,Baja,No,No
+1291,25741760-6,F,2018-01-20,8,Valparaíso,Villa Alemana,2b,Alta,No,No
+1292,7445534-0,M,2021-01-18,5,Valparaíso,NA,Kinder,Baja,No,No
+1293,18932532-K,M,2019-01-12,7,Metropolitana,Puente Alto,1b,Media,No,No
+1294,24452478-1,M,2019-04-07,7,Metropolitana,Santiago,2b,Media,No,No
+1295,17807496-5,M,2017-04-19,9,Metropolitana,Maipú,3b,Baja,No,No
+1296,12832177-2,M,2018-02-28,8,Metropolitana,Puente Alto,3b,Media,Sí,No
+1297,15786131-9,F,2017-09-15,8,Metropolitana,La Florida,3b,Media,No,No
+1298,13563817-7,F,2019-08-28,6,Biobío,Concepción,Kinder,Baja,No,No
+1299,23337971-3,M,2018-12-21,7,Valparaíso,Quilpué,1b,Baja,No,No
+1300,20997191-1,M,2018-06-29,7,Biobío,Talcahuano,1b,Alta,Sí,No
+1301,22725731-2,M,2016-05-05,9,Valparaíso,Valparaíso,3b,Baja,No,No
+1302,21329515-8,F,2019-08-21,6,Valparaíso,Viña Del Mar,1b,Alta,Sí,No
+1303,19172347-4,F,2020-10-22,5,Metropolitana,Maipú,Prekinder,Baja,No,No
+1304,23322403-2,F,2019-03-16,7,Biobío,San Pedro De La Paz,1b,Alta,No,No
+1305,13067601-5,M,2019-01-28,7,Valparaíso,Quilpué,2b,Baja,No,No
+1306,10419895-5,M,2020-04-01,6,Valparaíso,Valparaíso,Kinder,Media,No,No
+1307,14744541-7,M,2018-10-15,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+1308,20071830-3,F,2017-07-05,8,Biobío,San Pedro De La Paz,3b,Alta,No,Sí
+1309,21160194-0,F,2019-11-12,6,Metropolitana,La Florida,Kinder,Alta,No,No
+1310,25539457-7,M,2019-01-10,7,Biobío,Concepción,1b,Media,Sí,No
+1311,15574880-3,F,2021-02-02,5,Metropolitana,La Florida,Prekinder,Alta,No,No
+1312,21994233-2,M,2018-12-09,7,Biobío,Concepción,2b,Alta,No,Sí
+1313,15303399-3,M,2018-08-04,7,Metropolitana,Santiago,1b,Alta,No,No
+1314,8696840-8,M,2020-06-23,5,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1315,21749586-9,F,2017-05-22,8,Metropolitana,Maipú,2b,Media,No,No
+1316,7344223-2,M,2018-01-24,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+1317,8345073-5,F,2017-09-30,8,Valparaíso,Valparaíso,3b,Media,No,Sí
+1318,18825429-0,M,2016-06-09,9,Biobío,Concepción,3b,Media,Sí,No
+1319,10795796-4,F,2020-02-25,6,Biobío,Concepción,1b,Baja,Sí,No
+1320,21125080-5,M,2017-05-02,8,Metropolitana,Puente Alto,3b,Baja,No,No
+1321,18373200-2,M,2018-12-08,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+1322,15590985-2,M,2017-05-20,8,Metropolitana,La Florida,3b,Media,Sí,No
+1323,11260655-K,F,2019-10-24,6,Metropolitana,La Florida,1b,Alta,No,No
+1324,9359590-1,M,2016-12-10,9,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1325,19762698-1,M,2019-07-22,6,Valparaíso,Villa Alemana,Kinder,Alta,No,No
+1326,14590125-1,M,2022-03-14,4,Biobío,San Pedro De La Paz,Prekinder,Baja,No,Sí
+1327,7089289-0,M,2018-02-17,8,Metropolitana,Santiago,3b,Baja,No,No
+1328,21200521-1,F,2020-09-25,5,Biobío,San Pedro De La Paz,Kinder,Alta,No,No
+1329,7160819-1,M,2019-08-29,6,Metropolitana,Maipú,Kinder,Baja,No,No
+1330,16849248-5,F,2019-01-27,7,Valparaíso,Quilpué,1b,Media,Sí,No
+1331,20696078-9,F,2016-07-10,9,Valparaíso,Valparaíso,3b,Media,No,No
+1332,9552926-0,M,2017-04-08,9,Metropolitana,Maipú,3b,Baja,No,No
+1333,22079290-7,M,2019-06-16,6,Metropolitana,Maipú,Kinder,Media,No,No
+1334,9488215-2,F,2021-05-09,4,Valparaíso,Quilpué,Prekinder,Alta,No,No
+1335,23213452-0,M,2019-11-12,6,Valparaíso,Viña Del Mar,Kinder,Alta,No,Sí
+1336,21489562-7,M,2017-10-28,8,Valparaíso,Viña Del Mar,2b,Alta,No,No
+1337,15239442-4,F,2020-10-12,5,Biobío,Concepción,Kinder,Media,No,No
+1338,18437379-6,M,2017-12-17,8,Valparaíso,Valparaíso,2b,Media,No,No
+1339,19576203-2,M,2019-07-12,6,Biobío,Coronel,Kinder,Baja,No,No
+1340,18684788-8,M,2019-02-18,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+1341,21932285-9,F,2016-10-27,9,Biobío,Talcahuano,3b,Media,No,No
+1342,20313556-5,F,2019-04-19,7,Biobío,San Pedro De La Paz,2b,Alta,Sí,Sí
+1343,10059903-5,F,2019-05-19,6,Valparaíso,Viña Del Mar,1b,Baja,No,No
+1344,22902877-1,M,2017-10-07,8,Valparaíso,Viña Del Mar,2b,Alta,No,Sí
+1345,10591966-8,F,2019-05-12,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1346,11865951-8,F,2019-10-10,6,Metropolitana,La Florida,1b,Baja,No,No
+1347,11598777-2,M,2019-08-12,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+1348,23904259-7,F,2018-02-03,8,Metropolitana,La Florida,3b,Baja,No,No
+1349,14825381-1,M,2020-07-10,5,Biobío,San Pedro De La Paz,Prekinder,Alta,No,Sí
+1350,9643075-0,M,2019-05-17,6,Valparaíso,Viña Del Mar,Kinder,Alta,Sí,No
+1351,12627659-1,F,2019-03-06,7,Valparaíso,Viña Del Mar,1b,Media,No,No
+1352,24628435-K,M,2018-07-28,7,Biobío,Concepción,2b,Baja,No,No
+1353,22148106-K,M,2020-12-19,5,Valparaíso,Quilpué,Prekinder,Baja,No,Sí
+1354,21650686-9,F,2019-10-06,6,Metropolitana,Santiago,Kinder,Baja,Sí,No
+1355,17905045-0,F,2016-06-27,9,Biobío,Coronel,3b,Alta,No,No
+1356,13307256-5,M,2019-12-01,6,Metropolitana,Puente Alto,1b,Media,No,No
+1357,22028013-K,F,2019-03-25,7,Valparaíso,Valparaíso,2b,Media,No,No
+1358,18494401-3,F,2021-08-13,4,Biobío,San Pedro De La Paz,Prekinder,Media,Sí,No
+1359,8470886-K,F,2018-10-19,7,Metropolitana,Puente Alto,2b,Media,No,No
+1360,19297848-3,F,2016-09-06,9,Biobío,San Pedro De La Paz,3b,Baja,Sí,Sí
+1361,23628232-7,F,2019-02-04,7,Metropolitana,Maipú,1b,Media,No,No
+1362,23418680-7,M,2019-05-27,6,Metropolitana,La Florida,Kinder,Alta,No,No
+1363,18580650-1,F,2017-06-15,8,Metropolitana,La Florida,2b,Baja,No,Sí
+1364,14856281-9,M,2020-06-16,5,Valparaíso,Villa Alemana,Prekinder,Alta,No,No
+1365,13560939-9,M,2016-04-23,9,Valparaíso,Villa Alemana,3b,Alta,No,No
+1366,22864891-2,F,2017-06-04,8,Biobío,Concepción,3b,Baja,Sí,No
+1367,22333678-5,F,2021-12-11,4,Biobío,NA,Prekinder,Media,No,No
+1368,23186198-0,M,2018-02-10,8,Biobío,Coronel,3b,Media,No,No
+1369,8620283-6,M,2018-06-19,7,Biobío,Coronel,2b,Media,No,No
+1370,25110086-2,F,2020-07-20,5,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1371,12984777-0,M,2021-11-05,4,Valparaíso,Viña Del Mar,Prekinder,Baja,Sí,No
+1372,19603883-4,F,2017-12-23,8,Biobío,Coronel,3b,Alta,No,No
+1373,23040264-2,M,2021-11-15,4,Metropolitana,Maipú,Prekinder,Alta,Sí,No
+1374,8286612-5,F,2017-01-23,9,Metropolitana,Maipú,3b,Media,No,No
+1375,24841520-0,F,2021-07-29,4,Biobío,Coronel,Prekinder,Media,No,No
+1376,14724577-0,F,2021-07-16,4,Biobío,Coronel,Prekinder,Media,No,No
+1377,8334264-6,F,2021-03-28,5,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1378,17780527-1,F,2017-05-20,8,Valparaíso,Quilpué,3b,Media,No,No
+1379,21568233-6,F,2021-11-26,4,Biobío,Concepción,Prekinder,Media,No,No
+1380,12274345-9,F,2019-07-08,6,Metropolitana,Maipú,1b,Media,No,No
+1381,14026065-0,F,2019-08-17,6,Biobío,San Pedro De La Paz,Kinder,Alta,No,No
+1382,13485955-8,F,2019-10-22,6,Biobío,Talcahuano,1b,Media,No,Sí
+1383,7070119-8,F,2018-01-21,8,Biobío,San Pedro De La Paz,2b,Alta,No,No
+1384,10057870-1,M,2017-06-26,8,Valparaíso,Valparaíso,2b,Baja,Sí,No
+1385,9455613-2,M,2020-11-08,5,Valparaíso,Quilpué,Kinder,Media,No,No
+1386,25718825-2,F,2022-01-07,4,Biobío,Concepción,Prekinder,Media,Sí,Sí
+1387,8668268-9,M,2021-11-24,4,Biobío,Coronel,Prekinder,Media,Sí,No
+1388,20420576-4,M,2021-04-13,5,Valparaíso,Viña Del Mar,Prekinder,Media,No,Sí
+1389,10596751-5,F,2017-03-21,9,Valparaíso,Villa Alemana,3b,Alta,Sí,No
+1390,11417680-2,M,2019-04-26,6,Biobío,Talcahuano,1b,Media,No,Sí
+1391,18591091-6,M,2021-02-12,5,Metropolitana,La Florida,Kinder,Baja,Sí,No
+1392,16113597-6,F,2021-08-18,4,Biobío,Coronel,Prekinder,Alta,No,Sí
+1393,19655546-0,M,2019-08-21,6,Metropolitana,Puente Alto,1b,Alta,No,No
+1394,10543194-7,M,2020-01-11,6,Metropolitana,Maipú,1b,Media,Sí,No
+1395,15078570-5,F,2021-04-21,5,Biobío,Talcahuano,Prekinder,Media,No,No
+1396,22143754-0,F,2018-12-03,7,Biobío,Talcahuano,2b,Media,No,No
+1397,12542705-K,M,2018-10-04,7,Metropolitana,Santiago,1b,Media,No,No
+1398,9337659-6,M,2019-11-12,6,Metropolitana,Santiago,1b,Alta,No,No
+1399,24913050-1,M,2016-10-29,9,Metropolitana,Maipú,3b,Media,No,No
+1400,21571346-3,M,2019-07-18,6,Valparaíso,Valparaíso,1b,Baja,No,No
+1401,24661901-1,M,2018-04-24,7,Metropolitana,La Florida,1b,Media,No,No
+1402,15782733-1,F,2017-01-22,9,Metropolitana,Maipú,3b,Media,Sí,No
+1403,25128578-9,F,2016-06-06,9,Valparaíso,Quilpué,3b,Media,No,No
+1404,19384125-7,F,2020-01-29,6,Metropolitana,Santiago,Kinder,Baja,No,No
+1405,22116707-4,M,2019-08-20,6,Valparaíso,Viña Del Mar,1b,Media,No,No
+1406,21209688-1,M,2019-08-08,6,Metropolitana,Maipú,Kinder,Media,No,No
+1407,9822360-1,M,2020-10-09,5,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1408,25306127-9,M,2019-08-08,6,Valparaíso,Quilpué,1b,Media,No,No
+1409,7760757-6,F,2020-12-16,5,Biobío,San Pedro De La Paz,Kinder,Alta,No,No
+1410,18564416-1,F,2020-11-13,5,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+1411,14788677-9,M,2020-05-05,5,Biobío,Concepción,Kinder,Alta,No,No
+1412,25547191-7,F,2018-12-13,7,Biobío,Talcahuano,1b,Media,No,No
+1413,23508138-8,M,2016-06-10,9,Valparaíso,Valparaíso,3b,Alta,Sí,No
+1414,21862969-7,F,2018-04-10,8,Valparaíso,Viña Del Mar,2b,Media,Sí,No
+1415,16570976-6,F,2019-03-10,7,Metropolitana,La Florida,2b,Alta,No,No
+1416,12498627-2,M,2019-11-10,6,Biobío,Concepción,1b,Media,No,No
+1417,7536683-6,M,2020-10-11,5,Valparaíso,Quilpué,Prekinder,Baja,No,No
+1418,22969826-2,M,2018-05-01,7,Metropolitana,Puente Alto,1b,Baja,Sí,No
+1419,10312817-8,F,2020-07-12,5,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+1420,19258507-8,F,2018-07-14,7,Valparaíso,Villa Alemana,2b,Media,No,No
+1421,14673861-9,F,2018-07-24,7,Valparaíso,Villa Alemana,2b,Media,No,No
+1422,17937303-0,M,2019-10-31,6,Biobío,Talcahuano,1b,Media,No,No
+1423,13350121-2,F,2019-10-13,6,Metropolitana,Puente Alto,1b,Alta,No,No
+1424,7027939-0,F,2017-02-09,9,Biobío,San Pedro De La Paz,3b,Media,No,Sí
+1425,18434136-4,F,2018-11-26,7,Metropolitana,La Florida,2b,Baja,No,No
+1426,17259040-7,F,2019-04-13,7,Biobío,Coronel,1b,Baja,No,No
+1427,13820039-4,M,2021-11-17,4,Metropolitana,La Florida,Prekinder,Media,No,No
+1428,10790930-6,M,2022-03-27,4,Biobío,Coronel,Prekinder,Alta,No,No
+1429,7930971-6,F,2017-10-17,8,Valparaíso,Viña Del Mar,3b,Alta,No,No
+1430,11458805-2,M,2020-06-22,5,Biobío,Concepción,Kinder,Alta,No,No
+1431,20801452-3,F,2021-11-10,4,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+1432,21642806-5,M,2019-12-04,6,Metropolitana,La Florida,1b,Baja,No,No
+1433,16474187-6,M,2020-08-13,5,Biobío,Coronel,Prekinder,Media,No,No
+1434,11243851-K,F,2020-09-21,5,Biobío,San Pedro De La Paz,Prekinder,Baja,No,No
+1435,12284700-9,M,2018-04-18,8,Valparaíso,Valparaíso,2b,Baja,No,No
+1436,14690420-4,M,2021-05-22,4,Biobío,Talcahuano,Prekinder,Baja,No,No
+1437,18959044-4,F,2018-10-30,7,Biobío,Concepción,1b,Baja,No,No
+1438,18817087-0,F,2022-03-29,4,Metropolitana,La Florida,Prekinder,Baja,No,No
+1439,16448034-7,F,2017-07-09,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+1440,11551331-7,M,2017-07-24,8,Valparaíso,Valparaíso,2b,Baja,No,Sí
+1441,19571802-3,M,2018-05-23,7,Metropolitana,Puente Alto,1b,Media,No,No
+1442,23402448-6,M,2019-08-03,6,Biobío,Concepción,Kinder,Baja,No,No
+1443,9861918-0,F,2018-04-10,8,Biobío,Concepción,3b,Alta,Sí,No
+1444,13023029-2,F,2016-09-11,9,Biobío,Coronel,3b,Media,No,No
+1445,7506201-7,F,2019-03-16,7,Biobío,Talcahuano,2b,Baja,No,No
+1446,9079801-4,M,2016-05-06,9,Biobío,San Pedro De La Paz,3b,Media,No,No
+1447,17252556-7,F,2022-02-20,4,Metropolitana,La Florida,Prekinder,Alta,No,No
+1448,16981003-6,M,2018-03-23,8,Metropolitana,Maipú,3b,Media,Sí,Sí
+1449,20836955-K,F,2019-12-06,6,Valparaíso,Villa Alemana,1b,Media,No,No
+1450,15038224-8,M,2018-07-11,7,Valparaíso,Valparaíso,2b,Media,No,No
+1451,25993099-7,F,2020-11-10,5,Valparaíso,Viña Del Mar,Kinder,Alta,No,Sí
+1452,14738249-3,F,2020-04-10,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1453,23467752-4,F,2019-09-03,6,Biobío,Talcahuano,1b,Baja,Sí,No
+1454,14799857-8,M,2020-06-10,5,Biobío,Concepción,Kinder,Baja,No,No
+1455,21615922-5,M,2018-04-30,7,Valparaíso,Villa Alemana,2b,Baja,No,No
+1456,23422113-4,M,2017-06-26,8,Biobío,Concepción,3b,Alta,No,No
+1457,13871547-1,F,2017-01-17,9,Valparaíso,Quilpué,3b,Alta,No,No
+1458,14080495-5,M,2020-07-26,5,Metropolitana,Maipú,Prekinder,Media,No,No
+1459,20419811-2,M,2017-05-28,8,Valparaíso,Viña Del Mar,3b,Baja,No,No
+1460,24503237-7,M,2017-08-02,8,Valparaíso,Villa Alemana,2b,Alta,No,No
+1461,9282260-K,M,2021-03-06,5,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1462,13600018-1,M,2019-10-30,6,Valparaíso,Quilpué,1b,Media,No,No
+1463,23610845-4,F,2018-03-06,8,Metropolitana,Puente Alto,3b,Media,No,No
+1464,20915478-5,F,2020-08-30,5,Biobío,Coronel,Prekinder,Media,No,No
+1465,8349112-8,F,2016-08-24,9,Metropolitana,Santiago,3b,Media,No,No
+1466,25015438-5,M,2018-04-20,8,Valparaíso,Valparaíso,3b,Baja,Sí,Sí
+1467,15511743-8,M,2018-09-03,7,Biobío,San Pedro De La Paz,2b,Alta,No,Sí
+1468,17038500-8,F,2020-05-24,5,Valparaíso,Valparaíso,Prekinder,Media,No,No
+1469,20980681-0,M,2018-02-11,8,Valparaíso,Quilpué,2b,Alta,No,No
+1470,23450155-2,F,2017-07-01,8,Metropolitana,Santiago,3b,Media,Sí,No
+1471,11468004-4,M,2017-04-30,8,Valparaíso,Villa Alemana,2b,Media,No,No
+1472,20329038-1,M,2018-09-09,7,Biobío,Talcahuano,2b,Media,No,No
+1473,22612683-K,M,2018-03-14,8,Metropolitana,La Florida,2b,Alta,No,No
+1474,15611184-0,F,2017-10-19,8,Valparaíso,Villa Alemana,3b,Baja,Sí,No
+1475,8024827-0,F,2020-05-12,5,Metropolitana,Maipú,Prekinder,Media,No,No
+1476,12301444-6,F,2016-05-26,9,Metropolitana,Maipú,3b,Media,No,No
+1477,12881658-K,F,2017-05-23,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+1478,19508886-7,F,2016-11-28,9,Biobío,Talcahuano,3b,Media,No,No
+1479,25165537-0,F,2022-01-21,4,Metropolitana,Puente Alto,Prekinder,Media,No,Sí
+1480,20154052-7,M,2020-12-07,5,Valparaíso,Viña Del Mar,Prekinder,Alta,No,Sí
+1481,21092569-0,F,2016-12-23,9,Biobío,San Pedro De La Paz,3b,Alta,No,No
+1482,17596766-8,M,2021-09-07,4,Metropolitana,La Florida,Prekinder,Alta,No,No
+1483,10621783-9,F,2017-07-05,8,Valparaíso,Valparaíso,3b,Baja,No,No
+1484,22487333-0,M,2021-02-04,5,Biobío,Coronel,Kinder,Media,No,No
+1485,10139478-8,F,2021-05-09,4,Valparaíso,Viña Del Mar,Prekinder,Alta,No,No
+1486,17818451-5,F,2019-12-14,6,Biobío,Concepción,1b,Media,No,No
+1487,16068811-3,M,2020-03-22,6,Valparaíso,Villa Alemana,1b,Baja,No,No
+1488,10241263-2,M,2017-01-01,9,Biobío,Concepción,3b,Baja,No,Sí
+1489,8796108-5,F,2020-01-07,6,Valparaíso,Villa Alemana,1b,Media,No,No
+1490,23117131-5,F,2019-10-10,6,Biobío,San Pedro De La Paz,Kinder,Baja,No,No
+1491,20501162-9,F,2020-11-13,5,Valparaíso,Viña Del Mar,Kinder,Media,Sí,No
+1492,24644768-6,F,2019-05-11,6,Valparaíso,Viña Del Mar,1b,Alta,Sí,No
+1493,14059361-K,M,2021-06-10,4,Metropolitana,Puente Alto,Prekinder,Alta,No,No
+1494,25446758-8,F,2018-05-14,7,Metropolitana,La Florida,1b,Baja,No,No
+1495,12174171-9,F,2020-09-19,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+1496,17743320-4,M,2020-05-29,5,Biobío,Concepción,Kinder,Media,Sí,Sí
+1497,15802516-0,F,2019-01-14,7,Metropolitana,Puente Alto,1b,Media,No,No
+1498,16978099-2,M,2019-07-23,6,Biobío,Talcahuano,1b,Baja,Sí,No
+1499,9531614-3,M,2019-03-03,7,Metropolitana,La Florida,1b,Alta,No,No
+1500,16414587-8,M,2020-02-10,6,Metropolitana,Santiago,1b,Alta,No,No
+1501,10377277-5,F,2020-01-11,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+1502,22679696-1,M,2018-09-07,7,Valparaíso,Quilpué,2b,Media,Sí,No
+1503,7807186-4,F,2016-06-07,9,Valparaíso,Quilpué,3b,Baja,Sí,No
+1504,7906444-K,F,2018-03-13,8,Biobío,San Pedro De La Paz,2b,Baja,No,No
+1505,11108295-5,M,2019-11-04,6,Biobío,Talcahuano,1b,Media,No,No
+1506,7284727-5,F,2021-07-02,4,Metropolitana,Santiago,Prekinder,Media,No,No
+1507,19854605-6,F,2018-04-04,8,Biobío,Concepción,3b,Baja,No,No
+1508,22377727-7,M,2017-12-05,8,Biobío,Concepción,3b,Alta,No,No
+1509,21647647-6,M,2019-03-06,7,Metropolitana,La Florida,2b,Media,No,Sí
+1510,19589393-4,F,2018-05-11,7,Biobío,Concepción,1b,Baja,No,No
+1511,10086216-4,F,2020-01-19,6,Metropolitana,Maipú,Kinder,Alta,Sí,No
+1512,10272452-9,M,2017-07-19,8,Biobío,San Pedro De La Paz,3b,Media,No,No
+1513,17237000-2,M,2020-09-17,5,Biobío,San Pedro De La Paz,Kinder,Alta,No,No
+1514,19946541-9,M,2019-02-01,3,Metropolitana,Puente Alto,1b,Media,Sí,Sí
+1515,10000583-4,F,2019-08-15,6,Metropolitana,La Florida,1b,Media,Sí,No
+1516,24036321-6,M,2020-07-02,5,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+1517,25627546-8,F,2018-09-19,7,Metropolitana,Maipú,2b,Baja,No,No
+1518,13959993-7,M,2020-05-13,5,Biobío,Concepción,Prekinder,Alta,No,No
+1519,9575212-8,M,2018-03-10,8,Biobío,Concepción,2b,Baja,No,No
+1520,7679876-5,M,2017-07-28,8,Valparaíso,Valparaíso,3b,Media,No,No
+1521,22953997-8,F,2021-09-28,4,Valparaíso,Quilpué,Prekinder,Media,No,No
+1522,8545062-2,M,2020-05-07,5,Biobío,San Pedro De La Paz,Kinder,Alta,No,Sí
+1523,17167407-8,M,2016-05-19,9,Metropolitana,La Florida,3b,Baja,No,No
+1524,15849313-1,M,2021-05-12,4,Biobío,San Pedro De La Paz,Prekinder,Media,No,No
+1525,11349388-1,M,2018-06-10,7,Valparaíso,Villa Alemana,2b,Alta,No,No
+1526,25985714-9,M,2018-10-22,7,Valparaíso,Villa Alemana,2b,Alta,No,No
+1527,19048013-0,M,2018-05-24,7,Metropolitana,Santiago,1b,Media,No,No
+1528,15844378-3,F,2017-05-04,8,Valparaíso,Quilpué,3b,Media,No,Sí
+1529,17071350-3,F,2017-05-10,8,Metropolitana,Puente Alto,2b,Alta,Sí,No
+1530,16601074-1,F,2019-05-02,6,Metropolitana,La Florida,Kinder,Baja,No,No
+1531,9398684-5,M,2020-11-12,5,Valparaíso,Valparaíso,Kinder,Media,No,No
+1532,24081489-2,F,2016-12-29,9,Biobío,Coronel,3b,Media,No,No
+1533,19635364-6,F,2018-07-17,7,Biobío,Concepción,2b,Alta,No,Sí
+1534,7104876-9,F,2018-10-15,7,Valparaíso,Valparaíso,1b,Media,No,No
+1535,16747429-6,F,2018-02-22,8,Biobío,Talcahuano,2b,Alta,No,No
+1536,18704150-0,F,2019-09-27,6,Valparaíso,Villa Alemana,1b,Media,No,No
+1537,23538246-4,F,2020-05-31,5,Valparaíso,Villa Alemana,Prekinder,Baja,No,Sí
+1538,23141474-2,F,2019-03-16,7,Biobío,Concepción,2b,Baja,No,No
+1539,17511807-3,F,2018-02-09,8,Metropolitana,Puente Alto,3b,Media,Sí,No
+1540,23728591-4,M,2020-05-07,5,Valparaíso,Quilpué,Kinder,Baja,No,No
+1541,19204578-9,M,2019-01-24,7,Biobío,Talcahuano,2b,Media,No,No
+1542,9966667-8,F,2020-07-08,5,Biobío,Concepción,Kinder,Media,No,No
+1543,8204806-1,M,2019-06-18,6,Metropolitana,La Florida,Kinder,Media,No,Sí
+1544,21205940-K,M,2017-12-31,8,Valparaíso,Villa Alemana,2b,Media,No,No
+1545,23443301-3,M,2019-07-15,6,Metropolitana,Maipú,1b,Alta,No,No
+1546,17928405-2,M,2021-02-16,5,Metropolitana,Santiago,Prekinder,Alta,No,No
+1547,7559962-3,M,2020-09-11,5,Biobío,Talcahuano,Prekinder,Media,No,No
+1548,19718311-2,M,2017-07-17,8,Metropolitana,Maipú,2b,Media,No,Sí
+1549,18434624-5,M,2018-05-04,7,Biobío,Concepción,1b,Media,No,No
+1550,25769657-5,F,2018-10-23,7,Metropolitana,Puente Alto,1b,Media,No,No
+1551,25908401-6,F,2018-05-31,7,Valparaíso,Villa Alemana,2b,Media,Sí,No
+1552,20465223-7,M,2018-12-09,7,Valparaíso,Viña Del Mar,1b,Baja,No,No
+1553,13672267-3,F,2021-01-21,5,Metropolitana,La Florida,Kinder,Media,No,No
+1554,7461020-5,M,2018-07-24,7,Biobío,Concepción,2b,Alta,No,No
+1555,17067796-4,M,2017-12-14,8,Biobío,Concepción,2b,Baja,Sí,No
+1556,16184726-3,F,2016-09-03,9,Valparaíso,Viña Del Mar,3b,Media,No,Sí
+1557,13283054-5,F,2017-06-28,8,Biobío,Talcahuano,3b,Alta,Sí,No
+1558,13441360-9,F,2016-11-30,9,Biobío,Talcahuano,3b,Media,Sí,No
+1559,16172036-8,M,2020-06-22,5,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+1560,21855578-0,M,2018-08-02,7,Biobío,Coronel,1b,Media,No,No
+1561,7487653-K,M,2018-07-23,7,Valparaíso,Quilpué,1b,Media,No,No
+1562,20574718-5,F,2021-08-25,4,Metropolitana,Maipú,Prekinder,Media,No,No
+1563,11467059-K,F,2021-04-03,5,Metropolitana,Maipú,Prekinder,Media,No,No
+1564,7514067-0,M,2019-04-10,7,Metropolitana,Puente Alto,1b,Media,No,No
+1565,14820877-6,F,2019-05-14,6,Valparaíso,Valparaíso,1b,Baja,No,No
+1566,11645844-K,M,2018-11-21,7,Valparaíso,Viña Del Mar,1b,Baja,No,No
+1567,22694714-K,M,2019-04-06,7,Metropolitana,Maipú,2b,Media,Sí,No
+1568,7227864-7,F,2019-04-28,6,Metropolitana,La Florida,1b,Baja,No,No
+1569,12183213-7,F,2020-05-27,5,Valparaíso,Villa Alemana,Prekinder,Alta,No,No
+1570,24707597-6,F,2020-01-08,6,Metropolitana,Santiago,1b,Media,No,No
+1571,24430890-8,F,2019-07-15,6,Biobío,Concepción,Kinder,Media,No,No
+1572,8836194-5,M,2019-09-19,6,Metropolitana,Puente Alto,1b,Media,No,No
+1573,18745204-0,F,2021-08-26,4,Valparaíso,Quilpué,Prekinder,Media,No,No
+1574,18115980-6,F,2016-05-16,9,Valparaíso,Villa Alemana,3b,Baja,No,Sí
+1575,22250146-3,M,2020-08-23,5,Biobío,Coronel,Kinder,Media,No,Sí
+1576,11584515-K,M,2018-12-28,7,Metropolitana,Maipú,2b,Alta,No,Sí
+1577,11211257-5,M,2019-08-04,6,Valparaíso,Quilpué,1b,Baja,No,No
+1578,18701384-5,M,2018-09-14,7,Biobío,Concepción,1b,Alta,Sí,No
+1579,7050836-5,M,2019-05-17,6,Biobío,Concepción,1b,Media,No,No
+1580,15321901-7,F,2018-07-23,7,Metropolitana,Santiago,1b,Baja,Sí,No
+1581,7450921-K,F,2018-06-09,7,Valparaíso,Valparaíso,1b,Baja,No,No
+1582,15557907-8,F,2019-06-27,6,Biobío,San Pedro De La Paz,1b,Alta,No,No
+1583,21263010-6,M,2017-06-25,8,Metropolitana,Santiago,3b,Alta,No,No
+1584,17606956-3,M,2018-08-04,7,Metropolitana,Santiago,1b,Alta,No,No
+1585,13209628-1,M,2018-07-28,7,Metropolitana,Maipú,1b,Alta,No,No
+1586,24070332-2,F,2017-05-04,8,Biobío,San Pedro De La Paz,2b,Alta,No,Sí
+1587,22447364-1,F,2018-02-24,8,Valparaíso,Valparaíso,2b,Alta,No,No
+1588,13196826-1,M,2017-03-14,9,Valparaíso,Villa Alemana,3b,Media,No,No
+1589,18937161-2,F,2018-09-27,7,Metropolitana,Maipú,2b,Media,No,No
+1590,13299684-9,M,2021-02-14,5,Valparaíso,Valparaíso,Prekinder,Baja,No,No
+1591,22979590-K,F,2021-05-25,4,Valparaíso,Quilpué,Prekinder,Baja,No,Sí
+1592,7072518-7,M,2018-03-29,8,Biobío,San Pedro De La Paz,3b,Media,No,No
+1593,17028788-5,M,2019-12-22,6,Biobío,Coronel,1b,Baja,No,No
+1594,21378923-8,F,2020-01-10,6,Metropolitana,Maipú,1b,Alta,No,No
+1595,16462160-8,M,2019-10-18,6,Metropolitana,La Florida,Kinder,Media,Sí,No
+1596,21415180-K,F,2021-09-19,4,Valparaíso,Valparaíso,Prekinder,Media,Sí,No
+1597,24344990-0,M,2016-07-15,9,Biobío,Coronel,3b,Alta,No,No
+1598,24122865-2,M,2020-07-11,5,Valparaíso,Viña Del Mar,Prekinder,Baja,No,No
+1599,13007490-1,M,2017-09-06,8,Metropolitana,Santiago,2b,Baja,No,No
+1600,7964857-5,M,2018-09-09,7,Biobío,San Pedro De La Paz,2b,Alta,No,No
+1601,12062848-0,M,2018-09-17,7,Biobío,Talcahuano,1b,Alta,No,No
+1602,9812696-3,M,2020-07-24,5,Valparaíso,Valparaíso,Kinder,Alta,Sí,No
+1603,9236079-5,F,2019-01-10,7,Biobío,Talcahuano,1b,Alta,No,Sí
+1604,25498798-7,M,2020-02-24,6,Valparaíso,Quilpué,1b,Media,No,No
+1605,21050083-6,M,2017-07-11,8,Metropolitana,La Florida,3b,Media,No,Sí
+1606,25135793-5,F,2020-04-14,6,Valparaíso,Villa Alemana,1b,Media,No,No
+1607,20375513-1,M,2019-11-11,6,Biobío,Concepción,1b,Media,Sí,No
+1608,20419930-K,F,2018-11-20,7,Metropolitana,Santiago,2b,Media,No,No
+1609,9768709-9,F,2018-05-10,7,Valparaíso,Quilpué,1b,Media,No,No
+1610,12089284-1,F,2020-12-04,5,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1611,18964266-7,M,2019-08-09,6,Biobío,Concepción,Kinder,Media,No,No
+1612,21541478-K,M,2018-07-07,7,Biobío,Talcahuano,2b,Alta,No,No
+1613,17859913-1,M,2020-03-29,6,Valparaíso,Valparaíso,1b,Media,No,Sí
+1614,20347606-K,M,2018-07-05,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+1615,22821938-6,M,2021-02-11,5,Metropolitana,La Florida,Prekinder,Alta,No,No
+1616,10087164-8,F,2019-08-02,6,Biobío,San Pedro De La Paz,Kinder,Alta,No,No
+1617,22651255-9,F,2018-12-06,7,Metropolitana,Puente Alto,2b,Media,No,No
+1618,14412630-7,M,2020-07-26,5,Valparaíso,Valparaíso,Kinder,Media,No,No
+1619,13063661-0,M,2021-03-24,5,Biobío,Concepción,Prekinder,Alta,No,No
+1620,24399144-K,M,2018-08-08,7,Metropolitana,Puente Alto,1b,Baja,Sí,Sí
+1621,19342488-2,F,2018-09-30,7,Valparaíso,Villa Alemana,1b,Media,No,No
+1622,16804465-K,F,2017-10-14,8,Biobío,Coronel,3b,Alta,No,No
+1623,23654604-9,M,2018-12-26,7,Biobío,Talcahuano,1b,Media,Sí,No
+1624,24953443-3,M,2019-01-17,7,Biobío,Talcahuano,2b,Alta,No,No
+1625,14178320-8,F,2021-08-10,4,Valparaíso,Quilpué,Prekinder,Media,No,No
+1626,9467600-5,M,2019-08-25,6,Biobío,San Pedro De La Paz,Kinder,Baja,No,No
+1627,12802530-1,M,2022-03-07,4,Metropolitana,Puente Alto,Prekinder,Media,Sí,No
+1628,15603184-6,M,2017-08-11,8,Biobío,San Pedro De La Paz,2b,Baja,No,No
+1629,20156914-3,F,2021-02-12,5,Valparaíso,Viña Del Mar,Kinder,Media,Sí,No
+1630,9152750-1,M,2019-03-18,7,Valparaíso,Valparaíso,1b,Alta,No,Sí
+1631,22461708-4,M,2016-10-06,9,Biobío,Talcahuano,3b,Alta,No,No
+1632,19228135-K,M,2018-07-12,7,Valparaíso,Viña Del Mar,2b,Alta,No,No
+1633,9407306-4,F,2018-05-07,7,Valparaíso,Quilpué,1b,Media,No,No
+1634,25603305-4,F,2020-01-07,6,Biobío,San Pedro De La Paz,Kinder,Baja,No,No
+1635,9668757-4,M,2017-10-14,8,Biobío,Coronel,3b,Media,No,No
+1636,21760909-7,F,2017-05-03,8,Valparaíso,Quilpué,3b,Alta,Sí,No
+1637,7735066-4,M,2018-11-05,7,Valparaíso,Valparaíso,1b,Media,No,Sí
+1638,16726249-9,F,2021-02-21,5,Valparaíso,Valparaíso,Prekinder,Alta,No,No
+1639,17952798-5,F,2017-06-14,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+1640,9435661-3,M,2018-10-19,7,Biobío,San Pedro De La Paz,2b,Alta,Sí,Sí
+1641,7237634-2,F,2019-05-10,6,Valparaíso,Villa Alemana,Kinder,Alta,Sí,No
+1642,17760979-1,F,2020-09-17,5,Biobío,Coronel,Kinder,Media,Sí,No
+1643,8854496-5,F,2020-12-15,5,Biobío,Talcahuano,Kinder,Media,No,No
+1644,8447766-6,F,2017-10-09,8,Valparaíso,Villa Alemana,3b,Media,No,No
+1645,11241592-9,F,2020-06-06,5,Valparaíso,Valparaíso,Kinder,Alta,No,No
+1646,10651538-8,M,2018-11-11,7,Biobío,Coronel,2b,Alta,No,No
+1647,12777917-9,M,2017-05-22,8,Valparaíso,Valparaíso,2b,Media,No,Sí
+1648,18243039-9,F,2021-09-02,4,Metropolitana,Puente Alto,Prekinder,Media,No,No
+1649,21531510-8,M,2019-04-28,6,Metropolitana,Santiago,1b,Baja,No,No
+1650,24622317-4,F,2019-06-30,6,Biobío,Coronel,Kinder,Media,No,No
+1651,13417153-K,F,2018-01-04,8,Metropolitana,La Florida,3b,Baja,No,No
+1652,11277882-6,M,2021-01-22,5,Valparaíso,Valparaíso,Kinder,Baja,No,No
+1653,22926822-4,M,2018-05-05,7,Valparaíso,Villa Alemana,2b,Baja,No,No
+1654,17954379-0,F,2018-10-03,7,Metropolitana,Puente Alto,2b,Baja,No,No
+1655,25529495-6,F,2019-10-25,6,Metropolitana,Puente Alto,Kinder,Media,No,No
+1656,13968159-8,M,2019-03-18,7,Metropolitana,Maipú,1b,Alta,No,No
+1657,11093541-0,M,2017-07-29,8,Biobío,Concepción,2b,Alta,No,No
+1658,11162344-K,F,2018-01-05,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+1659,24363426-1,F,2019-10-01,6,Biobío,Concepción,Kinder,Alta,No,No
+1660,17346602-2,F,2017-06-19,8,Valparaíso,Valparaíso,2b,Media,Sí,No
+1661,22632984-7,M,2021-01-23,5,Biobío,Talcahuano,Prekinder,Baja,No,No
+1662,20949660-3,F,2018-12-23,7,Metropolitana,Puente Alto,2b,Alta,Sí,No
+1663,7790475-9,F,2017-03-20,9,Metropolitana,Santiago,3b,Media,Sí,No
+1664,24608372-1,F,2017-11-06,8,Valparaíso,Villa Alemana,3b,Media,No,Sí
+1665,18890079-4,F,2020-07-08,5,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1666,19854855-1,F,2020-05-01,5,Biobío,Concepción,Kinder,Baja,No,No
+1667,19181086-8,F,2021-03-24,5,Biobío,Concepción,Prekinder,Alta,No,No
+1668,24057781-0,F,2020-01-21,6,Valparaíso,Valparaíso,1b,Media,Sí,No
+1669,7423729-4,F,2019-12-08,6,Valparaíso,Viña Del Mar,Kinder,Media,No,Sí
+1670,13146586-4,M,2019-07-16,6,Valparaíso,Quilpué,Kinder,Baja,Sí,No
+1671,15134855-9,F,2019-03-17,7,Valparaíso,Viña Del Mar,2b,Media,No,No
+1672,19501543-K,F,2020-11-12,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+1673,21317693-9,F,2022-01-20,4,Valparaíso,Villa Alemana,Prekinder,Alta,No,No
+1674,19293295-5,F,2019-09-11,6,Valparaíso,Valparaíso,1b,Media,No,No
+1675,15703031-0,M,2017-03-30,9,Metropolitana,La Florida,3b,Media,No,No
+1676,17882214-7,M,2017-09-07,8,Valparaíso,Villa Alemana,2b,Baja,No,No
+1677,17018938-5,M,2019-08-25,6,Valparaíso,Viña Del Mar,1b,Alta,No,No
+1678,16602634-K,F,2019-11-15,6,Biobío,Talcahuano,1b,Media,Sí,Sí
+1679,22227113-7,F,2020-04-13,6,Valparaíso,Quilpué,1b,Media,Sí,No
+1680,12396966-7,M,2020-12-26,5,Metropolitana,Santiago,Prekinder,Baja,No,No
+1681,14458103-5,M,2019-09-04,6,Metropolitana,Santiago,Kinder,Media,No,No
+1682,11387302-3,F,2018-07-20,7,Metropolitana,Puente Alto,1b,Baja,No,No
+1683,17510185-6,F,2021-01-05,5,Metropolitana,Santiago,Prekinder,Alta,No,Sí
+1684,9336404-9,F,2019-05-27,6,Valparaíso,Viña Del Mar,Kinder,Alta,No,No
+1685,11642566-4,F,2021-03-07,5,Valparaíso,Quilpué,Prekinder,Media,No,No
+1686,22128269-0,F,2020-02-28,6,Valparaíso,Villa Alemana,Kinder,Media,No,Sí
+1687,11131813-1,M,2019-11-21,6,Valparaíso,Valparaíso,Kinder,Baja,No,Sí
+1688,15163905-8,M,2019-06-21,6,Metropolitana,Puente Alto,1b,Alta,No,No
+1689,25889220-K,F,2017-03-19,9,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1690,19822135-9,M,2020-05-14,5,Valparaíso,Viña Del Mar,Kinder,Alta,No,No
+1691,15914459-5,F,2019-07-06,6,Metropolitana,La Florida,1b,Alta,No,No
+1692,11039360-2,F,2016-08-11,9,Biobío,Coronel,3b,Alta,No,No
+1693,14630243-5,F,2018-01-26,8,Valparaíso,Viña Del Mar,3b,Baja,No,No
+1694,16120702-3,F,2018-09-09,7,Biobío,Coronel,1b,Media,No,No
+1695,25680729-5,M,2018-07-08,7,Valparaíso,Viña Del Mar,1b,Alta,Sí,No
+1696,14849067-3,F,2020-05-31,5,Biobío,Coronel,Prekinder,Alta,No,No
+1697,19939005-K,F,2019-08-26,6,Valparaíso,Viña Del Mar,Kinder,Alta,No,No
+1698,13660079-9,M,2018-05-07,7,Biobío,Talcahuano,1b,Media,No,Sí
+1699,14841294-7,M,2021-06-27,4,Metropolitana,La Florida,Prekinder,Media,No,No
+1700,25290844-4,F,2019-07-23,6,Metropolitana,Santiago,1b,Media,No,No
+1701,18405009-2,M,2019-02-05,7,Biobío,Talcahuano,2b,Media,No,No
+1702,8049207-4,M,2017-06-09,8,Valparaíso,Villa Alemana,2b,Baja,No,No
+1703,17623739-0,M,2020-11-04,5,Biobío,Coronel,Kinder,Baja,Sí,No
+1704,15623027-7,M,2019-04-09,7,Valparaíso,Villa Alemana,1b,Media,No,No
+1705,10009816-1,F,2019-02-11,7,Biobío,Coronel,1b,Media,No,No
+1706,25396885-8,M,2019-07-05,6,Biobío,Concepción,Kinder,Baja,No,No
+1707,22689927-6,M,2017-10-16,8,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1708,25833165-5,F,2017-05-04,8,Valparaíso,Valparaíso,2b,Baja,No,No
+1709,11653203-4,M,2019-09-20,6,Metropolitana,Santiago,1b,Baja,No,No
+1710,20048965-6,M,2020-12-05,5,Biobío,San Pedro De La Paz,Kinder,Baja,No,Sí
+1711,14785405-6,M,2018-01-17,8,Biobío,Coronel,2b,Baja,No,No
+1712,10455621-7,F,2022-01-08,4,Biobío,Coronel,Prekinder,Alta,No,No
+1713,9033815-3,F,2021-04-24,4,Metropolitana,La Florida,Prekinder,Media,Sí,No
+1714,13983047-3,F,2017-09-26,8,Biobío,Concepción,2b,Media,No,No
+1715,19851017-1,M,2019-04-28,6,Metropolitana,Puente Alto,1b,Alta,No,No
+1716,15939835-9,F,2021-05-22,4,Metropolitana,Santiago,Prekinder,Baja,No,No
+1717,15465719-0,F,2021-02-22,5,Metropolitana,Puente Alto,Kinder,Media,No,No
+1718,18512649-3,M,2019-05-23,6,Metropolitana,Santiago,1b,Baja,Sí,No
+1719,24304919-2,F,2019-07-13,6,Biobío,Concepción,1b,Baja,No,No
+1720,19930838-5,F,2019-05-06,6,Biobío,Coronel,1b,Baja,Sí,Sí
+1721,19901092-8,F,2019-05-07,6,Biobío,San Pedro De La Paz,1b,Media,No,Sí
+1722,7350876-9,F,2020-02-08,6,Metropolitana,Maipú,Kinder,Media,No,No
+1723,13138174-0,M,2017-10-18,8,Valparaíso,Quilpué,3b,Media,No,No
+1724,23951119-9,F,2017-01-29,9,Metropolitana,Santiago,3b,Alta,No,No
+1725,17331611-K,F,2019-10-26,6,Metropolitana,La Florida,1b,Baja,No,No
+1726,24311458-4,M,2018-03-09,8,Biobío,Talcahuano,2b,Baja,No,No
+1727,9780277-5,F,2021-03-09,5,Metropolitana,Maipú,Prekinder,Alta,No,No
+1728,8614547-9,F,2016-05-01,9,Valparaíso,Valparaíso,3b,Baja,No,Sí
+1729,15354507-0,M,2019-02-19,7,Valparaíso,Viña Del Mar,1b,Media,No,No
+1730,7053820-0,M,2020-02-08,6,Biobío,Concepción,1b,Media,No,No
+1731,22510593-4,F,2021-09-18,4,Biobío,Concepción,Prekinder,Alta,No,No
+1732,16319730-3,F,2020-01-22,6,Valparaíso,Quilpué,1b,Baja,No,No
+1733,7824762-5,F,2018-09-15,7,Biobío,San Pedro De La Paz,2b,Alta,No,No
+1734,9363809-4,M,2018-02-18,8,Metropolitana,Santiago,3b,Baja,No,No
+1735,24416073-4,F,2017-10-29,8,Metropolitana,La Florida,3b,Media,No,No
+1736,18253690-9,M,2016-04-27,9,Metropolitana,Santiago,3b,Baja,No,Sí
+1737,19647935-5,F,2017-09-21,8,Biobío,Coronel,2b,Media,No,No
+1738,20397056-4,M,2016-12-09,9,Biobío,San Pedro De La Paz,3b,Alta,Sí,No
+1739,16129329-4,M,2019-03-21,7,Metropolitana,Puente Alto,1b,Alta,No,No
+1740,11668436-1,F,2019-09-20,6,Metropolitana,Maipú,Kinder,Media,No,No
+1741,25552803-2,F,2017-10-31,8,Valparaíso,Valparaíso,2b,Media,Sí,Sí
+1742,18206489-K,F,2020-01-09,6,Biobío,Coronel,Kinder,Media,Sí,No
+1743,9850224-3,M,2017-07-20,8,Metropolitana,Maipú,2b,Media,No,No
+1744,25513214-2,F,2018-05-17,7,Valparaíso,Villa Alemana,1b,Media,No,No
+1745,24359864-4,F,2017-05-27,8,Metropolitana,Puente Alto,2b,Media,No,No
+1746,9361047-7,M,2020-07-16,5,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+1747,21755190-8,M,2020-11-05,5,Biobío,Talcahuano,Prekinder,Baja,No,No
+1748,23039982-6,M,2017-10-09,8,Biobío,San Pedro De La Paz,3b,Baja,Sí,No
+1749,11904241-8,M,2017-02-22,9,Metropolitana,Puente Alto,3b,Media,Sí,No
+1750,9231136-1,M,2017-10-31,8,Valparaíso,Quilpué,2b,Baja,No,No
+1751,9947881-3,F,2021-12-04,4,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+1752,19389674-K,F,2020-03-19,6,Metropolitana,La Florida,1b,Media,No,Sí
+1753,12317634-K,M,2018-06-06,7,Metropolitana,Puente Alto,1b,Media,No,Sí
+1754,8583049-2,M,2017-08-06,8,Valparaíso,Viña Del Mar,3b,Alta,No,No
+1755,20145479-0,M,2018-03-01,8,Biobío,Talcahuano,2b,Baja,Sí,No
+1756,15155699-0,M,2017-02-03,9,Biobío,Coronel,3b,Media,No,Sí
+1757,7808540-2,F,2019-10-19,6,Biobío,Concepción,1b,Alta,No,No
+1758,11304286-0,F,2019-05-18,6,Valparaíso,Viña Del Mar,1b,Media,No,No
+1759,13942906-5,F,2016-10-16,9,Metropolitana,Maipú,3b,Baja,No,No
+1760,21441581-5,M,2020-01-01,6,Metropolitana,Santiago,1b,Baja,No,No
+1761,15803808-4,M,2020-10-05,5,Valparaíso,Viña Del Mar,Prekinder,Alta,No,No
+1762,13284318-7,M,2020-11-11,5,Metropolitana,Puente Alto,Kinder,Baja,No,No
+1763,21794378-3,M,2020-05-09,5,Valparaíso,Quilpué,Kinder,Media,No,No
+1764,9085002-3,M,2020-09-14,5,Biobío,Concepción,Kinder,Media,No,No
+1765,18450238-3,F,2018-07-17,7,Biobío,Talcahuano,2b,Baja,No,No
+1766,19816833-3,F,2016-10-28,9,Valparaíso,Villa Alemana,3b,Baja,No,No
+1767,9895466-8,M,2021-07-12,4,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+1768,9915848-7,F,2019-01-19,7,Valparaíso,Quilpué,1b,Baja,No,No
+1769,20848212-8,M,2020-03-12,6,Metropolitana,Maipú,Kinder,Media,Sí,No
+1770,15561857-2,F,2018-08-07,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+1771,16713913-0,F,2017-10-25,8,Metropolitana,La Florida,3b,Baja,No,No
+1772,25321362-5,M,2018-09-08,7,Valparaíso,Quilpué,2b,Media,No,No
+1773,17871039-1,F,2017-12-12,8,Metropolitana,Maipú,2b,Alta,Sí,No
+1774,22159716-8,F,2021-11-20,4,Metropolitana,Santiago,Prekinder,Baja,No,No
+1775,22894661-4,M,2019-11-26,6,Valparaíso,Villa Alemana,Kinder,Media,No,No
+1776,19770198-9,M,2021-04-10,5,Valparaíso,Villa Alemana,Prekinder,Alta,No,No
+1777,15784240-6,F,2020-01-18,6,Valparaíso,Valparaíso,Kinder,Alta,No,No
+1778,20875910-6,M,2019-01-29,7,Valparaíso,Villa Alemana,2b,Alta,Sí,No
+1779,13832327-3,M,2021-08-02,4,Metropolitana,Maipú,Prekinder,Media,No,No
+1780,7207001-2,M,2017-12-19,8,Metropolitana,Santiago,3b,Alta,No,No
+1781,19230433-6,M,2022-03-25,4,Biobío,San Pedro De La Paz,Prekinder,Baja,No,No
+1782,20579336-9,F,2019-12-19,6,Valparaíso,Valparaíso,1b,Baja,No,Sí
+1783,12564994-K,F,2018-02-15,8,Metropolitana,Puente Alto,3b,Media,No,No
+1784,19099662-K,F,2022-03-27,4,Metropolitana,Puente Alto,Prekinder,Media,No,No
+1785,17297951-7,F,2017-12-22,8,Valparaíso,Quilpué,2b,Baja,No,No
+1786,21674670-0,M,2017-12-20,8,Metropolitana,Santiago,3b,Alta,No,No
+1787,19849568-7,M,2019-10-29,6,Valparaíso,Valparaíso,1b,Alta,No,No
+1788,19631078-8,F,2019-05-11,6,Metropolitana,Maipú,Kinder,Media,Sí,No
+1789,14392953-9,M,2021-11-18,4,Biobío,Concepción,Prekinder,Media,No,No
+1790,10691541-0,F,2019-07-16,6,Biobío,Coronel,Kinder,Alta,No,No
+1791,9213654-8,F,2021-07-11,4,Metropolitana,Puente Alto,Prekinder,Media,No,No
+1792,22647109-K,M,2020-12-12,5,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+1793,12498115-0,F,2021-06-19,4,Biobío,San Pedro De La Paz,Prekinder,Baja,Sí,No
+1794,23072794-3,M,2018-11-20,7,Metropolitana,Puente Alto,1b,Media,Sí,No
+1795,16966835-7,M,2017-05-28,8,Biobío,Coronel,2b,Baja,No,No
+1796,10913312-9,M,2017-02-17,9,Metropolitana,Santiago,3b,Alta,Sí,No
+1797,24327595-K,F,2019-01-04,7,Biobío,Talcahuano,2b,Media,No,No
+1798,11253830-8,M,2018-05-12,7,Valparaíso,Valparaíso,1b,Media,No,No
+1799,19522885-2,M,2019-09-09,6,Biobío,Concepción,1b,Alta,No,No
+1800,18002523-0,F,2019-12-25,6,Biobío,Coronel,1b,Media,No,No
+1801,12751959-6,M,2018-08-03,7,Metropolitana,La Florida,1b,Alta,No,No
+1802,8340289-1,M,2018-11-26,7,Biobío,San Pedro De La Paz,1b,Baja,No,No
+1803,9072211-9,M,2018-11-20,7,Biobío,Talcahuano,2b,Baja,No,No
+1804,20299379-3,M,2019-01-30,7,Metropolitana,La Florida,2b,Media,No,No
+1805,22802250-3,M,2019-11-06,6,Biobío,Talcahuano,1b,Media,No,No
+1806,7829955-6,F,2021-05-08,4,Biobío,Coronel,Prekinder,Baja,No,No
+1807,11664597-K,F,2019-09-15,6,Metropolitana,La Florida,Kinder,Media,No,No
+1808,17288318-4,M,2020-09-02,5,Biobío,Coronel,Prekinder,Media,No,No
+1809,9875411-0,M,2018-08-25,7,Metropolitana,Maipú,2b,Baja,No,No
+1810,14227388-2,M,2016-07-19,9,Valparaíso,Villa Alemana,3b,Media,No,No
+1811,17654238-4,M,2021-08-29,4,Biobío,Coronel,Prekinder,Media,No,No
+1812,17281713-K,F,2019-04-09,7,Metropolitana,Puente Alto,1b,Media,Sí,No
+1813,22446511-5,F,2021-09-16,4,Biobío,Talcahuano,Prekinder,Baja,No,No
+1814,12157437-2,M,2017-12-24,8,Biobío,Talcahuano,3b,Media,No,Sí
+1815,9361717-5,F,2021-08-09,4,Biobío,San Pedro De La Paz,Prekinder,Alta,No,No
+1816,19759372-0,M,2021-05-17,15,Valparaíso,Viña Del Mar,Prekinder,Alta,No,Sí
+1817,20245085-1,F,2017-06-04,8,Valparaíso,Villa Alemana,2b,Baja,Sí,No
+1818,15501645-4,F,2018-04-17,8,Biobío,Concepción,3b,Alta,No,No
+1819,8079048-5,F,2021-10-17,4,Valparaíso,Valparaíso,Prekinder,Baja,No,Sí
+1820,12645083-9,F,2016-08-03,9,Biobío,Talcahuano,3b,Baja,Sí,No
+1821,25702628-K,F,2020-07-30,5,Metropolitana,Maipú,Prekinder,Alta,No,No
+1822,21421664-1,F,2017-12-03,8,Metropolitana,La Florida,3b,Baja,No,No
+1823,19244656-3,F,2018-03-02,8,Biobío,San Pedro De La Paz,3b,Alta,No,No
+1824,16207402-1,F,2018-10-17,7,Biobío,Concepción,1b,Media,No,No
+1825,20543127-2,M,2019-11-13,6,Biobío,Concepción,1b,Baja,No,Sí
+1826,12367683-3,F,2021-08-18,4,Metropolitana,La Florida,Prekinder,Media,No,No
+1827,7403643-9,F,2020-01-14,6,Metropolitana,La Florida,1b,Media,No,Sí
+1828,9111061-7,F,2020-09-12,5,Metropolitana,Santiago,Kinder,Media,No,No
+1829,18627004-6,M,2020-11-06,5,Valparaíso,Quilpué,Kinder,Media,No,No
+1830,10680329-8,M,2019-07-24,6,Valparaíso,Viña Del Mar,1b,Alta,No,No
+1831,15793241-3,M,2019-02-24,7,Valparaíso,Villa Alemana,1b,Baja,No,No
+1832,11488995-5,F,2018-02-13,8,Valparaíso,Viña Del Mar,3b,Alta,Sí,No
+1833,23669788-8,M,2020-07-10,5,Biobío,Concepción,Prekinder,Media,No,No
+1834,13140069-7,F,2017-06-14,8,Metropolitana,Santiago,2b,Media,No,No
+1835,20521099-9,F,2019-12-08,6,Valparaíso,Quilpué,Kinder,Baja,No,No
+1836,17006292-2,M,2016-10-30,9,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1837,23911544-6,F,2020-10-13,5,Biobío,Talcahuano,Kinder,Media,No,No
+1838,21209346-2,F,2019-06-10,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1839,11810929-3,F,2018-07-14,7,Biobío,San Pedro De La Paz,1b,Alta,No,No
+1840,10360065-4,M,2017-12-11,8,Biobío,Coronel,2b,Baja,No,No
+1841,9436413-1,F,2018-06-20,7,Metropolitana,Maipú,1b,Baja,No,No
+1842,18178434-3,F,2020-04-03,6,Biobío,Coronel,1b,Media,No,No
+1843,21520012-4,F,2017-06-27,8,Valparaíso,Valparaíso,3b,Media,No,No
+1844,19133323-K,F,2019-10-31,6,Biobío,San Pedro De La Paz,Kinder,Media,No,No
+1845,12829470-3,F,2019-07-21,6,Valparaíso,Viña Del Mar,Kinder,Media,No,No
+1846,8755713-K,F,2021-03-05,5,Metropolitana,Maipú,Prekinder,Alta,No,No
+1847,22496063-1,F,2020-09-30,5,Metropolitana,Puente Alto,Kinder,Baja,No,No
+1848,23114063-0,F,2018-12-20,7,Metropolitana,Santiago,1b,Media,No,Sí
+1849,24064216-4,M,2021-03-30,5,Biobío,Talcahuano,Prekinder,Media,No,No
+1850,8214287-0,F,2017-02-18,9,Biobío,Concepción,3b,Media,No,No
+1851,22768339-8,F,2017-11-23,8,Valparaíso,Villa Alemana,2b,Baja,No,No
+1852,17644235-9,F,2021-02-04,5,Biobío,Talcahuano,Kinder,Alta,Sí,Sí
+1853,21041354-5,F,2021-04-10,5,Metropolitana,Santiago,Kinder,Baja,Sí,Sí
+1854,18350074-5,M,2020-10-28,5,Metropolitana,Puente Alto,Kinder,Alta,Sí,No
+1855,13803776-0,F,2020-07-05,5,Biobío,Concepción,Kinder,Media,No,No
+1856,10303735-4,F,2019-10-14,6,Biobío,Concepción,1b,Alta,No,No
+1857,21457692-3,M,2019-12-25,6,Valparaíso,Quilpué,Kinder,Baja,No,No
+1858,7785331-2,F,2017-06-02,8,Valparaíso,Valparaíso,2b,Media,No,No
+1859,10210376-5,M,2018-04-18,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+1860,11313106-4,M,2018-05-19,7,Valparaíso,Quilpué,2b,Alta,No,No
+1861,21742218-8,F,2020-05-22,5,Biobío,San Pedro De La Paz,Prekinder,Alta,Sí,No
+1862,23718872-2,F,2017-05-23,8,Biobío,San Pedro De La Paz,2b,Media,No,No
+1863,19599399-K,F,2018-05-28,7,Biobío,Concepción,1b,Baja,No,No
+1864,21226859-1,F,2018-08-18,7,Biobío,Talcahuano,2b,Media,Sí,No
+1865,17026375-8,M,2017-07-14,8,Valparaíso,Villa Alemana,2b,Baja,No,No
+1866,12710476-0,F,2019-12-19,6,Biobío,Coronel,Kinder,Baja,No,No
+1867,25395494-3,M,2016-11-09,9,Metropolitana,La Florida,3b,Media,No,No
+1868,21384304-1,F,2019-05-22,6,Metropolitana,Maipú,1b,Media,No,Sí
+1869,24881046-3,M,2016-12-06,9,Metropolitana,La Florida,3b,Media,No,No
+1870,18739098-K,F,2019-04-13,7,Biobío,Talcahuano,1b,Alta,No,No
+1871,22300097-8,F,2017-07-24,8,Biobío,Coronel,3b,Media,No,No
+1872,23767742-9,F,2017-05-29,8,Metropolitana,Puente Alto,2b,Alta,No,No
+1873,19465983-7,M,2018-03-14,8,Biobío,Coronel,3b,Media,No,No
+1874,20900996-9,M,2019-02-09,7,Valparaíso,Valparaíso,1b,Media,No,No
+1875,21887092-1,M,2019-06-14,6,Valparaíso,Viña Del Mar,1b,Baja,No,No
+1876,21392992-K,M,2017-07-10,8,Metropolitana,Santiago,2b,Media,No,No
+1877,24714550-9,F,2018-10-29,7,Biobío,San Pedro De La Paz,1b,Media,No,No
+1878,24050707-2,F,2019-12-20,6,Biobío,Coronel,1b,Alta,No,Sí
+1879,21468842-9,F,2018-07-26,7,Metropolitana,Santiago,1b,Alta,No,No
+1880,21118697-6,F,2017-01-05,9,Metropolitana,Santiago,3b,Baja,No,No
+1881,22835062-9,F,2018-09-02,7,Valparaíso,Viña Del Mar,2b,Media,No,Sí
+1882,25307245-8,M,2018-05-14,7,Metropolitana,Santiago,2b,Media,No,Sí
+1883,10253854-9,M,2018-03-11,8,Valparaíso,Quilpué,3b,Alta,No,Sí
+1884,25077173-7,F,2021-03-22,5,Metropolitana,Puente Alto,Prekinder,Baja,No,No
+1885,15904221-1,M,2020-01-04,6,Metropolitana,Santiago,1b,Media,No,Sí
+1886,24200748-K,M,2018-02-26,8,Valparaíso,Viña Del Mar,2b,Baja,No,No
+1887,22104564-1,F,2018-07-31,7,Valparaíso,Valparaíso,2b,Media,No,No
+1888,25511537-8,F,2021-12-09,4,Valparaíso,Villa Alemana,Prekinder,Baja,No,No
+1889,24005609-8,M,2016-07-27,9,Metropolitana,Santiago,3b,Alta,No,No
+1890,11338268-K,M,2020-06-11,5,Metropolitana,Maipú,Prekinder,Alta,No,No
+1891,24174657-3,M,2017-09-14,8,Biobío,Coronel,3b,Media,No,No
+1892,17239807-8,F,2019-03-27,7,Biobío,San Pedro De La Paz,2b,Baja,No,Sí
+1893,25182164-0,M,2018-08-22,7,Biobío,Concepción,1b,Alta,No,Sí
+1894,9163167-K,M,2020-04-10,6,Biobío,Concepción,1b,Baja,No,No
+1895,7368776-K,F,2016-09-27,9,Metropolitana,Santiago,3b,Media,No,No
+1896,19803193-K,M,2017-09-09,8,Metropolitana,NA,2b,Baja,No,No
+1897,19451440-7,M,2018-08-31,7,Metropolitana,Maipú,1b,Media,No,No
+1898,15441120-2,M,2016-07-17,9,Biobío,Coronel,3b,Media,No,No
+1899,17079813-3,M,2020-06-06,5,Metropolitana,Maipú,Prekinder,Baja,No,No
+1900,20778395-9,F,2020-11-24,5,Biobío,San Pedro De La Paz,Prekinder,Baja,No,No
+1901,11221515-2,M,2021-03-09,5,Metropolitana,La Florida,Prekinder,Media,No,No
+1902,16176622-8,F,2018-06-03,7,Biobío,Talcahuano,2b,Baja,No,No
+1903,23824064-0,M,2016-10-23,9,Valparaíso,Valparaíso,3b,Media,No,No
+1904,21387693-3,F,2020-01-09,6,Valparaíso,Quilpué,Kinder,Baja,Sí,No
+1905,16765350-9,F,2020-02-19,6,Valparaíso,Valparaíso,1b,Media,Sí,No
+1906,21163353-0,M,2016-05-20,9,Biobío,Talcahuano,3b,Media,No,No
+1907,13620438-4,M,2018-05-22,7,Valparaíso,Valparaíso,1b,Baja,Sí,No
+1908,25446992-6,F,2018-08-09,7,Metropolitana,La Florida,1b,Media,No,No
+1909,8178867-3,M,2020-08-02,5,Biobío,Coronel,Prekinder,Baja,No,No
+1910,11616539-8,M,2017-02-08,9,Valparaíso,Villa Alemana,3b,Media,No,No
+1911,14447689-8,M,2020-09-01,5,Biobío,Coronel,Prekinder,Media,No,No
+1912,22476993-7,M,2021-04-14,5,Biobío,San Pedro De La Paz,Kinder,Baja,No,No
+1913,25246816-2,F,2018-07-06,7,Metropolitana,Puente Alto,2b,Alta,No,No
+1914,23070052-2,F,2019-03-20,7,Metropolitana,Maipú,1b,Baja,Sí,Sí
+1915,13464073-3,F,2017-03-01,9,Metropolitana,Maipú,3b,Media,Sí,No
+1916,23932532-1,F,2018-10-07,7,Biobío,Coronel,2b,Baja,No,No
+1917,11420838-3,M,2021-09-02,4,Valparaíso,Villa Alemana,Prekinder,Baja,No,No
+1918,13677962-4,F,2020-02-18,6,Biobío,Talcahuano,Kinder,Alta,No,No
+1919,25972637-3,F,2019-05-10,6,Metropolitana,La Florida,1b,Media,No,No
+1920,24142024-K,F,2020-12-03,5,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+1921,14703616-9,F,2017-03-04,9,Metropolitana,Maipú,3b,Media,No,No
+1922,8683528-9,M,2017-05-03,8,Biobío,Concepción,3b,Media,Sí,No
+1923,20639546-K,F,2017-01-03,9,Metropolitana,Maipú,3b,Media,No,No
+1924,23375013-2,M,2020-10-09,5,Valparaíso,Viña Del Mar,Prekinder,Media,No,No
+1925,22171050-2,M,2018-09-09,7,Biobío,San Pedro De La Paz,2b,Alta,Sí,No
+1926,16495501-2,M,2020-12-10,5,Valparaíso,Valparaíso,Prekinder,Baja,No,No
+1927,22059839-9,F,2018-07-08,7,Valparaíso,Quilpué,1b,Alta,No,No
+1928,19172204-2,F,2018-11-12,7,Valparaíso,Viña Del Mar,2b,Media,No,Sí
+1929,13771566-5,F,2016-10-04,9,Biobío,Talcahuano,3b,Alta,No,No
+1930,15330819-7,F,2016-07-19,9,Valparaíso,Valparaíso,3b,Alta,No,No
+1931,13638773-4,M,2016-12-22,9,Metropolitana,Puente Alto,3b,Alta,Sí,No
+1932,11066850-9,M,2018-01-31,8,Metropolitana,La Florida,3b,Media,No,No
+1933,7962462-3,F,2018-05-21,7,Metropolitana,Maipú,2b,Baja,No,No
+1934,12376002-4,M,2020-01-09,6,Valparaíso,Valparaíso,1b,Media,Sí,Sí
+1935,15793372-5,M,2018-01-02,8,Valparaíso,Viña Del Mar,3b,Alta,Sí,Sí
+1936,20633642-7,M,2019-02-28,7,Metropolitana,Puente Alto,1b,Baja,No,No
+1937,16042338-5,F,2020-10-20,5,Valparaíso,Villa Alemana,Kinder,Alta,No,No
+1938,7861538-8,F,2018-05-10,7,Biobío,San Pedro De La Paz,2b,Media,No,No
+1939,15192398-1,F,2021-02-04,5,Valparaíso,Villa Alemana,Kinder,Baja,No,No
+1940,13831150-3,M,2018-07-06,7,Metropolitana,Puente Alto,2b,Media,No,No
+1941,24144049-7,F,2019-12-19,6,Valparaíso,Valparaíso,Kinder,Media,No,No
+1942,21074287-1,F,2016-08-13,9,Valparaíso,Valparaíso,3b,Media,No,No
+1943,23837788-K,F,2020-12-05,5,Valparaíso,Villa Alemana,Prekinder,Media,No,No
+1944,20524280-3,F,2017-05-24,8,Metropolitana,Santiago,2b,Media,No,No
+1945,7241701-6,F,2017-07-25,8,Biobío,Talcahuano,3b,Baja,No,No
+1946,15162385-1,M,2020-09-04,5,Biobío,Concepción,Prekinder,Alta,No,No
+1947,16771466-5,F,2018-08-04,7,Metropolitana,La Florida,1b,Alta,No,Sí
+1948,12542658-4,M,2018-02-13,8,Metropolitana,Santiago,3b,Media,No,No
+1949,9855385-7,M,2020-06-21,5,Metropolitana,Santiago,Prekinder,Media,No,No
+1950,22479947-0,M,2021-02-18,5,Valparaíso,Viña Del Mar,Prekinder,Baja,Sí,No
+1951,10372208-4,F,2020-10-27,5,Valparaíso,Villa Alemana,Prekinder,Baja,No,No
+1952,20255891-8,M,2018-02-06,8,Biobío,San Pedro De La Paz,3b,Media,Sí,No
+1953,25228029-2,F,2017-01-25,9,Biobío,Coronel,3b,Alta,No,Sí
+1954,14943632-K,F,2017-07-02,8,Valparaíso,Valparaíso,2b,Alta,Sí,Sí
+1955,17352189-3,M,2018-02-23,8,Valparaíso,Villa Alemana,3b,Media,No,No
+1956,13053614-4,M,2018-11-07,7,Biobío,Concepción,1b,Alta,No,No
+1957,20466642-7,F,2018-11-02,7,Metropolitana,Santiago,1b,Baja,No,Sí
+1958,7104216-7,M,2018-01-22,8,Biobío,Concepción,2b,Media,No,No
+1959,8349791-3,F,2017-05-05,8,Biobío,Coronel,3b,Baja,No,No
+1960,15556763-0,M,2020-01-28,6,Metropolitana,Puente Alto,Kinder,Baja,No,No
+1961,24967343-4,F,2021-03-11,5,Biobío,Talcahuano,Kinder,Media,No,No
+1962,18566292-3,F,2018-05-02,7,Valparaíso,Villa Alemana,2b,Baja,No,No
+1963,19619757-0,F,2020-03-03,6,Biobío,Coronel,Kinder,Media,No,No
+1964,9595498-2,M,2021-03-30,5,Valparaíso,Valparaíso,Kinder,Media,No,No
+1965,23768131-2,F,2017-01-29,9,Biobío,San Pedro De La Paz,3b,Baja,No,No
+1966,21237760-K,M,2018-03-05,8,Valparaíso,Valparaíso,2b,Media,No,No
+1967,21600080-9,F,2020-11-02,5,Biobío,Coronel,Kinder,Alta,Sí,No
+1968,13519256-0,F,2017-10-27,8,Metropolitana,La Florida,2b,Media,No,Sí
+1969,11276171-4,M,2017-06-20,8,Metropolitana,Maipú,3b,Alta,No,No
+1970,8540621-5,M,2018-12-09,7,Biobío,Concepción,1b,Alta,No,No
+1971,10839264-8,M,2020-06-18,16,Valparaíso,Quilpué,Kinder,Media,No,No
+1972,11976964-K,F,2018-08-23,7,Metropolitana,Puente Alto,2b,Alta,No,No
+1973,23642185-8,M,2017-03-01,9,Biobío,Talcahuano,3b,Alta,No,No
+1974,17689928-7,M,2017-06-21,8,Biobío,Concepción,2b,Media,No,No
+1975,10999626-2,F,2018-07-28,7,Valparaíso,Valparaíso,1b,Alta,No,No
+1976,9148281-K,F,2019-03-29,7,Valparaíso,Valparaíso,1b,Baja,No,No
+1977,8930195-6,M,2018-02-17,8,Biobío,San Pedro De La Paz,3b,Media,No,No
+1978,9827978-K,M,2019-08-16,6,Metropolitana,La Florida,1b,Media,No,No
+1979,7719696-9,M,2022-01-27,4,Biobío,San Pedro De La Paz,Prekinder,Baja,No,No
+1980,10397599-8,M,2019-01-25,7,Valparaíso,Valparaíso,1b,Media,No,No
+1981,15676219-K,F,2020-11-08,5,Metropolitana,La Florida,Kinder,Alta,Sí,No
+1982,15020986-8,F,2020-08-25,5,Valparaíso,Viña Del Mar,Prekinder,Baja,No,Sí
+1983,17706659-3,F,2017-03-04,9,Metropolitana,Puente Alto,3b,Alta,No,Sí
+1984,20382399-4,F,2018-09-08,7,Metropolitana,La Florida,1b,Media,No,No
+1985,12621125-4,M,2020-05-29,5,Valparaíso,Viña Del Mar,Prekinder,Baja,Sí,No
+1986,19658086-0,M,2019-03-19,7,Valparaíso,Viña Del Mar,2b,Alta,No,Sí
+1987,8293625-3,M,2018-02-01,8,Biobío,Coronel,2b,Media,No,Sí
+1988,21626785-2,M,2020-06-16,5,Metropolitana,Santiago,Kinder,Baja,No,No
+1989,24268192-7,M,2019-10-12,6,Biobío,San Pedro De La Paz,1b,Media,No,No
+1990,18136859-1,M,2021-02-25,5,Biobío,Concepción,Kinder,Alta,No,No
+1991,17321079-2,F,2021-01-15,5,Metropolitana,Maipú,Kinder,Media,No,No
+1992,18285612-2,F,2019-06-25,6,Biobío,Talcahuano,1b,Media,No,Sí
+1993,11523192-2,M,2018-02-14,8,Metropolitana,Maipú,3b,Baja,No,No
+1994,14843594-3,F,2018-02-14,8,Biobío,Concepción,3b,Alta,No,No
+1995,12774345-6,M,2019-11-05,6,Biobío,San Pedro De La Paz,1b,Alta,No,No
+1996,8099220-7,F,2019-11-28,6,Valparaíso,Quilpué,Kinder,Baja,No,No
+1997,14748131-0,M,2019-12-02,6,Biobío,San Pedro De La Paz,1b,Alta,No,No
+1998,7696736-0,F,2017-05-21,8,Valparaíso,Quilpué,3b,Media,No,No
+1999,22722864-K,F,2018-11-21,7,Metropolitana,Puente Alto,2b,Baja,No,No
+2000,10578544-3,M,2017-09-06,8,Valparaíso,Quilpué,2b,Media,No,No
+1675,15703031-0,M,2017-03-30,9,Metropolitana,La Florida,3b,Media,No,No
+1178,13490384-7,M,2020-09-29,5,Valparaíso,Villa Alemana,Kinder,Media,Sí,No
+855,9577799-3,M,2020-11-13,5,Metropolitana,La Florida,Prekinder,Media,Sí,No

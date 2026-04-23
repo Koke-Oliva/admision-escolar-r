@@ -1,0 +1,506 @@
+id_estudiante,rbd_lista,nivel,posicion_lista,fecha_actualizacion,nombre_establecimiento,region,comuna,dependencia
+6,46716,Kinder,72,2026-08-26,Establecimiento 76,Biobío,Coronel,Particular Subvencionado
+19,41516,2b,74,2026-08-26,Establecimiento 106,Biobío,Coronel,Slep
+31,74501,Prekinder,68,2026-08-26,Establecimiento 45,Metropolitana,Puente Alto,Municipal
+39,66156,2b,42,2026-08-26,Establecimiento 111,Biobío,Talcahuano,Municipal
+42,74501,Prekinder,33,2026-08-26,Establecimiento 45,Metropolitana,Puente Alto,Municipal
+44,76074,2b,24,2026-08-26,Establecimiento 107,Biobío,Coronel,Slep
+61,16215,1b,74,2026-08-26,Establecimiento 22,Valparaíso,Quilpué,Particular Subvencionado
+62,33193,3b,62,2026-08-26,Establecimiento 56,Metropolitana,Maipú,Particular Subvencionado
+68,67869,Kinder,34,2026-08-26,Establecimiento 2,Biobío,Coronel,Particular Subvencionado
+73,24490,Prekinder,80,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+85,53203,1b,51,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+86,91117,3b,18,2026-08-26,Establecimiento 110,Biobío,Coronel,Municipal
+88,53203,1b,54,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+92,44723,3b,80,2026-08-26,Establecimiento 62,Valparaíso,Viña Del Mar,Particular Subvencionado
+94,72554,Kinder,67,2026-08-26,Establecimiento 6,Valparaíso,Valparaíso,Particular Subvencionado
+101,86819,Kinder,64,2026-08-26,Establecimiento 72,Biobío,Concepción,Slep
+102,96012,3b,68,2026-08-26,Establecimiento 63,Valparaíso,Viña Del Mar,Particular Pagado
+103,39393,Prekinder,49,2026-08-26,Establecimiento 24,Valparaíso,Viña Del Mar,Particular Subvencionado
+106,44723,2b,36,2026-08-26,Establecimiento 62,Valparaíso,Viña Del Mar,Particular Subvencionado
+107,12985,1b,34,2026-08-26,Establecimiento 3,Valparaíso,Valparaíso,Municipal
+108,91117,3b,61,2026-08-26,Establecimiento 110,Biobío,Coronel,Municipal
+110,19096,1b,12,2026-08-26,Establecimiento 17,Valparaíso,Villa Alemana,Municipal
+112,69133,1b,10,2026-08-26,Establecimiento 11,Metropolitana,Maipú,Particular Subvencionado
+117,38077,3b,7,2026-08-26,Establecimiento 77,Metropolitana,Santiago,Particular Pagado
+118,93068,Prekinder,64,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+123,80562,Prekinder,56,2026-08-26,Establecimiento 50,Biobío,Talcahuano,Particular Subvencionado
+125,79368,3b,3,2026-08-26,Establecimiento 78,Biobío,Concepción,Particular Subvencionado
+131,84521,1b,10,2026-08-26,Establecimiento 94,Valparaíso,Quilpué,Particular Pagado
+133,68526,Prekinder,50,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+136,96604,2b,26,2026-08-26,Establecimiento 67,Metropolitana,La Florida,Slep
+141,16133,1b,43,2026-08-26,Establecimiento 35,Biobío,San Pedro De La Paz,Municipal
+144,55220,2b,17,2026-08-26,Establecimiento 47,Biobío,Concepción,Particular Subvencionado
+154,17988,Kinder,4,2026-08-26,Establecimiento 20,Valparaíso,Villa Alemana,Slep
+159,23535,Prekinder,44,2026-08-26,Establecimiento 21,Valparaíso,Valparaíso,Particular Subvencionado
+166,25179,1b,64,2026-08-26,Establecimiento 14,Biobío,San Pedro De La Paz,Particular Subvencionado
+168,24182,Kinder,61,2026-08-26,Establecimiento 13,Valparaíso,Valparaíso,Municipal
+171,42605,Prekinder,45,2026-08-26,Establecimiento 51,Valparaíso,Valparaíso,Particular Pagado
+173,67869,Kinder,60,2026-08-26,Establecimiento 2,Biobío,Coronel,Particular Subvencionado
+177,51487,1b,41,2026-08-26,Establecimiento 80,Biobío,Coronel,Particular Subvencionado
+184,87836,Kinder,20,2026-08-26,Establecimiento 34,Metropolitana,Puente Alto,Municipal
+187,90685,3b,56,2026-08-26,Establecimiento 49,Valparaíso,Villa Alemana,Particular Subvencionado
+189,63240,2b,59,2026-08-26,Establecimiento 25,Valparaíso,Valparaíso,Particular Subvencionado
+190,82325,Prekinder,63,2026-08-26,Establecimiento 102,Metropolitana,La Florida,Municipal
+191,24286,2b,18,2026-08-26,Establecimiento 55,Biobío,Concepción,Particular Subvencionado
+195,19641,1b,38,2026-08-26,Establecimiento 10,Biobío,Coronel,Municipal
+196,74501,2b,78,2026-08-26,Establecimiento 45,Metropolitana,Puente Alto,Municipal
+203,12285,3b,5,2026-08-26,Establecimiento 115,Valparaíso,Viña Del Mar,Particular Subvencionado
+205,68526,Kinder,33,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+206,61464,1b,1,2026-08-26,Establecimiento 85,Metropolitana,La Florida,Slep
+210,19641,3b,65,2026-08-26,Establecimiento 10,Biobío,Coronel,Municipal
+212,61655,2b,44,2026-08-26,Establecimiento 30,Metropolitana,Puente Alto,Municipal
+213,37167,Prekinder,75,2026-08-26,Establecimiento 15,Biobío,San Pedro De La Paz,Municipal
+215,93518,Prekinder,65,2026-08-26,Establecimiento 23,Metropolitana,La Florida,Slep
+227,56136,3b,15,2026-08-26,Establecimiento 113,Metropolitana,Puente Alto,Particular Subvencionado
+229,41516,2b,6,2026-08-26,Establecimiento 106,Biobío,Coronel,Slep
+232,38824,1b,6,2026-08-26,Establecimiento 26,Valparaíso,Villa Alemana,Slep
+236,63240,3b,22,2026-08-26,Establecimiento 25,Valparaíso,Valparaíso,Particular Subvencionado
+240,53405,3b,28,2026-08-26,Establecimiento 79,Biobío,Concepción,Municipal
+241,81502,Kinder,10,2026-08-26,Establecimiento 46,Valparaíso,Villa Alemana,Particular Pagado
+247,24535,1b,4,2026-08-26,Establecimiento 83,Biobío,Talcahuano,Municipal
+250,38077,1b,10,2026-08-26,Establecimiento 77,Metropolitana,Santiago,Particular Pagado
+251,66156,Prekinder,53,2026-08-26,Establecimiento 111,Biobío,Talcahuano,Municipal
+259,67700,2b,39,2026-08-26,Establecimiento 100,Valparaíso,Valparaíso,Particular Subvencionado
+260,74084,1b,42,2026-08-26,Establecimiento 120,Valparaíso,Quilpué,Particular Subvencionado
+261,57801,Kinder,72,2026-08-26,Establecimiento 105,Metropolitana,La Florida,Slep
+266,93068,Prekinder,20,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+284,19641,2b,52,2026-08-26,Establecimiento 10,Biobío,Coronel,Municipal
+288,74501,1b,62,2026-08-26,Establecimiento 45,Metropolitana,Puente Alto,Municipal
+294,16215,Kinder,32,2026-08-26,Establecimiento 22,Valparaíso,Quilpué,Particular Subvencionado
+296,17988,2b,72,2026-08-26,Establecimiento 20,Valparaíso,Villa Alemana,Slep
+298,42605,1b,25,2026-08-26,Establecimiento 51,Valparaíso,Valparaíso,Particular Pagado
+301,50502,2b,32,2026-08-26,Establecimiento 61,Valparaíso,Quilpué,Particular Pagado
+306,90685,3b,18,2026-08-26,Establecimiento 49,Valparaíso,Villa Alemana,Particular Subvencionado
+308,91117,2b,54,2026-08-26,Establecimiento 110,Biobío,Coronel,Municipal
+311,24490,Kinder,16,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+322,73527,3b,38,2026-08-26,Establecimiento 82,Metropolitana,Maipú,Municipal
+325,50502,Kinder,18,2026-08-26,Establecimiento 61,Valparaíso,Quilpué,Particular Pagado
+331,96012,Kinder,32,2026-08-26,Establecimiento 63,Valparaíso,Viña Del Mar,Particular Pagado
+332,57801,1b,2,2026-08-26,Establecimiento 105,Metropolitana,La Florida,Slep
+334,72554,Kinder,48,2026-08-26,Establecimiento 6,Valparaíso,Valparaíso,Particular Subvencionado
+341,90339,2b,46,2026-08-26,Establecimiento 97,Valparaíso,Viña Del Mar,Particular Subvencionado
+344,50502,Kinder,24,2026-08-26,Establecimiento 61,Valparaíso,Quilpué,Particular Pagado
+346,61464,2b,30,2026-08-26,Establecimiento 85,Metropolitana,La Florida,Slep
+350,54982,1b,56,2026-08-26,Establecimiento 75,Valparaíso,Valparaíso,Particular Subvencionado
+351,39393,2b,73,2026-08-26,Establecimiento 24,Valparaíso,Viña Del Mar,Particular Subvencionado
+358,42952,3b,23,2026-08-26,Establecimiento 88,Biobío,Talcahuano,Particular Subvencionado
+361,37167,3b,18,2026-08-26,Establecimiento 15,Biobío,San Pedro De La Paz,Municipal
+362,61655,2b,3,2026-08-26,Establecimiento 30,Metropolitana,Puente Alto,Municipal
+368,69969,1b,44,2026-08-26,Establecimiento 116,Biobío,San Pedro De La Paz,Slep
+372,35945,Prekinder,29,2026-08-26,Establecimiento 96,Biobío,Coronel,Municipal
+375,53405,2b,47,2026-08-26,Establecimiento 79,Biobío,Concepción,Municipal
+376,92948,3b,44,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+380,50631,2b,27,2026-08-26,Establecimiento 68,Metropolitana,Puente Alto,Particular Subvencionado
+381,16215,2b,41,2026-08-26,Establecimiento 22,Valparaíso,Quilpué,Particular Subvencionado
+382,31811,1b,10,2026-08-26,Establecimiento 37,Metropolitana,Puente Alto,Slep
+385,49894,Kinder,17,2026-08-26,Establecimiento 38,Biobío,Talcahuano,Particular Subvencionado
+397,68526,2b,65,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+399,74084,Kinder,68,2026-08-26,Establecimiento 120,Valparaíso,Quilpué,Particular Subvencionado
+405,23535,1b,70,2026-08-26,Establecimiento 21,Valparaíso,Valparaíso,Particular Subvencionado
+414,64660,2b,51,2026-08-26,Establecimiento 118,Biobío,Coronel,Slep
+423,73527,Prekinder,39,2026-08-26,Establecimiento 82,Metropolitana,Maipú,Municipal
+432,62352,3b,56,2026-08-26,Establecimiento 103,Metropolitana,Puente Alto,Slep
+433,81502,3b,23,2026-08-26,Establecimiento 46,Valparaíso,Villa Alemana,Particular Pagado
+434,51487,3b,78,2026-08-26,Establecimiento 80,Biobío,Coronel,Particular Subvencionado
+437,79160,1b,1,2026-08-26,Establecimiento 109,Biobío,Concepción,Particular Subvencionado
+440,12285,1b,67,2026-08-26,Establecimiento 115,Valparaíso,Viña Del Mar,Particular Subvencionado
+444,67700,2b,16,2026-08-26,Establecimiento 100,Valparaíso,Valparaíso,Particular Subvencionado
+446,92948,2b,80,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+449,76153,Prekinder,40,2026-08-26,Establecimiento 104,Biobío,San Pedro De La Paz,Particular Subvencionado
+455,10412,2b,2,2026-08-26,Establecimiento 89,Biobío,Coronel,Particular Subvencionado
+457,82325,Prekinder,2,2026-08-26,Establecimiento 102,Metropolitana,La Florida,Municipal
+459,78292,Kinder,61,2026-08-26,Establecimiento 5,Valparaíso,Valparaíso,Municipal
+461,44723,1b,48,2026-08-26,Establecimiento 62,Valparaíso,Viña Del Mar,Particular Subvencionado
+463,54195,Kinder,18,2026-08-26,Establecimiento 74,Valparaíso,Valparaíso,Municipal
+466,44975,1b,53,2026-08-26,Establecimiento 57,Metropolitana,Santiago,Particular Subvencionado
+469,96012,2b,73,2026-08-26,Establecimiento 63,Valparaíso,Viña Del Mar,Particular Pagado
+471,36502,1b,17,2026-08-26,Establecimiento 86,Valparaíso,Viña Del Mar,Municipal
+473,35558,1b,19,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+474,67869,2b,53,2026-08-26,Establecimiento 2,Biobío,Coronel,Particular Subvencionado
+477,37167,Kinder,10,2026-08-26,Establecimiento 15,Biobío,San Pedro De La Paz,Municipal
+479,20761,1b,28,2026-08-26,Establecimiento 90,Metropolitana,Santiago,Slep
+483,50502,1b,31,2026-08-26,Establecimiento 61,Valparaíso,Quilpué,Particular Pagado
+484,92948,Prekinder,24,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+486,26151,Kinder,52,2026-08-26,Establecimiento 52,Metropolitana,Santiago,Particular Subvencionado
+491,93518,3b,47,2026-08-26,Establecimiento 23,Metropolitana,La Florida,Slep
+492,87836,Prekinder,42,2026-08-26,Establecimiento 34,Metropolitana,Puente Alto,Municipal
+495,74084,3b,18,2026-08-26,Establecimiento 120,Valparaíso,Quilpué,Particular Subvencionado
+497,91117,1b,7,2026-08-26,Establecimiento 110,Biobío,Coronel,Municipal
+512,46716,Kinder,49,2026-08-26,Establecimiento 76,Biobío,Coronel,Particular Subvencionado
+519,53405,1b,35,2026-08-26,Establecimiento 79,Biobío,Concepción,Municipal
+525,95277,Prekinder,59,2026-08-26,Establecimiento 40,Metropolitana,La Florida,Particular Pagado
+528,63517,2b,9,2026-08-26,Establecimiento 101,Valparaíso,Valparaíso,Particular Subvencionado
+533,54195,1b,19,2026-08-26,Establecimiento 74,Valparaíso,Valparaíso,Municipal
+535,35558,Kinder,24,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+541,23535,Prekinder,27,2026-08-26,Establecimiento 21,Valparaíso,Valparaíso,Particular Subvencionado
+554,74084,1b,72,2026-08-26,Establecimiento 120,Valparaíso,Quilpué,Particular Subvencionado
+555,17988,3b,71,2026-08-26,Establecimiento 20,Valparaíso,Villa Alemana,Slep
+562,24402,Prekinder,42,2026-08-26,Establecimiento 44,Biobío,Concepción,Slep
+564,24744,1b,38,2026-08-26,Establecimiento 95,Valparaíso,Valparaíso,Particular Subvencionado
+567,33193,1b,8,2026-08-26,Establecimiento 56,Metropolitana,Maipú,Particular Subvencionado
+571,47543,Prekinder,68,2026-08-26,Establecimiento 70,Metropolitana,Santiago,Municipal
+572,61662,3b,54,2026-08-26,Establecimiento 1,Valparaíso,Viña Del Mar,Municipal
+574,24286,3b,34,2026-08-26,Establecimiento 55,Biobío,Concepción,Particular Subvencionado
+578,69969,Kinder,33,2026-08-26,Establecimiento 116,Biobío,San Pedro De La Paz,Slep
+597,63240,2b,79,2026-08-26,Establecimiento 25,Valparaíso,Valparaíso,Particular Subvencionado
+598,35558,Kinder,27,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+600,38077,Prekinder,11,2026-08-26,Establecimiento 77,Metropolitana,Santiago,Particular Pagado
+604,26151,1b,22,2026-08-26,Establecimiento 52,Metropolitana,Santiago,Particular Subvencionado
+607,99708,Kinder,73,2026-08-26,Establecimiento 16,Metropolitana,La Florida,Particular Pagado
+613,24744,3b,52,2026-08-26,Establecimiento 95,Valparaíso,Valparaíso,Particular Subvencionado
+614,74501,1b,70,2026-08-26,Establecimiento 45,Metropolitana,Puente Alto,Municipal
+615,35558,Kinder,69,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+623,53203,Kinder,5,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+627,38824,Prekinder,2,2026-08-26,Establecimiento 26,Valparaíso,Villa Alemana,Slep
+634,69133,1b,64,2026-08-26,Establecimiento 11,Metropolitana,Maipú,Particular Subvencionado
+637,10040,2b,17,2026-08-26,Establecimiento 27,Biobío,Coronel,Particular Subvencionado
+640,33193,Kinder,49,2026-08-26,Establecimiento 56,Metropolitana,Maipú,Particular Subvencionado
+642,53405,3b,8,2026-08-26,Establecimiento 79,Biobío,Concepción,Municipal
+647,92114,Prekinder,51,2026-08-26,Establecimiento 73,Biobío,San Pedro De La Paz,Particular Subvencionado
+648,53927,Prekinder,44,2026-08-26,Establecimiento 98,Metropolitana,La Florida,Municipal
+649,36502,Kinder,36,2026-08-26,Establecimiento 86,Valparaíso,Viña Del Mar,Municipal
+654,24286,Kinder,39,2026-08-26,Establecimiento 55,Biobío,Concepción,Particular Subvencionado
+659,54195,Kinder,60,2026-08-26,Establecimiento 74,Valparaíso,Valparaíso,Municipal
+662,10412,1b,78,2026-08-26,Establecimiento 89,Biobío,Coronel,Particular Subvencionado
+663,35558,Kinder,48,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+667,57484,3b,33,2026-08-26,Establecimiento 81,Valparaíso,Villa Alemana,Municipal
+671,57801,3b,69,2026-08-26,Establecimiento 105,Metropolitana,La Florida,Slep
+675,16215,2b,16,2026-08-26,Establecimiento 22,Valparaíso,Quilpué,Particular Subvencionado
+677,47543,2b,28,2026-08-26,Establecimiento 70,Metropolitana,Santiago,Municipal
+678,57801,3b,10,2026-08-26,Establecimiento 105,Metropolitana,La Florida,Slep
+681,53405,3b,38,2026-08-26,Establecimiento 79,Biobío,Concepción,Municipal
+685,24535,1b,45,2026-08-26,Establecimiento 83,Biobío,Talcahuano,Municipal
+687,68526,1b,71,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+690,25179,Kinder,25,2026-08-26,Establecimiento 14,Biobío,San Pedro De La Paz,Particular Subvencionado
+692,24490,Kinder,75,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+693,42262,Kinder,60,2026-08-26,Establecimiento 108,Biobío,Concepción,Particular Subvencionado
+694,16600,Kinder,39,2026-08-26,Establecimiento 99,Valparaíso,Villa Alemana,Particular Subvencionado
+695,53203,3b,45,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+697,92948,2b,7,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+703,20761,2b,44,2026-08-26,Establecimiento 90,Metropolitana,Santiago,Slep
+709,58181,2b,35,2026-08-26,Establecimiento 91,Biobío,Coronel,Particular Pagado
+712,61662,Prekinder,24,2026-08-26,Establecimiento 1,Valparaíso,Viña Del Mar,Municipal
+714,69969,Kinder,46,2026-08-26,Establecimiento 116,Biobío,San Pedro De La Paz,Slep
+718,55220,3b,67,2026-08-26,Establecimiento 47,Biobío,Concepción,Particular Subvencionado
+724,94297,Kinder,6,2026-08-26,Establecimiento 117,Biobío,Concepción,Slep
+728,66218,3b,14,2026-08-26,Establecimiento 19,Metropolitana,La Florida,Particular Subvencionado
+739,31811,1b,80,2026-08-26,Establecimiento 37,Metropolitana,Puente Alto,Slep
+741,44975,2b,80,2026-08-26,Establecimiento 57,Metropolitana,Santiago,Particular Subvencionado
+743,24182,Prekinder,32,2026-08-26,Establecimiento 13,Valparaíso,Valparaíso,Municipal
+746,16600,3b,16,2026-08-26,Establecimiento 99,Valparaíso,Villa Alemana,Particular Subvencionado
+748,37167,Prekinder,70,2026-08-26,Establecimiento 15,Biobío,San Pedro De La Paz,Municipal
+756,91117,1b,44,2026-08-26,Establecimiento 110,Biobío,Coronel,Municipal
+761,81502,3b,18,2026-08-26,Establecimiento 46,Valparaíso,Villa Alemana,Particular Pagado
+772,24286,Prekinder,75,2026-08-26,Establecimiento 55,Biobío,Concepción,Particular Subvencionado
+780,87836,2b,3,2026-08-26,Establecimiento 34,Metropolitana,Puente Alto,Municipal
+781,42280,2b,63,2026-08-26,Establecimiento 119,Valparaíso,Valparaíso,Particular Subvencionado
+782,87008,3b,8,2026-08-26,Establecimiento 32,Valparaíso,Quilpué,Particular Subvencionado
+783,42262,Kinder,38,2026-08-26,Establecimiento 108,Biobío,Concepción,Particular Subvencionado
+790,42280,3b,80,2026-08-26,Establecimiento 119,Valparaíso,Valparaíso,Particular Subvencionado
+791,35945,2b,17,2026-08-26,Establecimiento 96,Biobío,Coronel,Municipal
+797,16133,Prekinder,6,2026-08-26,Establecimiento 35,Biobío,San Pedro De La Paz,Municipal
+799,87583,3b,13,2026-08-26,Establecimiento 60,Metropolitana,La Florida,Particular Pagado
+801,93518,Kinder,47,2026-08-26,Establecimiento 23,Metropolitana,La Florida,Slep
+804,69105,2b,32,2026-08-26,Establecimiento 66,Biobío,Talcahuano,Municipal
+806,24535,Prekinder,57,2026-08-26,Establecimiento 83,Biobío,Talcahuano,Municipal
+812,69133,1b,30,2026-08-26,Establecimiento 11,Metropolitana,Maipú,Particular Subvencionado
+824,62131,2b,73,2026-08-26,Establecimiento 12,Metropolitana,Santiago,Particular Pagado
+827,79368,1b,55,2026-08-26,Establecimiento 78,Biobío,Concepción,Particular Subvencionado
+828,24490,Kinder,47,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+830,75160,Kinder,21,2026-08-26,Establecimiento 8,Metropolitana,Santiago,Particular Subvencionado
+831,39393,3b,23,2026-08-26,Establecimiento 24,Valparaíso,Viña Del Mar,Particular Subvencionado
+832,46716,Prekinder,46,2026-08-26,Establecimiento 76,Biobío,Coronel,Particular Subvencionado
+836,40570,1b,40,2026-08-26,Establecimiento 92,Valparaíso,Quilpué,Municipal
+850,76153,1b,44,2026-08-26,Establecimiento 104,Biobío,San Pedro De La Paz,Particular Subvencionado
+851,39924,3b,43,2026-08-26,Establecimiento 4,Biobío,Coronel,Particular Subvencionado
+858,31811,2b,49,2026-08-26,Establecimiento 37,Metropolitana,Puente Alto,Slep
+860,96012,1b,80,2026-08-26,Establecimiento 63,Valparaíso,Viña Del Mar,Particular Pagado
+877,19639,Kinder,10,2026-08-26,Establecimiento 39,Biobío,San Pedro De La Paz,Particular Subvencionado
+884,67869,2b,57,2026-08-26,Establecimiento 2,Biobío,Coronel,Particular Subvencionado
+898,99708,2b,32,2026-08-26,Establecimiento 16,Metropolitana,La Florida,Particular Pagado
+900,62131,2b,64,2026-08-26,Establecimiento 12,Metropolitana,Santiago,Particular Pagado
+905,24286,1b,55,2026-08-26,Establecimiento 55,Biobío,Concepción,Particular Subvencionado
+906,96604,2b,5,2026-08-26,Establecimiento 67,Metropolitana,La Florida,Slep
+912,26151,1b,50,2026-08-26,Establecimiento 52,Metropolitana,Santiago,Particular Subvencionado
+914,87008,1b,78,2026-08-26,Establecimiento 32,Valparaíso,Quilpué,Particular Subvencionado
+915,53203,Prekinder,1,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+917,57801,Kinder,1,2026-08-26,Establecimiento 105,Metropolitana,La Florida,Slep
+918,95277,Kinder,61,2026-08-26,Establecimiento 40,Metropolitana,La Florida,Particular Pagado
+919,25179,Prekinder,45,2026-08-26,Establecimiento 14,Biobío,San Pedro De La Paz,Particular Subvencionado
+926,52520,2b,26,2026-08-26,Establecimiento 93,Biobío,Concepción,Particular Subvencionado
+930,50502,2b,33,2026-08-26,Establecimiento 61,Valparaíso,Quilpué,Particular Pagado
+932,98298,3b,4,2026-08-26,Establecimiento 87,Biobío,San Pedro De La Paz,Particular Subvencionado
+934,68526,Kinder,80,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+937,36509,2b,8,2026-08-26,Establecimiento 42,Metropolitana,Santiago,Slep
+940,24490,Prekinder,59,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+946,87008,1b,60,2026-08-26,Establecimiento 32,Valparaíso,Quilpué,Particular Subvencionado
+948,42262,1b,31,2026-08-26,Establecimiento 108,Biobío,Concepción,Particular Subvencionado
+949,93068,2b,9,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+959,19641,2b,29,2026-08-26,Establecimiento 10,Biobío,Coronel,Municipal
+960,30959,1b,70,2026-08-26,Establecimiento 43,Biobío,Coronel,Particular Subvencionado
+967,27368,Prekinder,39,2026-08-26,Establecimiento 64,Valparaíso,Quilpué,Municipal
+974,16215,1b,14,2026-08-26,Establecimiento 22,Valparaíso,Quilpué,Particular Subvencionado
+975,56434,Prekinder,21,2026-08-26,Establecimiento 9,Metropolitana,Puente Alto,Particular Subvencionado
+978,56136,1b,48,2026-08-26,Establecimiento 113,Metropolitana,Puente Alto,Particular Subvencionado
+982,61464,1b,3,2026-08-26,Establecimiento 85,Metropolitana,La Florida,Slep
+995,19325,2b,22,2026-08-26,Establecimiento 41,Valparaíso,Viña Del Mar,Municipal
+1002,44723,3b,65,2026-08-26,Establecimiento 62,Valparaíso,Viña Del Mar,Particular Subvencionado
+1006,93518,2b,48,2026-08-26,Establecimiento 23,Metropolitana,La Florida,Slep
+1009,57801,Kinder,30,2026-08-26,Establecimiento 105,Metropolitana,La Florida,Slep
+1027,27368,2b,57,2026-08-26,Establecimiento 64,Valparaíso,Quilpué,Municipal
+1028,87583,2b,44,2026-08-26,Establecimiento 60,Metropolitana,La Florida,Particular Pagado
+1040,54195,1b,37,2026-08-26,Establecimiento 74,Valparaíso,Valparaíso,Municipal
+1049,87836,2b,37,2026-08-26,Establecimiento 34,Metropolitana,Puente Alto,Municipal
+1051,30959,3b,53,2026-08-26,Establecimiento 43,Biobío,Coronel,Particular Subvencionado
+1058,42280,3b,19,2026-08-26,Establecimiento 119,Valparaíso,Valparaíso,Particular Subvencionado
+1066,68526,1b,29,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+1070,67869,2b,48,2026-08-26,Establecimiento 2,Biobío,Coronel,Particular Subvencionado
+1072,42280,3b,41,2026-08-26,Establecimiento 119,Valparaíso,Valparaíso,Particular Subvencionado
+1087,16215,Kinder,57,2026-08-26,Establecimiento 22,Valparaíso,Quilpué,Particular Subvencionado
+1088,23535,1b,14,2026-08-26,Establecimiento 21,Valparaíso,Valparaíso,Particular Subvencionado
+1089,80562,Kinder,27,2026-08-26,Establecimiento 50,Biobío,Talcahuano,Particular Subvencionado
+1090,42605,Kinder,35,2026-08-26,Establecimiento 51,Valparaíso,Valparaíso,Particular Pagado
+1091,16600,Kinder,19,2026-08-26,Establecimiento 99,Valparaíso,Villa Alemana,Particular Subvencionado
+1096,43522,3b,27,2026-08-26,Establecimiento 36,Valparaíso,Viña Del Mar,Particular Pagado
+1097,57484,2b,6,2026-08-26,Establecimiento 81,Valparaíso,Villa Alemana,Municipal
+1100,55220,2b,47,2026-08-26,Establecimiento 47,Biobío,Concepción,Particular Subvencionado
+1102,64660,1b,68,2026-08-26,Establecimiento 118,Biobío,Coronel,Slep
+1114,53405,2b,44,2026-08-26,Establecimiento 79,Biobío,Concepción,Municipal
+1116,73527,Kinder,36,2026-08-26,Establecimiento 82,Metropolitana,Maipú,Municipal
+1118,73527,1b,31,2026-08-26,Establecimiento 82,Metropolitana,Maipú,Municipal
+1129,61655,2b,19,2026-08-26,Establecimiento 30,Metropolitana,Puente Alto,Municipal
+1131,98298,1b,56,2026-08-26,Establecimiento 87,Biobío,San Pedro De La Paz,Particular Subvencionado
+1132,56136,2b,13,2026-08-26,Establecimiento 113,Metropolitana,Puente Alto,Particular Subvencionado
+1136,75160,2b,47,2026-08-26,Establecimiento 8,Metropolitana,Santiago,Particular Subvencionado
+1139,42952,2b,69,2026-08-26,Establecimiento 88,Biobío,Talcahuano,Particular Subvencionado
+1140,81502,3b,20,2026-08-26,Establecimiento 46,Valparaíso,Villa Alemana,Particular Pagado
+1141,80562,3b,14,2026-08-26,Establecimiento 50,Biobío,Talcahuano,Particular Subvencionado
+1143,74501,Kinder,39,2026-08-26,Establecimiento 45,Metropolitana,Puente Alto,Municipal
+1153,73527,3b,33,2026-08-26,Establecimiento 82,Metropolitana,Maipú,Municipal
+1161,43522,Kinder,76,2026-08-26,Establecimiento 36,Valparaíso,Viña Del Mar,Particular Pagado
+1162,84521,3b,53,2026-08-26,Establecimiento 94,Valparaíso,Quilpué,Particular Pagado
+1169,24535,Kinder,17,2026-08-26,Establecimiento 83,Biobío,Talcahuano,Municipal
+1178,67700,Kinder,65,2026-08-26,Establecimiento 100,Valparaíso,Valparaíso,Particular Subvencionado
+1179,54982,2b,61,2026-08-26,Establecimiento 75,Valparaíso,Valparaíso,Particular Subvencionado
+1183,10412,1b,64,2026-08-26,Establecimiento 89,Biobío,Coronel,Particular Subvencionado
+1184,80562,1b,22,2026-08-26,Establecimiento 50,Biobío,Talcahuano,Particular Subvencionado
+1195,30959,1b,3,2026-08-26,Establecimiento 43,Biobío,Coronel,Particular Subvencionado
+1197,42605,Kinder,25,2026-08-26,Establecimiento 51,Valparaíso,Valparaíso,Particular Pagado
+1202,61662,Kinder,44,2026-08-26,Establecimiento 1,Valparaíso,Viña Del Mar,Municipal
+1205,80562,3b,72,2026-08-26,Establecimiento 50,Biobío,Talcahuano,Particular Subvencionado
+1210,42605,2b,6,2026-08-26,Establecimiento 51,Valparaíso,Valparaíso,Particular Pagado
+1215,35558,Kinder,3,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+1216,95277,Prekinder,11,2026-08-26,Establecimiento 40,Metropolitana,La Florida,Particular Pagado
+1217,82819,Prekinder,63,2026-08-26,Establecimiento 29,Valparaíso,Valparaíso,Municipal
+1218,62352,3b,31,2026-08-26,Establecimiento 103,Metropolitana,Puente Alto,Slep
+1220,43522,3b,69,2026-08-26,Establecimiento 36,Valparaíso,Viña Del Mar,Particular Pagado
+1221,90685,1b,65,2026-08-26,Establecimiento 49,Valparaíso,Villa Alemana,Particular Subvencionado
+1222,57484,2b,6,2026-08-26,Establecimiento 81,Valparaíso,Villa Alemana,Municipal
+1227,36502,1b,40,2026-08-26,Establecimiento 86,Valparaíso,Viña Del Mar,Municipal
+1228,94426,2b,78,2026-08-26,Establecimiento 71,Biobío,San Pedro De La Paz,Particular Subvencionado
+1230,69105,2b,40,2026-08-26,Establecimiento 66,Biobío,Talcahuano,Municipal
+1234,90339,1b,10,2026-08-26,Establecimiento 97,Valparaíso,Viña Del Mar,Particular Subvencionado
+1237,53203,2b,41,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+1240,90339,Prekinder,41,2026-08-26,Establecimiento 97,Valparaíso,Viña Del Mar,Particular Subvencionado
+1241,29391,Prekinder,16,2026-08-26,Establecimiento 112,Metropolitana,La Florida,Particular Subvencionado
+1249,69105,2b,48,2026-08-26,Establecimiento 66,Biobío,Talcahuano,Municipal
+1255,36509,Kinder,6,2026-08-26,Establecimiento 42,Metropolitana,Santiago,Slep
+1257,62352,Prekinder,40,2026-08-26,Establecimiento 103,Metropolitana,Puente Alto,Slep
+1261,16133,Prekinder,59,2026-08-26,Establecimiento 35,Biobío,San Pedro De La Paz,Municipal
+1270,19639,Prekinder,55,2026-08-26,Establecimiento 39,Biobío,San Pedro De La Paz,Particular Subvencionado
+1275,82819,Kinder,4,2026-08-26,Establecimiento 29,Valparaíso,Valparaíso,Municipal
+1277,92948,1b,72,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+1278,77746,2b,69,2026-08-26,Establecimiento 114,Valparaíso,Quilpué,Particular Subvencionado
+1280,24535,1b,64,2026-08-26,Establecimiento 83,Biobío,Talcahuano,Municipal
+1284,23535,Prekinder,66,2026-08-26,Establecimiento 21,Valparaíso,Valparaíso,Particular Subvencionado
+1287,63240,Prekinder,19,2026-08-26,Establecimiento 25,Valparaíso,Valparaíso,Particular Subvencionado
+1302,36502,1b,28,2026-08-26,Establecimiento 86,Valparaíso,Viña Del Mar,Municipal
+1308,35945,3b,19,2026-08-26,Establecimiento 96,Biobío,Coronel,Municipal
+1318,58181,3b,20,2026-08-26,Establecimiento 91,Biobío,Coronel,Particular Pagado
+1320,61464,3b,57,2026-08-26,Establecimiento 85,Metropolitana,La Florida,Slep
+1322,68526,3b,31,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+1327,55403,3b,4,2026-08-26,Establecimiento 7,Metropolitana,La Florida,Particular Pagado
+1332,56136,3b,44,2026-08-26,Establecimiento 113,Metropolitana,Puente Alto,Particular Subvencionado
+1345,23535,Kinder,40,2026-08-26,Establecimiento 21,Valparaíso,Valparaíso,Particular Subvencionado
+1350,77746,Kinder,42,2026-08-26,Establecimiento 114,Valparaíso,Quilpué,Particular Subvencionado
+1355,98298,3b,49,2026-08-26,Establecimiento 87,Biobío,San Pedro De La Paz,Particular Subvencionado
+1357,24182,2b,48,2026-08-26,Establecimiento 13,Valparaíso,Valparaíso,Municipal
+1360,42952,3b,75,2026-08-26,Establecimiento 88,Biobío,Talcahuano,Particular Subvencionado
+1364,44723,Prekinder,70,2026-08-26,Establecimiento 62,Valparaíso,Viña Del Mar,Particular Subvencionado
+1365,82819,3b,48,2026-08-26,Establecimiento 29,Valparaíso,Valparaíso,Municipal
+1366,58181,3b,40,2026-08-26,Establecimiento 91,Biobío,Coronel,Particular Pagado
+1371,17988,Prekinder,37,2026-08-26,Establecimiento 20,Valparaíso,Villa Alemana,Slep
+1373,35558,Prekinder,64,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+1380,55403,1b,71,2026-08-26,Establecimiento 7,Metropolitana,La Florida,Particular Pagado
+1382,66156,1b,76,2026-08-26,Establecimiento 111,Biobío,Talcahuano,Municipal
+1384,67700,2b,76,2026-08-26,Establecimiento 100,Valparaíso,Valparaíso,Particular Subvencionado
+1385,24490,Kinder,39,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+1387,25179,Prekinder,58,2026-08-26,Establecimiento 14,Biobío,San Pedro De La Paz,Particular Subvencionado
+1388,67700,Prekinder,66,2026-08-26,Establecimiento 100,Valparaíso,Valparaíso,Particular Subvencionado
+1389,72554,3b,24,2026-08-26,Establecimiento 6,Valparaíso,Valparaíso,Particular Subvencionado
+1391,53203,Kinder,7,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+1398,53927,1b,79,2026-08-26,Establecimiento 98,Metropolitana,La Florida,Municipal
+1399,61464,3b,40,2026-08-26,Establecimiento 85,Metropolitana,La Florida,Slep
+1401,62352,1b,6,2026-08-26,Establecimiento 103,Metropolitana,Puente Alto,Slep
+1405,96012,1b,31,2026-08-26,Establecimiento 63,Valparaíso,Viña Del Mar,Particular Pagado
+1406,35558,Kinder,60,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+1409,24425,Kinder,62,2026-08-26,Establecimiento 28,Biobío,San Pedro De La Paz,Particular Subvencionado
+1414,54982,2b,29,2026-08-26,Establecimiento 75,Valparaíso,Valparaíso,Particular Subvencionado
+1417,19325,Prekinder,62,2026-08-26,Establecimiento 41,Valparaíso,Viña Del Mar,Municipal
+1426,46716,1b,23,2026-08-26,Establecimiento 76,Biobío,Coronel,Particular Subvencionado
+1430,24535,Kinder,71,2026-08-26,Establecimiento 83,Biobío,Talcahuano,Municipal
+1439,12285,2b,22,2026-08-26,Establecimiento 115,Valparaíso,Viña Del Mar,Particular Subvencionado
+1440,24744,2b,51,2026-08-26,Establecimiento 95,Valparaíso,Valparaíso,Particular Subvencionado
+1442,10412,Kinder,21,2026-08-26,Establecimiento 89,Biobío,Coronel,Particular Subvencionado
+1448,75160,3b,72,2026-08-26,Establecimiento 8,Metropolitana,Santiago,Particular Subvencionado
+1454,51487,Kinder,40,2026-08-26,Establecimiento 80,Biobío,Coronel,Particular Subvencionado
+1458,56136,Prekinder,62,2026-08-26,Establecimiento 113,Metropolitana,Puente Alto,Particular Subvencionado
+1462,72554,1b,6,2026-08-26,Establecimiento 6,Valparaíso,Valparaíso,Particular Subvencionado
+1470,95277,3b,51,2026-08-26,Establecimiento 40,Metropolitana,La Florida,Particular Pagado
+1473,96604,2b,19,2026-08-26,Establecimiento 67,Metropolitana,La Florida,Slep
+1476,82325,3b,61,2026-08-26,Establecimiento 102,Metropolitana,La Florida,Municipal
+1479,68526,Prekinder,20,2026-08-26,Establecimiento 31,Metropolitana,Santiago,Municipal
+1482,73527,Prekinder,4,2026-08-26,Establecimiento 82,Metropolitana,Maipú,Municipal
+1496,49894,Kinder,78,2026-08-26,Establecimiento 38,Biobío,Talcahuano,Particular Subvencionado
+1500,55403,1b,17,2026-08-26,Establecimiento 7,Metropolitana,La Florida,Particular Pagado
+1503,24490,3b,15,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+1510,55220,1b,74,2026-08-26,Establecimiento 47,Biobío,Concepción,Particular Subvencionado
+1513,51487,Kinder,10,2026-08-26,Establecimiento 80,Biobío,Coronel,Particular Subvencionado
+1515,20761,1b,68,2026-08-26,Establecimiento 90,Metropolitana,Santiago,Slep
+1518,10040,Prekinder,70,2026-08-26,Establecimiento 27,Biobío,Coronel,Particular Subvencionado
+1520,74084,3b,25,2026-08-26,Establecimiento 120,Valparaíso,Quilpué,Particular Subvencionado
+1526,12985,2b,5,2026-08-26,Establecimiento 3,Valparaíso,Valparaíso,Municipal
+1529,93068,2b,71,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+1530,29391,Kinder,17,2026-08-26,Establecimiento 112,Metropolitana,La Florida,Particular Subvencionado
+1535,30959,2b,20,2026-08-26,Establecimiento 43,Biobío,Coronel,Particular Subvencionado
+1539,95277,3b,71,2026-08-26,Establecimiento 40,Metropolitana,La Florida,Particular Pagado
+1542,91117,Kinder,7,2026-08-26,Establecimiento 110,Biobío,Coronel,Municipal
+1546,55403,Prekinder,62,2026-08-26,Establecimiento 7,Metropolitana,La Florida,Particular Pagado
+1547,67869,Prekinder,67,2026-08-26,Establecimiento 2,Biobío,Coronel,Particular Subvencionado
+1553,47543,Kinder,13,2026-08-26,Establecimiento 70,Metropolitana,Santiago,Municipal
+1554,58181,2b,41,2026-08-26,Establecimiento 91,Biobío,Coronel,Particular Pagado
+1559,42605,Kinder,11,2026-08-26,Establecimiento 51,Valparaíso,Valparaíso,Particular Pagado
+1562,35558,Prekinder,20,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+1563,96604,Prekinder,79,2026-08-26,Establecimiento 67,Metropolitana,La Florida,Slep
+1569,24490,Prekinder,67,2026-08-26,Establecimiento 58,Valparaíso,Villa Alemana,Particular Subvencionado
+1584,20761,1b,18,2026-08-26,Establecimiento 90,Metropolitana,Santiago,Slep
+1585,92948,1b,61,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+1588,54982,3b,51,2026-08-26,Establecimiento 75,Valparaíso,Valparaíso,Particular Subvencionado
+1593,92114,1b,10,2026-08-26,Establecimiento 73,Biobío,San Pedro De La Paz,Particular Subvencionado
+1594,61655,1b,9,2026-08-26,Establecimiento 30,Metropolitana,Puente Alto,Municipal
+1595,24214,Kinder,8,2026-08-26,Establecimiento 54,Metropolitana,Puente Alto,Slep
+1596,74084,Prekinder,61,2026-08-26,Establecimiento 120,Valparaíso,Quilpué,Particular Subvencionado
+1597,53405,3b,17,2026-08-26,Establecimiento 79,Biobío,Concepción,Municipal
+1598,61662,Prekinder,31,2026-08-26,Establecimiento 1,Valparaíso,Viña Del Mar,Municipal
+1604,12985,1b,29,2026-08-26,Establecimiento 3,Valparaíso,Valparaíso,Municipal
+1614,76153,2b,46,2026-08-26,Establecimiento 104,Biobío,San Pedro De La Paz,Particular Subvencionado
+1620,38077,1b,73,2026-08-26,Establecimiento 77,Metropolitana,Santiago,Particular Pagado
+1621,57484,1b,45,2026-08-26,Establecimiento 81,Valparaíso,Villa Alemana,Municipal
+1623,67869,1b,66,2026-08-26,Establecimiento 2,Biobío,Coronel,Particular Subvencionado
+1627,93068,Prekinder,44,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+1630,87008,1b,5,2026-08-26,Establecimiento 32,Valparaíso,Quilpué,Particular Subvencionado
+1639,90339,2b,32,2026-08-26,Establecimiento 97,Valparaíso,Viña Del Mar,Particular Subvencionado
+1653,78292,2b,22,2026-08-26,Establecimiento 5,Valparaíso,Valparaíso,Municipal
+1655,36509,Kinder,57,2026-08-26,Establecimiento 42,Metropolitana,Santiago,Slep
+1659,39924,Kinder,2,2026-08-26,Establecimiento 4,Biobío,Coronel,Particular Subvencionado
+1663,92948,3b,36,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+1665,90339,Kinder,35,2026-08-26,Establecimiento 97,Valparaíso,Viña Del Mar,Particular Subvencionado
+1669,43522,Kinder,75,2026-08-26,Establecimiento 36,Valparaíso,Viña Del Mar,Particular Pagado
+1673,61662,Prekinder,57,2026-08-26,Establecimiento 1,Valparaíso,Viña Del Mar,Municipal
+1676,54982,2b,9,2026-08-26,Establecimiento 75,Valparaíso,Valparaíso,Particular Subvencionado
+1681,36509,Kinder,25,2026-08-26,Establecimiento 42,Metropolitana,Santiago,Slep
+1683,38077,Prekinder,56,2026-08-26,Establecimiento 77,Metropolitana,Santiago,Particular Pagado
+1685,12285,Prekinder,69,2026-08-26,Establecimiento 115,Valparaíso,Viña Del Mar,Particular Subvencionado
+1689,24402,3b,13,2026-08-26,Establecimiento 44,Biobío,Concepción,Slep
+1690,54195,Kinder,50,2026-08-26,Establecimiento 74,Valparaíso,Valparaíso,Municipal
+1692,41516,3b,2,2026-08-26,Establecimiento 106,Biobío,Coronel,Slep
+1695,61662,1b,38,2026-08-26,Establecimiento 1,Valparaíso,Viña Del Mar,Municipal
+1696,35945,Prekinder,67,2026-08-26,Establecimiento 96,Biobío,Coronel,Municipal
+1702,74084,2b,64,2026-08-26,Establecimiento 120,Valparaíso,Quilpué,Particular Subvencionado
+1704,44723,1b,64,2026-08-26,Establecimiento 62,Valparaíso,Viña Del Mar,Particular Subvencionado
+1705,46716,1b,30,2026-08-26,Establecimiento 76,Biobío,Coronel,Particular Subvencionado
+1709,53927,1b,49,2026-08-26,Establecimiento 98,Metropolitana,La Florida,Municipal
+1710,76074,Kinder,32,2026-08-26,Establecimiento 107,Biobío,Coronel,Slep
+1715,92948,1b,31,2026-08-26,Establecimiento 59,Metropolitana,La Florida,Particular Subvencionado
+1721,76074,1b,78,2026-08-26,Establecimiento 107,Biobío,Coronel,Slep
+1723,12985,3b,76,2026-08-26,Establecimiento 3,Valparaíso,Valparaíso,Municipal
+1726,30959,2b,29,2026-08-26,Establecimiento 43,Biobío,Coronel,Particular Subvencionado
+1727,93068,Prekinder,24,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+1730,69105,1b,10,2026-08-26,Establecimiento 66,Biobío,Talcahuano,Municipal
+1734,47543,3b,75,2026-08-26,Establecimiento 70,Metropolitana,Santiago,Municipal
+1737,86819,2b,73,2026-08-26,Establecimiento 72,Biobío,Concepción,Slep
+1739,38077,1b,78,2026-08-26,Establecimiento 77,Metropolitana,Santiago,Particular Pagado
+1740,93068,Kinder,78,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+1743,53203,2b,4,2026-08-26,Establecimiento 69,Metropolitana,Puente Alto,Particular Subvencionado
+1755,30959,2b,27,2026-08-26,Establecimiento 43,Biobío,Coronel,Particular Subvencionado
+1762,93518,Kinder,45,2026-08-26,Establecimiento 23,Metropolitana,La Florida,Slep
+1765,10040,2b,50,2026-08-26,Establecimiento 27,Biobío,Coronel,Particular Subvencionado
+1768,38824,1b,26,2026-08-26,Establecimiento 26,Valparaíso,Villa Alemana,Slep
+1771,87836,3b,8,2026-08-26,Establecimiento 34,Metropolitana,Puente Alto,Municipal
+1774,56434,Prekinder,23,2026-08-26,Establecimiento 9,Metropolitana,Puente Alto,Particular Subvencionado
+1775,24182,Kinder,47,2026-08-26,Establecimiento 13,Valparaíso,Valparaíso,Municipal
+1780,50631,3b,44,2026-08-26,Establecimiento 68,Metropolitana,Puente Alto,Particular Subvencionado
+1788,69133,Kinder,61,2026-08-26,Establecimiento 11,Metropolitana,Maipú,Particular Subvencionado
+1791,55403,Prekinder,5,2026-08-26,Establecimiento 7,Metropolitana,La Florida,Particular Pagado
+1796,50631,3b,72,2026-08-26,Establecimiento 68,Metropolitana,Puente Alto,Particular Subvencionado
+1798,61662,1b,75,2026-08-26,Establecimiento 1,Valparaíso,Viña Del Mar,Municipal
+1799,42952,1b,9,2026-08-26,Establecimiento 88,Biobío,Talcahuano,Particular Subvencionado
+1801,50631,1b,3,2026-08-26,Establecimiento 68,Metropolitana,Puente Alto,Particular Subvencionado
+1803,46716,2b,43,2026-08-26,Establecimiento 76,Biobío,Coronel,Particular Subvencionado
+1809,33193,2b,13,2026-08-26,Establecimiento 56,Metropolitana,Maipú,Particular Subvencionado
+1811,86819,Prekinder,70,2026-08-26,Establecimiento 72,Biobío,Concepción,Slep
+1814,10040,3b,50,2026-08-26,Establecimiento 27,Biobío,Coronel,Particular Subvencionado
+1818,19639,3b,4,2026-08-26,Establecimiento 39,Biobío,San Pedro De La Paz,Particular Subvencionado
+1819,42280,Prekinder,24,2026-08-26,Establecimiento 119,Valparaíso,Valparaíso,Particular Subvencionado
+1820,76153,3b,10,2026-08-26,Establecimiento 104,Biobío,San Pedro De La Paz,Particular Subvencionado
+1821,26151,Prekinder,56,2026-08-26,Establecimiento 52,Metropolitana,Santiago,Particular Subvencionado
+1826,69133,Prekinder,58,2026-08-26,Establecimiento 11,Metropolitana,Maipú,Particular Subvencionado
+1828,75160,Kinder,23,2026-08-26,Establecimiento 8,Metropolitana,Santiago,Particular Subvencionado
+1836,69105,3b,3,2026-08-26,Establecimiento 66,Biobío,Talcahuano,Municipal
+1837,30959,Kinder,11,2026-08-26,Establecimiento 43,Biobío,Coronel,Particular Subvencionado
+1838,17988,Kinder,48,2026-08-26,Establecimiento 20,Valparaíso,Villa Alemana,Slep
+1841,99708,1b,20,2026-08-26,Establecimiento 16,Metropolitana,La Florida,Particular Pagado
+1842,80562,1b,57,2026-08-26,Establecimiento 50,Biobío,Talcahuano,Particular Subvencionado
+1843,63517,3b,72,2026-08-26,Establecimiento 101,Valparaíso,Valparaíso,Particular Subvencionado
+1847,73527,Kinder,69,2026-08-26,Establecimiento 82,Metropolitana,Maipú,Municipal
+1852,37167,Kinder,9,2026-08-26,Establecimiento 15,Biobío,San Pedro De La Paz,Municipal
+1861,46716,Prekinder,72,2026-08-26,Establecimiento 76,Biobío,Coronel,Particular Subvencionado
+1872,36509,2b,68,2026-08-26,Establecimiento 42,Metropolitana,Santiago,Slep
+1874,40570,1b,41,2026-08-26,Establecimiento 92,Valparaíso,Quilpué,Municipal
+1876,61464,2b,72,2026-08-26,Establecimiento 85,Metropolitana,La Florida,Slep
+1881,24744,2b,45,2026-08-26,Establecimiento 95,Valparaíso,Valparaíso,Particular Subvencionado
+1885,35558,1b,12,2026-08-26,Establecimiento 53,Metropolitana,La Florida,Slep
+1889,93068,3b,33,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+1890,33193,Prekinder,66,2026-08-26,Establecimiento 56,Metropolitana,Maipú,Particular Subvencionado
+1891,24402,3b,43,2026-08-26,Establecimiento 44,Biobío,Concepción,Slep
+1892,25179,2b,41,2026-08-26,Establecimiento 14,Biobío,San Pedro De La Paz,Particular Subvencionado
+1897,93068,1b,57,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+1900,24286,Prekinder,32,2026-08-26,Establecimiento 55,Biobío,Concepción,Particular Subvencionado
+1908,44975,1b,25,2026-08-26,Establecimiento 57,Metropolitana,Santiago,Particular Subvencionado
+1911,24425,Prekinder,13,2026-08-26,Establecimiento 28,Biobío,San Pedro De La Paz,Particular Subvencionado
+1913,29391,2b,11,2026-08-26,Establecimiento 112,Metropolitana,La Florida,Particular Subvencionado
+1916,79368,2b,45,2026-08-26,Establecimiento 78,Biobío,Concepción,Particular Subvencionado
+1923,62352,3b,7,2026-08-26,Establecimiento 103,Metropolitana,Puente Alto,Slep
+1928,82819,2b,19,2026-08-26,Establecimiento 29,Valparaíso,Valparaíso,Municipal
+1937,17988,Kinder,71,2026-08-26,Establecimiento 20,Valparaíso,Villa Alemana,Slep
+1938,98298,2b,6,2026-08-26,Establecimiento 87,Biobío,San Pedro De La Paz,Particular Subvencionado
+1939,36502,Kinder,45,2026-08-26,Establecimiento 86,Valparaíso,Viña Del Mar,Municipal
+1941,77746,Kinder,63,2026-08-26,Establecimiento 114,Valparaíso,Quilpué,Particular Subvencionado
+1949,53927,Prekinder,9,2026-08-26,Establecimiento 98,Metropolitana,La Florida,Municipal
+1955,19096,3b,42,2026-08-26,Establecimiento 17,Valparaíso,Villa Alemana,Municipal
+1960,61464,Kinder,61,2026-08-26,Establecimiento 85,Metropolitana,La Florida,Slep
+1961,86819,Kinder,9,2026-08-26,Establecimiento 72,Biobío,Concepción,Slep
+1964,96012,Kinder,71,2026-08-26,Establecimiento 63,Valparaíso,Viña Del Mar,Particular Pagado
+1972,31811,2b,38,2026-08-26,Establecimiento 37,Metropolitana,Puente Alto,Slep
+1975,42605,1b,56,2026-08-26,Establecimiento 51,Valparaíso,Valparaíso,Particular Pagado
+1976,999999,1b,7,2026-08-26,NA,NA,NA,NA
+1981,55403,Kinder,12,2026-08-26,Establecimiento 7,Metropolitana,La Florida,Particular Pagado
+1982,40570,Prekinder,41,2026-08-26,Establecimiento 92,Valparaíso,Quilpué,Municipal
+1989,91117,1b,54,2026-08-26,Establecimiento 110,Biobío,Coronel,Municipal
+2000,82819,2b,75,2026-08-26,Establecimiento 29,Valparaíso,Valparaíso,Municipal
+186,10040,2b,14,2026-08-26,Establecimiento 27,Biobío,Coronel,Particular Subvencionado
+422,93068,1b,20,2026-08-26,Establecimiento 84,Metropolitana,Maipú,Particular Subvencionado
+539,19641,Kinder,2,2026-08-26,Establecimiento 10,Biobío,Coronel,Municipal
+1671,38824,2b,2,2026-08-26,Establecimiento 26,Valparaíso,Villa Alemana,Slep
+1934,24182,1b,10,2026-08-26,Establecimiento 13,Valparaíso,Valparaíso,Municipal

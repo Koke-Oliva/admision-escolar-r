@@ -1,0 +1,671 @@
+---
+title: "Validación, monitoreo e indicadores del proceso de admisión escolar en R"
+author: "Jorge Auad Oliva"
+date: "`r format(Sys.Date(), '%d-%m-%Y')`"
+output:
+  html_document:
+    toc: true
+    toc_float: true
+    number_sections: false
+    theme: flatly
+    df_print: paged
+header-includes:
+  - |
+    <style>
+      body {
+        text-align: justify;
+      }
+
+      .toc-content {
+        max-width: 1100px;
+      }
+
+      h1, h2, h3 {
+        color: #2C3E50;
+      }
+
+      .table caption {
+        caption-side: top;
+        text-align: left;
+        font-weight: 600;
+        color: #2C3E50;
+        margin-bottom: 8px;
+      }
+
+      table {
+        font-size: 0.95em;
+      }
+    </style>
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(
+  echo = FALSE,
+  message = FALSE,
+  warning = FALSE,
+  fig.width = 9,
+  fig.height = 5,
+  fig.align = "center",
+  dpi = 96
+)
+
+library(tidyverse)
+library(readr)
+library(here)
+library(scales)
+library(knitr)
+library(glue)
+
+formato_n <- scales::label_number(big.mark = ".", decimal.mark = ",")
+formato_pct <- scales::label_percent(accuracy = 0.1, decimal.mark = ",")
+formato_dec <- scales::label_number(accuracy = 0.01, big.mark = ".", decimal.mark = ",")
+
+niveles_orden <- c("Prekínder", "Kínder", "1° básico", "2° básico", "3° básico")
+
+safe_read_csv <- function(path) {
+  if (file.exists(path)) {
+    readr::read_csv(path, show_col_types = FALSE)
+  } else {
+    NULL
+  }
+}
+
+formatear_nivel <- function(x) {
+  x_limpio <- stringr::str_to_lower(stringr::str_trim(x))
+  dplyr::case_when(
+    x_limpio == "prekinder" ~ "Prekínder",
+    x_limpio == "kinder" ~ "Kínder",
+    x_limpio == "1b" ~ "1° básico",
+    x_limpio == "2b" ~ "2° básico",
+    x_limpio == "3b" ~ "3° básico",
+    TRUE ~ x
+  )
+}
+
+# -----------------------------
+# Lectura de archivos procesados
+# -----------------------------
+estudiantes <- safe_read_csv(here("data", "processed", "estudiantes_limpios.csv"))
+establecimientos <- safe_read_csv(here("data", "processed", "establecimientos_limpios.csv"))
+vacantes <- safe_read_csv(here("data", "processed", "vacantes_limpias.csv"))
+postulaciones <- safe_read_csv(here("data", "processed", "postulaciones_limpias.csv"))
+asignaciones <- safe_read_csv(here("data", "processed", "asignaciones_limpias.csv"))
+lista_espera <- safe_read_csv(here("data", "processed", "lista_espera_limpia.csv"))
+
+resumen_validaciones <- safe_read_csv(here("data", "processed", "resumen_validaciones.csv"))
+inconsistencias <- safe_read_csv(here("data", "processed", "inconsistencias.csv"))
+
+base_consolidada <- safe_read_csv(here("data", "processed", "base_consolidada.csv"))
+base_lista_espera <- safe_read_csv(here("data", "processed", "base_lista_espera_consolidada.csv"))
+
+if (is.null(base_consolidada)) {
+  stop("No se encontró 'data/processed/base_consolidada.csv'. Ejecuta antes 04_consolidacion.R")
+}
+
+if (is.null(resumen_validaciones)) {
+  resumen_validaciones <- tibble(
+    severidad = character(),
+    tipo_error = character(),
+    tabla_origen = character(),
+    cantidad = numeric()
+  )
+}
+
+if (is.null(base_lista_espera) && !is.null(lista_espera)) {
+  base_lista_espera <- lista_espera
+}
+
+# -----------------------------
+# Tamaño de tablas
+# -----------------------------
+tamano_tablas <- tibble(
+  tabla = c(
+    "Estudiantes",
+    "Establecimientos",
+    "Vacantes",
+    "Postulaciones",
+    "Asignaciones",
+    "Lista de espera"
+  ),
+  filas = c(
+    ifelse(is.null(estudiantes), NA, nrow(estudiantes)),
+    ifelse(is.null(establecimientos), NA, nrow(establecimientos)),
+    ifelse(is.null(vacantes), NA, nrow(vacantes)),
+    ifelse(is.null(postulaciones), NA, nrow(postulaciones)),
+    ifelse(is.null(asignaciones), NA, nrow(asignaciones)),
+    ifelse(is.null(lista_espera), NA, nrow(lista_espera))
+  ),
+  columnas = c(
+    ifelse(is.null(estudiantes), NA, ncol(estudiantes)),
+    ifelse(is.null(establecimientos), NA, ncol(establecimientos)),
+    ifelse(is.null(vacantes), NA, ncol(vacantes)),
+    ifelse(is.null(postulaciones), NA, ncol(postulaciones)),
+    ifelse(is.null(asignaciones), NA, ncol(asignaciones)),
+    ifelse(is.null(lista_espera), NA, ncol(lista_espera))
+  )
+)
+
+# -----------------------------
+# Indicadores generales
+# -----------------------------
+total_estudiantes <- ifelse(is.null(estudiantes), NA, dplyr::n_distinct(estudiantes$id_estudiante))
+total_postulaciones <- nrow(base_consolidada)
+total_establecimientos <- ifelse(is.null(establecimientos), NA, dplyr::n_distinct(establecimientos$rbd))
+total_vacantes <- ifelse(is.null(vacantes), NA, sum(vacantes$vacantes_disponibles, na.rm = TRUE))
+total_asignaciones_postulacion <- sum(base_consolidada$fue_asignado_a_esta_postulacion, na.rm = TRUE)
+
+total_estudiantes_asignados <- base_consolidada %>%
+  filter(fue_asignado_a_esta_postulacion == 1) %>%
+  summarise(n = n_distinct(id_estudiante)) %>%
+  pull(n)
+
+total_lista_espera <- if (!is.null(base_lista_espera)) {
+  dplyr::n_distinct(base_lista_espera$id_estudiante)
+} else {
+  NA
+}
+
+postulaciones_validas <- base_consolidada %>%
+  filter(stringr::str_detect(stringr::str_to_lower(estado_postulacion), "válida|valida")) %>%
+  nrow()
+
+tasa_asignacion_postulaciones <- ifelse(
+  postulaciones_validas > 0,
+  total_asignaciones_postulacion / postulaciones_validas,
+  NA
+)
+
+ratio_demanda_vacante <- ifelse(
+  total_vacantes > 0,
+  total_postulaciones / total_vacantes,
+  NA
+)
+
+total_inconsistencias <- ifelse(
+  nrow(resumen_validaciones) > 0,
+  sum(resumen_validaciones$cantidad, na.rm = TRUE),
+  0
+)
+
+tipos_inconsistencia <- ifelse(
+  nrow(resumen_validaciones) > 0,
+  n_distinct(resumen_validaciones$tipo_error),
+  0
+)
+
+indicadores_generales <- tibble(
+  indicador = c(
+    "Estudiantes únicos",
+    "Postulaciones consolidadas",
+    "Establecimientos",
+    "Vacantes disponibles",
+    "Postulaciones válidas",
+    "Asignaciones efectivas",
+    "Estudiantes asignados",
+    "Estudiantes en lista de espera",
+    "Eventos de inconsistencia detectados",
+    "Tipos de inconsistencia detectados",
+    "Tasa de asignación sobre postulaciones válidas",
+    "Ratio demanda/vacante"
+  ),
+  valor = c(
+    formato_n(total_estudiantes),
+    formato_n(total_postulaciones),
+    formato_n(total_establecimientos),
+    formato_n(total_vacantes),
+    formato_n(postulaciones_validas),
+    formato_n(total_asignaciones_postulacion),
+    formato_n(total_estudiantes_asignados),
+    formato_n(total_lista_espera),
+    formato_n(total_inconsistencias),
+    formato_n(tipos_inconsistencia),
+    formato_pct(tasa_asignacion_postulaciones),
+    formato_dec(ratio_demanda_vacante)
+  )
+)
+
+# -----------------------------
+# Indicadores por región
+# -----------------------------
+establecimientos_region <- establecimientos %>%
+  distinct(rbd, region)
+
+postulaciones_region <- base_consolidada %>%
+  count(region_establecimiento, name = "postulaciones") %>%
+  rename(region = region_establecimiento) %>%
+  filter(!is.na(region))
+
+vacantes_region <- vacantes %>%
+  left_join(establecimientos_region, by = "rbd") %>%
+  group_by(region) %>%
+  summarise(vacantes_disponibles = sum(vacantes_disponibles, na.rm = TRUE), .groups = "drop") %>%
+  filter(!is.na(region))
+
+asignaciones_region <- base_consolidada %>%
+  filter(fue_asignado_a_esta_postulacion == 1) %>%
+  count(region_establecimiento, name = "asignaciones") %>%
+  rename(region = region_establecimiento) %>%
+  filter(!is.na(region))
+
+indicadores_region <- postulaciones_region %>%
+  left_join(vacantes_region, by = "region") %>%
+  left_join(asignaciones_region, by = "region") %>%
+  mutate(
+    vacantes_disponibles = replace_na(vacantes_disponibles, 0),
+    asignaciones = replace_na(asignaciones, 0),
+    demanda_por_vacante = postulaciones / pmax(vacantes_disponibles, 1),
+    tasa_asignacion_region = asignaciones / pmax(postulaciones, 1)
+  ) %>%
+  arrange(desc(postulaciones))
+
+# -----------------------------
+# Indicadores por nivel
+# -----------------------------
+postulaciones_nivel <- base_consolidada %>%
+  count(nivel_postula, name = "postulaciones") %>%
+  rename(nivel = nivel_postula)
+
+vacantes_nivel <- vacantes %>%
+  count(nivel, wt = vacantes_disponibles, name = "vacantes_disponibles")
+
+asignaciones_nivel <- base_consolidada %>%
+  filter(fue_asignado_a_esta_postulacion == 1) %>%
+  count(nivel_postula, name = "asignaciones") %>%
+  rename(nivel = nivel_postula)
+
+lista_espera_nivel <- if (!is.null(base_lista_espera) && "nivel" %in% names(base_lista_espera)) {
+  base_lista_espera %>%
+    count(nivel, name = "lista_espera")
+} else {
+  tibble(nivel = character(), lista_espera = numeric())
+}
+
+indicadores_nivel <- postulaciones_nivel %>%
+  full_join(vacantes_nivel, by = "nivel") %>%
+  full_join(asignaciones_nivel, by = "nivel") %>%
+  full_join(lista_espera_nivel, by = "nivel") %>%
+  mutate(
+    postulaciones = replace_na(postulaciones, 0),
+    vacantes_disponibles = replace_na(vacantes_disponibles, 0),
+    asignaciones = replace_na(asignaciones, 0),
+    lista_espera = replace_na(lista_espera, 0),
+    demanda_por_vacante = postulaciones / pmax(vacantes_disponibles, 1),
+    tasa_asignacion = asignaciones / pmax(postulaciones, 1),
+    nivel_mostrar = factor(formatear_nivel(nivel), levels = niveles_orden)
+  ) %>%
+  arrange(nivel_mostrar)
+
+# -----------------------------
+# Top inconsistencias
+# -----------------------------
+top_inconsistencias <- resumen_validaciones %>%
+  arrange(desc(cantidad)) %>%
+  slice_head(n = 10)
+
+# -----------------------------
+# Alertas operativas
+# -----------------------------
+alertas_operativas <- resumen_validaciones %>%
+  filter(cantidad > 0) %>%
+  mutate(
+    prioridad = case_when(
+      severidad == "Crítica" & cantidad >= 10 ~ "Alta",
+      severidad == "Crítica" ~ "Media-Alta",
+      severidad == "Moderada" ~ "Media",
+      TRUE ~ "Baja"
+    ),
+    recomendacion = case_when(
+      stringr::str_detect(stringr::str_to_lower(tipo_error), "rbd") ~
+        "Revisar catálogos de establecimientos y llaves de cruce antes de consolidar la información.",
+      stringr::str_detect(stringr::str_to_lower(tipo_error), "vacantes negativas") ~
+        "Incorporar validaciones de dominio para impedir cupos negativos en origen.",
+      stringr::str_detect(stringr::str_to_lower(tipo_error), "múltiples asignaciones|multiples asignaciones") ~
+        "Bloquear más de una asignación por estudiante en la etapa de cierre del proceso.",
+      stringr::str_detect(stringr::str_to_lower(tipo_error), "lista de espera") ~
+        "Conciliar resultados finales y lista de espera antes de publicar estados definitivos.",
+      stringr::str_detect(stringr::str_to_lower(tipo_error), "edad incompatible") ~
+        "Revisar reglas de negocio entre edad y nivel postulado antes de validar registros.",
+      TRUE ~
+        "Agregar un control automático previo a la carga final y al reporte de resultados."
+    )
+  ) %>%
+  arrange(desc(cantidad))
+
+region_mayor_presion <- indicadores_region %>%
+  slice_max(demanda_por_vacante, n = 1, with_ties = FALSE) %>%
+  pull(region)
+
+if (length(region_mayor_presion) == 0) {
+  region_mayor_presion <- "No determinada"
+}
+
+error_principal <- if (nrow(top_inconsistencias) > 0) top_inconsistencias$tipo_error[1] else "No disponible"
+cantidad_error_principal <- if (nrow(top_inconsistencias) > 0) top_inconsistencias$cantidad[1] else 0
+```
+
+# 1. Introducción
+
+Este informe presenta un pipeline reproducible en **R/RStudio** orientado a la consolidación, validación y monitoreo de datos simulados de un proceso de admisión escolar. El propósito principal consiste en demostrar una solución analítica capaz de detectar inconsistencias, construir indicadores operativos y producir un reporte automatizado útil para la gestión y la toma de decisiones.
+
+El ejercicio se desarrolló sobre **datos simulados**, pero fue diseñado para reproducir situaciones plausibles en un entorno institucional: errores de llaves, duplicados, inconsistencias de negocio, presión entre demanda y vacantes, y requerimientos de seguimiento territorial. En consecuencia, el valor del proyecto no reside únicamente en la descripción de datos, sino en la capacidad de estructurar un flujo de trabajo trazable, ordenado y reutilizable.
+
+# 2. Objetivos
+
+## 2.1 Objetivo general
+
+Diseñar un flujo reproducible en R para integrar, validar y analizar datos simulados de admisión escolar, con foco en control de calidad, monitoreo operativo y apoyo a la gestión.
+
+## 2.2 Objetivos específicos
+
+- Consolidar múltiples tablas asociadas al proceso de admisión escolar.
+- Implementar reglas de validación de datos y reglas de negocio.
+- Detectar inconsistencias críticas para la operación.
+- Construir indicadores de demanda, oferta, asignación y lista de espera.
+- Generar visualizaciones y un informe automatizado de apoyo analítico.
+
+# 3. Fuentes de datos
+
+Las bases utilizadas corresponden a archivos procesados del proyecto y representan seis componentes principales del proceso analizado:
+
+- estudiantes,
+- establecimientos,
+- vacantes,
+- postulaciones,
+- asignaciones,
+- lista de espera.
+
+## 3.1 Tamaño de las tablas
+
+```{r tabla-tamano}
+tamano_tablas %>%
+  mutate(
+    filas = formato_n(filas),
+    columnas = formato_n(columnas)
+  ) %>%
+  kable(
+    caption = "Tabla 1. Estructura general de las bases procesadas",
+    col.names = c("Tabla", "Filas", "Columnas"),
+    align = c("l", "r", "r")
+  )
+```
+
+# 4. Metodología
+
+La metodología del proyecto se organizó en cuatro etapas complementarias:
+
+1. **Carga y limpieza de datos:** lectura de archivos, homologación de variables y revisión básica de estructura.
+2. **Validación y consistencia:** aplicación de reglas para detectar duplicados, errores de llaves, sobreasignación e inconsistencias operativas.
+3. **Consolidación e indicadores:** integración de tablas para construir una base analítica y métricas de seguimiento.
+4. **Visualización y reporte:** generación de salidas gráficas y síntesis ejecutiva orientada a apoyo a la gestión.
+
+# 5. Resultados de validación
+
+En la corrida actual se detectaron **`r formato_n(total_inconsistencias)` eventos de inconsistencia**, distribuidos en **`r formato_n(tipos_inconsistencia)` tipos de error**. La inconsistencia de mayor frecuencia fue **`r error_principal`**, con **`r formato_n(cantidad_error_principal)` casos**.
+
+Dado que el proyecto utiliza datos simulados con errores intencionalmente incorporados, estos resultados deben interpretarse como una demostración de la capacidad del pipeline para identificar, clasificar y priorizar problemas de calidad de datos antes de su uso operativo.
+
+## 5.1 Resumen de validaciones
+
+```{r tabla-validaciones}
+if (nrow(resumen_validaciones) > 0) {
+  resumen_validaciones %>%
+    arrange(desc(cantidad)) %>%
+    mutate(cantidad = formato_n(cantidad)) %>%
+    kable(
+      caption = "Tabla 2. Resumen de inconsistencias detectadas por severidad y origen",
+      col.names = c("Severidad", "Tipo de error", "Tabla de origen", "Cantidad"),
+      align = c("l", "l", "l", "r")
+    )
+}
+```
+
+## 5.2 Principales inconsistencias detectadas
+
+```{r grafico-inconsistencias}
+if (nrow(top_inconsistencias) > 0) {
+  
+  top_inconsistencias %>%
+    mutate(
+      tipo_error = reorder(tipo_error, cantidad),
+      severidad = factor(severidad, levels = c("Crítica", "Moderada"))
+    ) %>%
+    ggplot(aes(x = tipo_error, y = cantidad, fill = severidad)) +
+    geom_col(width = 0.72) +
+    geom_text(
+      aes(label = formato_n(cantidad)),
+      hjust = -0.12,
+      size = 3.8
+    ) +
+    coord_flip() +
+    scale_fill_manual(
+      values = c(
+        "Crítica" = "#D55E00",
+        "Moderada" = "#009E73"
+      )
+    ) +
+    scale_y_continuous(
+      labels = formato_n,
+      expand = expansion(mult = c(0, 0.08))
+    ) +
+    labs(
+      title = "Inconsistencias críticas detectadas en el proceso",
+      subtitle = "Errores priorizados según frecuencia y nivel de severidad",
+      x = NULL,
+      y = "Cantidad de eventos detectados",
+      fill = "Severidad",
+      caption = "Fuente: elaboración propia a partir de reglas de validación aplicadas sobre datos simulados"
+    ) +
+    theme_minimal(base_size = 12) +
+    theme(
+      plot.title = element_text(face = "bold", size = 15),
+      plot.subtitle = element_text(size = 11),
+      axis.text.y = element_text(size = 10),
+      panel.grid.major.y = element_blank(),
+      panel.grid.minor = element_blank(),
+      legend.position = "right"
+    )
+}
+```
+
+# 6. Indicadores operativos
+
+La consolidación final integró **`r formato_n(total_postulaciones)` postulaciones** sin inflar registros por relaciones many-to-many. Esto permite construir indicadores consistentes para seguimiento operacional y comparación entre unidades de análisis.
+
+## 6.1 Resumen general
+
+```{r tabla-indicadores-generales}
+indicadores_generales %>%
+  kable(
+    caption = "Tabla 3. Indicadores generales del proceso de admisión escolar simulado",
+    col.names = c("Indicador", "Valor"),
+    align = c("l", "r")
+  )
+```
+
+# 7. Análisis territorial
+
+Desde una perspectiva territorial, el volumen de postulaciones se distribuye entre las regiones consideradas en la simulación. Sin embargo, para fines de gestión, la lectura más útil no depende solo del total de postulaciones, sino también de la relación entre demanda y capacidad disponible.
+
+## 7.1 Distribución territorial de postulaciones
+
+```{r grafico-postulaciones-region}
+indicadores_region %>%
+  mutate(region = reorder(region, postulaciones)) %>%
+  ggplot(aes(x = region, y = postulaciones, fill = region)) +
+  geom_col(width = 0.72, show.legend = FALSE) +
+  geom_text(
+    aes(label = formato_n(postulaciones)),
+    hjust = -0.15,
+    size = 4
+  ) +
+  coord_flip() +
+  scale_fill_manual(
+    values = c(
+      "Metropolitana" = "#E69F00",
+      "Valparaíso" = "#009E73",
+      "Biobío" = "#0072B2"
+    )
+  ) +
+  scale_y_continuous(
+    labels = formato_n,
+    expand = expansion(mult = c(0, 0.08))
+  ) +
+  labs(
+    title = "Distribución territorial de postulaciones",
+    subtitle = "Postulaciones consolidadas por región del establecimiento",
+    x = NULL,
+    y = "Número de postulaciones",
+    caption = "Fuente: elaboración propia sobre base consolidada simulada"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    plot.title = element_text(face = "bold", size = 15),
+    plot.subtitle = element_text(size = 11),
+    axis.text.y = element_text(face = "bold"),
+    panel.grid.major.y = element_blank(),
+    panel.grid.minor = element_blank()
+  )
+```
+
+## 7.2 Indicadores por región
+
+```{r tabla-region}
+indicadores_region %>%
+  mutate(
+    postulaciones = formato_n(postulaciones),
+    vacantes_disponibles = formato_n(vacantes_disponibles),
+    asignaciones = formato_n(asignaciones),
+    demanda_por_vacante = formato_dec(demanda_por_vacante),
+    tasa_asignacion_region = formato_pct(tasa_asignacion_region)
+  ) %>%
+  kable(
+    caption = "Tabla 4. Indicadores operativos por región",
+    col.names = c(
+      "Región",
+      "Postulaciones",
+      "Vacantes disponibles",
+      "Asignaciones",
+      "Demanda por vacante",
+      "Tasa de asignación"
+    ),
+    align = c("l", "r", "r", "r", "r", "r")
+  )
+```
+
+La región con mayor presión demanda/vacante en esta simulación es **`r region_mayor_presion`**.
+
+# 8. Análisis por nivel educativo
+
+El análisis por nivel permite distinguir diferencias entre demanda, capacidad disponible, asignación efectiva y magnitud de la lista de espera según tramo educativo.
+
+## 8.1 Comparación entre postulaciones y asignaciones
+
+```{r grafico-nivel}
+indicadores_nivel %>%
+  select(nivel_mostrar, postulaciones, asignaciones) %>%
+  pivot_longer(
+    cols = c(postulaciones, asignaciones),
+    names_to = "serie",
+    values_to = "cantidad"
+  ) %>%
+  mutate(
+    serie = recode(
+      serie,
+      "postulaciones" = "Postulaciones",
+      "asignaciones" = "Asignaciones"
+    )
+  ) %>%
+  ggplot(aes(x = nivel_mostrar, y = cantidad, fill = serie)) +
+  geom_col(position = position_dodge(width = 0.75), width = 0.65) +
+  geom_text(
+    aes(label = formato_n(cantidad)),
+    position = position_dodge(width = 0.75),
+    vjust = -0.35,
+    size = 3.5
+  ) +
+  scale_fill_manual(
+    values = c(
+      "Postulaciones" = "#56B4E9",
+      "Asignaciones" = "#D55E00"
+    )
+  ) +
+  scale_y_continuous(
+    labels = formato_n,
+    expand = expansion(mult = c(0, 0.08))
+  ) +
+  labs(
+    title = "Demanda y asignación efectiva por nivel educativo",
+    subtitle = "Comparación entre volumen de postulaciones y asignaciones registradas",
+    x = NULL,
+    y = "Cantidad de casos",
+    fill = NULL,
+    caption = "Fuente: elaboración propia sobre base consolidada simulada"
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    plot.title = element_text(face = "bold", size = 15),
+    plot.subtitle = element_text(size = 11),
+    axis.text.x = element_text(face = "bold"),
+    panel.grid.minor = element_blank(),
+    panel.grid.major.x = element_blank(),
+    legend.position = "top"
+  )
+```
+
+## 8.2 Indicadores por nivel educativo
+
+```{r tabla-nivel}
+indicadores_nivel %>%
+  transmute(
+    Nivel = nivel_mostrar,
+    Postulaciones = formato_n(postulaciones),
+    `Vacantes disponibles` = formato_n(vacantes_disponibles),
+    Asignaciones = formato_n(asignaciones),
+    `Lista de espera` = formato_n(lista_espera),
+    `Demanda por vacante` = formato_dec(demanda_por_vacante),
+    `Tasa de asignación` = formato_pct(tasa_asignacion)
+  ) %>%
+  kable(
+    caption = "Tabla 5. Indicadores operativos por nivel educativo",
+    align = c("l", "r", "r", "r", "r", "r", "r")
+  )
+```
+
+# 9. Alertas operativas
+
+Las alertas siguientes representan hallazgos que deberían priorizarse en un flujo real de monitoreo, validación y cierre del proceso.
+
+## 9.1 Alertas priorizadas y recomendaciones de control
+
+```{r tabla-alertas}
+if (nrow(alertas_operativas) > 0) {
+  alertas_operativas %>%
+    transmute(
+      Prioridad = prioridad,
+      Severidad = severidad,
+      `Tipo de alerta` = tipo_error,
+      Cantidad = formato_n(cantidad),
+      `Recomendación operativa` = recomendacion
+    ) %>%
+    kable(
+      caption = "Tabla 6. Alertas operativas y recomendaciones de control",
+      align = c("l", "l", "l", "r", "l")
+    )
+}
+```
+
+# 10. Conclusiones
+
+El proyecto permitió construir un flujo reproducible de análisis orientado a procesos complejos de gestión pública, integrando consolidación de información desde múltiples tablas, validación de calidad y reglas de negocio, detección de inconsistencias críticas, construcción de indicadores operativos y territoriales, y generación de un reporte automatizado de apoyo analítico.
+
+Desde una perspectiva técnica, el mayor valor del ejercicio no consiste únicamente en describir datos, sino en demostrar cómo un pipeline bien estructurado puede transformarse en una herramienta de **control, monitoreo y trazabilidad** para procesos con alta carga operativa y múltiples puntos potenciales de falla.
+
+# 11. Recomendaciones
+
+A partir de los hallazgos obtenidos, se recomienda:
+
+1. **Fortalecer validaciones previas a la consolidación**, especialmente sobre llaves de establecimientos, duplicados de estudiantes y rangos válidos de variables críticas.
+2. **Separar controles de calidad por severidad**, priorizando errores críticos que puedan impactar asignaciones o la publicación de resultados.
+3. **Monitorear periódicamente la presión demanda/vacante**, especialmente en territorios o niveles con mayor concentración de postulaciones.
+4. **Automatizar alertas operativas**, de modo que errores recurrentes sean detectados antes del cierre del proceso.
+5. **Usar reportes estandarizados y reproducibles**, de manera que los equipos de gestión cuenten con información homogénea para seguimiento territorial y coordinación con actores relevantes.
