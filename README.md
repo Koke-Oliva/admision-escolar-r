@@ -1,45 +1,58 @@
 # Validación, monitoreo e indicadores del proceso de admisión escolar en R
 
-## Descripción
-Este proyecto desarrolla un pipeline reproducible en **R/RStudio** para consolidar, validar y analizar datos simulados de un proceso de admisión escolar. El flujo incluye control de calidad, detección de inconsistencias, construcción de indicadores operativos y generación automatizada de reportes para apoyo a la gestión y toma de decisiones.
+## Descripción general
 
-## Objetivos
-- Consolidar múltiples tablas asociadas al proceso de admisión.
-- Implementar validaciones de calidad de datos y reglas de negocio.
-- Detectar inconsistencias críticas para la operación.
-- Construir indicadores operativos y territoriales.
-- Generar visualizaciones e informe automatizado en R Markdown.
+Este repositorio presenta un pipeline reproducible en **R/RStudio** orientado a la consolidación, validación y análisis de datos simulados de un proceso de admisión escolar.
 
-## Estructura del proyecto
-- `R/`: scripts del flujo analítico.
-- `data/raw/`: datos simulados de entrada.
-- `data/processed/`: bases procesadas y resultados.
-- `report/`: informe en R Markdown.
-- `output/`: tablas y gráficos exportados.
+El proyecto fue diseñado para representar un escenario de trabajo analítico con foco en:
 
-## Herramientas
-- R
-- RStudio
-- tidyverse
-- janitor
-- lubridate
-- R Markdown
+- integración de múltiples tablas,
+- control de calidad de datos,
+- detección de inconsistencias,
+- construcción de indicadores operativos,
+- generación automatizada de reportes para apoyo a la gestión.
 
-## Estado actual
-- [x] Estructura inicial del proyecto
-- [x] Script de paquetes
-- [x] Simulación de datos
-- [x] Esqueleto inicial del informe
-- [ ] Validaciones
-- [ ] Indicadores
-- [ ] Visualizaciones finales
-- [ ] Exportación automatizada
+Más que un ejercicio de modelamiento predictivo, este trabajo busca demostrar capacidades aplicadas en **análisis de datos, validación, trazabilidad y monitoreo de procesos**.
 
-## Cómo ejecutar
-1. Abrir el proyecto en RStudio.
-2. Ejecutar `R/00_paquetes.R`.
-3. Ejecutar `R/01_simular_datos.R`.
-4. Renderizar `report/informe_admision.Rmd`.
+---
 
-## Autor
-Jorge Auad Oliva
+## Objetivo del proyecto
+
+Desarrollar un flujo analítico reproducible que permita:
+
+1. consolidar información proveniente de distintas fuentes,
+2. validar reglas de consistencia y negocio,
+3. identificar errores críticos en los datos,
+4. construir indicadores de demanda, vacantes, asignación y lista de espera,
+5. generar un informe automatizado en R Markdown.
+
+---
+
+## Componentes del proyecto
+
+El repositorio incluye las siguientes etapas:
+
+- **Simulación de datos** para representar un proceso de admisión escolar.
+- **Carga y limpieza** de archivos estructurados.
+- **Validación de calidad de datos** y detección de inconsistencias.
+- **Consolidación analítica** de las tablas principales.
+- **Cálculo de indicadores operativos** por región y nivel educativo.
+- **Visualización de resultados**.
+- **Reporte automatizado** en formato HTML.
+
+---
+
+## Estructura del repositorio
+
+```text
+admision-escolar-r/
+├── data/
+│   ├── raw/                # Datos simulados de entrada
+│   └── processed/          # Datos procesados, indicadores y salidas intermedias
+├── img/                    # Recursos gráficos del proyecto
+├── output/                 # Archivos exportados
+├── R/                      # Scripts del flujo analítico
+├── report/                 # Informe automatizado en R Markdown / HTML
+├── README.md
+├── .gitignore
+└── mini-proyecto-admision-r.Rproj
